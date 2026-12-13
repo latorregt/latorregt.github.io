@@ -7,59 +7,261 @@ export interface Product {
 }
 export const products: Product[] = [
   {
-    "id": 139,
-    "slug": "chaqueta-fondo-entero-navy-kenneth-cole-lt-139",
-    "notionId": "LT-139",
-    "nombre": "Chaqueta fondo entero Navy",
+    "id": 351,
+    "slug": "perfume-afnan-9pm-100ml-lt-351",
+    "notionId": "LT-351",
+    "nombre": "Perfume Afnan 9PM 100ml",
     "categoria": "Hombre",
-    "tipo": "Chumpas",
+    "tipo": "Accesorios",
+    "subtipo": "Perfumes",
+    "estilo": "",
+    "marca": "Afnan",
+    "color": "Negro / Gris",
+    "colorHex": "#2C2C2C",
+    "tallas": [],
+    "imagenes": [
+      "/images/productos/PerfumeAFNAN9PM_1780418722-500x500.png",
+      "/images/productos/Perfume_AFNAN_9_PM1.avif"
+    ],
+    "precio": 650.0,
+    "tarjeta": 699.0,
+    "descripcion": "Eau de Parfum masculino de 100 ml, de aroma intenso: salida fresca y frutal con fondo cálido de vainilla y ámbar.\nNotas de salida: manzana, canela, lavanda y bergamota. Corazón: azahar y lirio de los valles. Fondo: vainilla, haba tonka, ámbar y pachulí.\nFrasco rectangular de vidrio con panel negro mate; incluye estuche.",
+    "fecha": "2026-11-15",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 352,
+    "slug": "perfume-afnan-9pm-elixir-100ml-lt-352",
+    "notionId": "LT-352",
+    "nombre": "Perfume Afnan 9PM Elixir 100ml",
+    "categoria": "Hombre",
+    "tipo": "Accesorios",
+    "subtipo": "Perfumes",
+    "estilo": "",
+    "marca": "Afnan",
+    "color": "Rojo / Corinto",
+    "colorHex": "#7B1E2C",
+    "tallas": [],
+    "imagenes": [
+      "/images/productos/PerfumeAFNAN9PMelixir_.avif",
+      "/images/productos/PerfumeAFNAN9PMelixir1_.avif"
+    ],
+    "precio": 650.0,
+    "tarjeta": 699.0,
+    "descripcion": "Parfum Intense masculino de 100 ml, versión más concentrada de 9 PM con matices especiados, ambarados y de cuero.\nNotas de salida: cardamomo, nuez moscada y elemí. Corazón: lavanda, pimiento y cuero. Fondo: vainilla, ládano, pachulí y madera de gaiac.\nFrasco de vidrio con frente cobrizo; incluye caja rígida.",
+    "fecha": "2026-11-15",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 349,
+    "slug": "playera-con-tipografia-frontal-kenneth-cole-lt-349",
+    "notionId": "LT-349",
+    "nombre": "Playera con tipografía frontal",
+    "categoria": "Hombre",
+    "tipo": "Playeras",
     "subtipo": "",
     "estilo": "",
     "marca": "Kenneth Cole",
     "color": "Azul / Celeste",
     "colorHex": "#1B3A6B",
     "tallas": [
-      "L",
       "S",
+      "M",
+      "L",
       "XL"
     ],
     "imagenes": [
-      "/images/productos/FL37S403_NAVY_2.webp",
-      "/images/productos/FL37S403_NAVY_5.webp",
-      "/images/productos/FL37S403_NAVY_3.webp"
+      "/images/productos/KCD3925_BLUE_1_97a06ab9-de8a-4a56-a3a7-c7e6a392fc30.webp",
+      "/images/productos/KCD3925_BLUE_3.webp"
     ],
-    "precio": 750.0,
-    "tarjeta": 798.0,
-    "descripcion": "Chaqueta fondo entero para hombre en tejido plano de textura premium, resistente. Manga larga y cuello redondo, de acabado moderno y versátil. Composición: 92% poliéster y 8% spandex, para comodidad y ajuste.",
-    "fecha": "2026-11-12",
+    "precio": 350.0,
+    "tarjeta": 377.0,
+    "descripcion": "Playera para hombre de manga corta y cuello redondo, con tipografía al frente. Tejido suave y ligeramente elástico, corte regular y costuras reforzadas para mayor durabilidad.\nComposición: 95% algodón, 5% spandex.",
+    "fecha": "2026-11-14",
     "sale": false,
     "prontoVolvera": false,
     "descuento": null
   },
   {
-    "id": 94,
-    "slug": "sueter-tejido-de-punto-lt-94",
-    "notionId": "LT-94",
-    "nombre": "Suéter tejido de punto",
+    "id": 350,
+    "slug": "gorra-ajustable-con-monograma-tommy-hilfiger-lt-350",
+    "notionId": "LT-350",
+    "nombre": "Gorra ajustable con monograma",
+    "categoria": "Hombre",
+    "tipo": "Accesorios",
+    "subtipo": "Gorras",
+    "estilo": "",
+    "marca": "Tommy Hilfiger",
+    "color": "Negro / Gris",
+    "colorHex": "#2C2C2C",
+    "tallas": [],
+    "imagenes": [
+      "/images/productos/GorraTommyczapka-z-daszkiem-tommy-hilfiger-essential-am0am11246-black-bds-8720644240151.webp",
+      "/images/productos/GorraTommy1czapka-z-daszkiem-tommy-hilfiger-essential-am0am11246-black-bds-8720644240151.webp",
+      "/images/productos/GorraTommy3czapka-z-daszkiem-tommy-hilfiger-essential-am0am11246-black-bds-8720644240151.webp"
+    ],
+    "precio": 375.0,
+    "tarjeta": 399.0,
+    "descripcion": "Gorra de seis paneles con botón superior forrado, ojales bordados de ventilación y visera curva con pespuntes al tono. Tejido jacquard con monograma «TH» en relieve tonal, aplique metálico negro mate en el panel frontal y cinta tricolor en el borde posterior. Correa trasera ajustable con hebilla metálica grabada.",
+    "fecha": "2026-11-14",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 353,
+    "slug": "camisa-de-lona-hummer-jeans-lt-353",
+    "notionId": "LT-353",
+    "nombre": "Camisa de Lona",
+    "categoria": "Hombre",
+    "tipo": "Camisas",
+    "subtipo": "Manga larga",
+    "estilo": "",
+    "marca": "Hummer Jeans",
+    "color": "Azul / Celeste",
+    "colorHex": "#1B3A6B",
+    "tallas": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "imagenes": [
+      "/images/productos/Camisa_vaquera_azul_marino_HUMMER.png"
+    ],
+    "precio": 375.0,
+    "tarjeta": 399.0,
+    "descripcion": "Camisa de mezclilla para hombre en lavado índigo oscuro. Corte regular de manga larga, cuello camisero, cierre frontal de botones en contraste y puños abotonados. Un bolsillo de parche al pecho con etiqueta lateral de la marca.",
+    "fecha": "2026-11-14",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 354,
+    "slug": "jean-levi-s-501-original-lt-354",
+    "notionId": "LT-354",
+    "nombre": "Jean Levi’s 501® Original",
+    "categoria": "Hombre",
+    "tipo": "Pantalones",
+    "subtipo": "Jeans",
+    "estilo": "501",
+    "marca": "Levi's",
+    "color": "Azul / Celeste",
+    "colorHex": "#1B3A6B",
+    "tallas": [
+      "30",
+      "31",
+      "32",
+      "33",
+      "34"
+    ],
+    "imagenes": [
+      "/images/productos/501-3918_2.webp",
+      "/images/productos/501-3918_4.webp",
+      "/images/productos/501-3918_3.webp",
+      "/images/productos/501-3918_1.webp"
+    ],
+    "precio": 735.0,
+    "tarjeta": 779.0,
+    "descripcion": "Jean de corte recto clásico, el modelo 501® original, con la icónica bragueta de botones y cinco bolsillos. Confeccionado con Comfort Stretch, que aporta un toque de elasticidad para mayor comodidad durante el día.",
+    "fecha": "2026-11-14",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 355,
+    "slug": "jean-pepe-829-baggy-fit-lt-355",
+    "notionId": "LT-355",
+    "nombre": "Jean Pepe 829 baggy fit",
+    "categoria": "Hombre",
+    "tipo": "Pantalones",
+    "subtipo": "Jeans",
+    "estilo": "Baggy / Loose",
+    "marca": "Pepe",
+    "color": "Azul / Celeste",
+    "colorHex": "#1B3A6B",
+    "tallas": [
+      "28",
+      "30",
+      "32"
+    ],
+    "imagenes": [
+      "/images/productos/PEPE_BAGGY0015_INDIGO_OSCURO.webp",
+      "/images/productos/PEPE_BAGGY0015_INDIGO_OSCURO(1).webp",
+      "/images/productos/PEPE_BAGGY0015_INDIGO_OSCURO().jpg",
+      "/images/productos/PEPE_BAGGY0015_INDIGO_OSCURO(2).jpg"
+    ],
+    "precio": 330.0,
+    "tarjeta": 355.0,
+    "descripcion": "Jean de corte baggy fit (modelo 829) para hombre, holgado en muslo, rodilla y bota, de tiro medio. Mezclilla resistente de tacto suave, cierre de cremallera con botón metálico oscuro y cinco bolsillos con remaches negro mate. Bolsillos traseros de parche con costura doble y parche tipo piel en la cintura. Lavado índigo oscuro.",
+    "fecha": "2026-11-13",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 356,
+    "slug": "sueter-de-lana-cuello-redondo-original-penguin-lt-356",
+    "notionId": "LT-356",
+    "nombre": "Suéter de lana cuello redondo",
     "categoria": "Hombre",
     "tipo": "Suéteres",
     "subtipo": "",
     "estilo": "",
-    "marca": "Otras",
+    "marca": "Original Penguin",
+    "color": "Azul / Celeste",
+    "colorHex": "#1B3A6B",
+    "tallas": [
+      "XS",
+      "S",
+      "M"
+    ],
+    "imagenes": [
+      "/images/productos/OPG-F2500485.webp",
+      "/images/productos/OPG-F2500485_2.webp",
+      "/images/productos/OPG-F2500485_3.webp"
+    ],
+    "precio": 750.0,
+    "tarjeta": 798.0,
+    "descripcion": "Suéter de punto para hombre, de cuello redondo y manga larga, con acabados acanalados en cuello, puños y cintura. Logo bordado en el pecho.\nComposición: 100% lana de cordero.",
+    "fecha": "2026-11-13",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 357,
+    "slug": "sueter-de-lana-quarter-zip-original-penguin-lt-357",
+    "notionId": "LT-357",
+    "nombre": "Suéter de lana Quarter zip",
+    "categoria": "Hombre",
+    "tipo": "Suéteres",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Original Penguin",
     "color": "Beige / Khaki",
     "colorHex": "#B89B6E",
     "tallas": [
+      "XS",
+      "S",
       "M",
-      "S"
+      "L"
     ],
     "imagenes": [
-      "/images/productos/ChatGPT_Image_22_ago_2026_17_42_57.png",
-      "/images/productos/ChatGPT_Image_22_ago_2026_17_43_22.png"
+      "/images/productos/GG-F2514252.webp",
+      "/images/productos/GG-F2514252_1.webp",
+      "/images/productos/GG-F2514252_2.webp"
     ],
-    "precio": 400.0,
-    "tarjeta": 431.0,
-    "descripcion": "Suéter de confección nacional en tejido de punto grueso, tono topo jaspeado. Corte clásico de manga larga con cuello alto acanalado y medio cierre metálico frontal regulable. Textura de punto con relieve fino y acabado jaspeado. Puños y pretina de tejido elástico acanalado (rib) que mantienen la forma.",
-    "fecha": "2026-11-12",
+    "precio": 750.0,
+    "tarjeta": 798.0,
+    "descripcion": "Suéter de punto para hombre con cuello alto acanalado y media cremallera (quarter zip). Manga larga, puños y cintura acanalados, y logo bordado en el pecho.\nComposición: 100% lana de cordero.",
+    "fecha": "2026-11-13",
     "sale": false,
     "prontoVolvera": false,
     "descuento": null
@@ -124,6 +326,34 @@ export const products: Product[] = [
     "descuento": null
   },
   {
+    "id": 94,
+    "slug": "sueter-tejido-de-punto-lt-94",
+    "notionId": "LT-94",
+    "nombre": "Suéter tejido de punto",
+    "categoria": "Hombre",
+    "tipo": "Suéteres",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Otras",
+    "color": "Beige / Khaki",
+    "colorHex": "#B89B6E",
+    "tallas": [
+      "M",
+      "S"
+    ],
+    "imagenes": [
+      "/images/productos/ChatGPT_Image_22_ago_2026_17_42_57.png",
+      "/images/productos/ChatGPT_Image_22_ago_2026_17_43_22.png"
+    ],
+    "precio": 400.0,
+    "tarjeta": 431.0,
+    "descripcion": "Suéter de confección nacional en tejido de punto grueso, tono topo jaspeado. Corte clásico de manga larga con cuello alto acanalado y medio cierre metálico frontal regulable. Textura de punto con relieve fino y acabado jaspeado. Puños y pretina de tejido elástico acanalado (rib) que mantienen la forma.",
+    "fecha": "2026-11-12",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
     "id": 97,
     "slug": "playera-basica-algodon-organico-white-original-penguin-lt-97",
     "notionId": "LT-97",
@@ -146,6 +376,149 @@ export const products: Product[] = [
     "precio": 330.0,
     "tarjeta": 355.0,
     "descripcion": "Playera Original Penguin básica de algodón orgánico.\nDetalles\n• Algodón suave y transpirable\n• Corte regular confortable\n• Acabado limpio y atemporal\n• Cuello redondo\nMateriales\n• 100% algodón orgánico",
+    "fecha": "2026-11-12",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 139,
+    "slug": "chaqueta-fondo-entero-navy-kenneth-cole-lt-139",
+    "notionId": "LT-139",
+    "nombre": "Chaqueta fondo entero Navy",
+    "categoria": "Hombre",
+    "tipo": "Chumpas",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Kenneth Cole",
+    "color": "Azul / Celeste",
+    "colorHex": "#1B3A6B",
+    "tallas": [
+      "L",
+      "S",
+      "XL"
+    ],
+    "imagenes": [
+      "/images/productos/FL37S403_NAVY_2.webp",
+      "/images/productos/FL37S403_NAVY_5.webp",
+      "/images/productos/FL37S403_NAVY_3.webp"
+    ],
+    "precio": 750.0,
+    "tarjeta": 798.0,
+    "descripcion": "Chaqueta fondo entero para hombre en tejido plano de textura premium, resistente. Manga larga y cuello redondo, de acabado moderno y versátil. Composición: 92% poliéster y 8% spandex, para comodidad y ajuste.",
+    "fecha": "2026-11-12",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 155,
+    "slug": "camisa-lisa-redsand-lt-155",
+    "notionId": "LT-155",
+    "nombre": "Camisa lisa",
+    "categoria": "Juvenil",
+    "tipo": "Polos / Camisas / Playeras",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "RedSand",
+    "color": "Azul / Celeste",
+    "colorHex": "#1B3A6B",
+    "tallas": [
+      "12",
+      "14",
+      "16",
+      "8"
+    ],
+    "imagenes": [
+      "/images/productos/Camisa_azul_marino_REDSAND_suspendida.png"
+    ],
+    "precio": 250.0,
+    "tarjeta": 272.0,
+    "descripcion": "Camisa juvenil (8-16 años) de Redsand en tejido texturizado ligero. Corte entallado de manga larga, cuello inglés abotonado (button-down), tapeta frontal de botones claros y ruedo redondeado. Forro interior en coral en el cuello y refuerzos triangulares laterales; emblema triangular oscuro en el pecho izquierdo y puños abotonados. Tono índigo oscuro jaspeado.",
+    "fecha": "2026-11-12",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 169,
+    "slug": "chumpa-acolchada-hummer-jeans-lt-169",
+    "notionId": "LT-169",
+    "nombre": "Chumpa acolchada",
+    "categoria": "Juvenil",
+    "tipo": "Chumpas / Suéteres / Sudaderas",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Hummer Jeans",
+    "color": "Azul / Celeste",
+    "colorHex": "#1B3A6B",
+    "tallas": [
+      "10",
+      "12",
+      "14",
+      "16"
+    ],
+    "imagenes": [
+      "/images/productos/669B7B1A-B309-4647-8568-B0B9D32EBD86.png"
+    ],
+    "precio": 400.0,
+    "tarjeta": 431.0,
+    "descripcion": "Chumpa acolchada juvenil (8-18 años) de Hummer Jeans, confección ligera que conserva el calor. Silueta acolchada de canales horizontales con cierre frontal completo de cremallera oscura y puños elásticos ajustados. Franja horizontal oscura en el pecho izquierdo con el nombre de la marca en relieve al tono y cuello alto acanalado bicolor. Dos bolsillos laterales verticales de ribete con broches de presión. Tono azul cobalto intenso.",
+    "fecha": "2026-11-12",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 188,
+    "slug": "camisa-casual-a-cuadros-manga-corta-catano-kids-lt-188",
+    "notionId": "LT-188",
+    "nombre": "Camisa casual a cuadros manga corta",
+    "categoria": "Infantil",
+    "tipo": "Polos / Camisas / Playeras",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Cataño Kids",
+    "color": "Negro / Gris",
+    "colorHex": "#2C2C2C",
+    "tallas": [
+      "2",
+      "8"
+    ],
+    "imagenes": [
+      "/images/productos/(INFANTIL)_Camisa_infantil_de_cuadros_marino.png"
+    ],
+    "precio": 200.0,
+    "tarjeta": 223.0,
+    "descripcion": "Camisa de Cataño Kids para niño (2-8 años) en tejido ligero y transpirable, con cuadros clásicos. Corte de manga corta, cuello inglés estructurado, tapeta frontal de botones oscuros y ruedo redondeado. Mangas con doblez fijo sujeto por trabilla con botón, interior del cuello oscuro en contraste y sin bolsillo frontal. Tono azul marino con cuadros en blanco, gris acero y líneas carmesí.",
+    "fecha": "2026-11-12",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 194,
+    "slug": "sudadera-estilo-universitario-lt-194",
+    "notionId": "LT-194",
+    "nombre": "Sudadera estilo universitario",
+    "categoria": "Infantil",
+    "tipo": "Chumpas / Suéteres / Sudaderas",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Otras",
+    "color": "Verde",
+    "colorHex": "#3D5C3A",
+    "tallas": [
+      "4",
+      "6",
+      "8"
+    ],
+    "imagenes": [
+      "/images/productos/(INFANTIL)_ChatGPT_Image_1_sept_2026_16_27_42.png"
+    ],
+    "precio": 200.0,
+    "tarjeta": 223.0,
+    "descripcion": "Sudadera de estilo universitario para niño (2-8 años) en confección afelpada, abrigadora y resistente. Corte de manga larga con capucha con cordones planos en contraste, cierre frontal completo de cremallera metálica y dos bolsillos laterales de ribete. Parche tipo felpa con la letra H bordada en relieve en el pecho izquierdo; puños y pretina anchos en tejido acanalado oscuro. Tono verde bosque con capucha interior mostaza y detalles azul marino.",
     "fecha": "2026-11-12",
     "sale": false,
     "prontoVolvera": false,
@@ -236,6 +609,90 @@ export const products: Product[] = [
     "descuento": null
   },
   {
+    "id": 313,
+    "slug": "jean-pepe-vi228-skinny-fit-lt-313",
+    "notionId": "LT-313",
+    "nombre": "Jean Pepe VI228 Skinny Fit",
+    "categoria": "Infantil",
+    "tipo": "Pantalones",
+    "subtipo": "Jeans",
+    "estilo": "Skinny",
+    "marca": "Pepe",
+    "color": "Azul / Celeste",
+    "colorHex": "#1B3A6B",
+    "tallas": [
+      "4",
+      "6",
+      "8"
+    ],
+    "imagenes": [
+      "/images/productos/Vaqueros_infantiles_de_mezclilla_oscura.png",
+      "/images/productos/Vaqueros_Pepe_de_mezclilla_azul_ndigo.png",
+      "/images/productos/Primer_plano_de_vaqueros_azules_de_denim.png",
+      "/images/productos/Pepe_VI228_Skinny_0307_(3).png"
+    ],
+    "precio": 270.0,
+    "tarjeta": 291.0,
+    "descripcion": "Jean infantil Pepe (modelo VI228) de corte súper ajustado (skinny fit) y tiro medio, para niños de 2 a 8 años, en índigo oscuro con desgaste medio. Cierre de cremallera con botón metálico envejecido y cinco presillas. Estructura de cinco bolsillos. Efecto deslavado sutil en muslos y rodillas, pespuntes en tono tabaco y parche tipo piel en camel en la pretina.",
+    "fecha": "2026-11-12",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 316,
+    "slug": "blusa-manga-larga-cuello-drapeado-lt-316",
+    "notionId": "LT-316",
+    "nombre": "Blusa Manga Larga Cuello Drapeado",
+    "categoria": "Mujer",
+    "tipo": "Blusas",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Otras",
+    "color": "Verde",
+    "colorHex": "#3D5C3A",
+    "tallas": [
+      "L",
+      "M"
+    ],
+    "imagenes": [
+      "/images/productos/ChatGPT_Image_26_ago_2026_19_30_15.png"
+    ],
+    "precio": 225.0,
+    "tarjeta": 245.0,
+    "descripcion": "Blusa de manga larga para dama en tejido acanalado suave, de corte entallado (slim fit), escote amplio con caída drapeada (tipo cascada) y ruedo recto. Punto acanalado vertical fino (rib) que aporta elasticidad y se adapta al cuerpo. Pliegues suaves desde los hombros que forman un drapeado elegante en el centro del pecho.",
+    "fecha": "2026-11-12",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 320,
+    "slug": "sueter-tejido-de-trenzas-lt-320",
+    "notionId": "LT-320",
+    "nombre": "Suéter Tejido de Trenzas",
+    "categoria": "Mujer",
+    "tipo": "Chumpas / Suéteres / Sudaderas",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Otras",
+    "color": "Azul / Celeste",
+    "colorHex": "#1B3A6B",
+    "tallas": [
+      "L"
+    ],
+    "imagenes": [
+      "/images/productos/ChatGPT_Image_26_ago_2026_19_30_19.png"
+    ],
+    "precio": 300.0,
+    "tarjeta": 323.0,
+    "descripcion": "Suéter de punto calado para dama, de corte regular ligeramente entallado a la cintura, manga larga, cuello redondo acanalado y ruedo con banda elástica. Tejido con patrón vertical que alterna trenzas gruesas en relieve con franjas de calados sutiles. Terminaciones en acanalado (rib) grueso en cuello, puños y pretina. Composición: 60% algodón, 40% acrílico.",
+    "fecha": "2026-11-12",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
     "id": 326,
     "slug": "polo-entallada-con-cuello-bicolor-lt-326",
     "notionId": "LT-326",
@@ -296,59 +753,6 @@ export const products: Product[] = [
     "descuento": null
   },
   {
-    "id": 316,
-    "slug": "blusa-manga-larga-cuello-drapeado-lt-316",
-    "notionId": "LT-316",
-    "nombre": "Blusa Manga Larga Cuello Drapeado",
-    "categoria": "Mujer",
-    "tipo": "Blusas",
-    "subtipo": "",
-    "estilo": "",
-    "marca": "Otras",
-    "color": "Verde",
-    "colorHex": "#3D5C3A",
-    "tallas": [
-      "L",
-      "M"
-    ],
-    "imagenes": [
-      "/images/productos/ChatGPT_Image_26_ago_2026_19_30_15.png"
-    ],
-    "precio": 225.0,
-    "tarjeta": 245.0,
-    "descripcion": "Blusa de manga larga para dama en tejido acanalado suave, de corte entallado (slim fit), escote amplio con caída drapeada (tipo cascada) y ruedo recto. Punto acanalado vertical fino (rib) que aporta elasticidad y se adapta al cuerpo. Pliegues suaves desde los hombros que forman un drapeado elegante en el centro del pecho.",
-    "fecha": "2026-11-12",
-    "sale": false,
-    "prontoVolvera": false,
-    "descuento": null
-  },
-  {
-    "id": 320,
-    "slug": "sueter-tejido-de-trenzas-lt-320",
-    "notionId": "LT-320",
-    "nombre": "Suéter Tejido de Trenzas",
-    "categoria": "Mujer",
-    "tipo": "Chumpas / Suéteres / Sudaderas",
-    "subtipo": "",
-    "estilo": "",
-    "marca": "Otras",
-    "color": "Azul / Celeste",
-    "colorHex": "#1B3A6B",
-    "tallas": [
-      "L"
-    ],
-    "imagenes": [
-      "/images/productos/ChatGPT_Image_26_ago_2026_19_30_19.png"
-    ],
-    "precio": 300.0,
-    "tarjeta": 323.0,
-    "descripcion": "Suéter de punto calado para dama, de corte regular ligeramente entallado a la cintura, manga larga, cuello redondo acanalado y ruedo con banda elástica. Tejido con patrón vertical que alterna trenzas gruesas en relieve con franjas de calados sutiles. Terminaciones en acanalado (rib) grueso en cuello, puños y pretina. Composición: 60% algodón, 40% acrílico.",
-    "fecha": "2026-11-12",
-    "sale": false,
-    "prontoVolvera": false,
-    "descuento": null
-  },
-  {
     "id": 343,
     "slug": "jean-jordache-loose-fit-lt-343",
     "notionId": "LT-343",
@@ -381,145 +785,31 @@ export const products: Product[] = [
     "descuento": null
   },
   {
-    "id": 155,
-    "slug": "camisa-lisa-redsand-lt-155",
-    "notionId": "LT-155",
-    "nombre": "Camisa lisa",
-    "categoria": "Juvenil",
-    "tipo": "Polos / Camisas / Playeras",
+    "id": 117,
+    "slug": "playera-con-tipografia-en-relieve-frontal-kenneth-cole-lt-117",
+    "notionId": "LT-117",
+    "nombre": "Playera con tipografía en relieve frontal",
+    "categoria": "Hombre",
+    "tipo": "Playeras",
     "subtipo": "",
     "estilo": "",
-    "marca": "RedSand",
-    "color": "Azul / Celeste",
-    "colorHex": "#1B3A6B",
-    "tallas": [
-      "12",
-      "14",
-      "16",
-      "8"
-    ],
-    "imagenes": [
-      "/images/productos/Camisa_azul_marino_REDSAND_suspendida.png"
-    ],
-    "precio": 250.0,
-    "tarjeta": 272.0,
-    "descripcion": "Camisa juvenil (8-16 años) de Redsand en tejido texturizado ligero. Corte entallado de manga larga, cuello inglés abotonado (button-down), tapeta frontal de botones claros y ruedo redondeado. Forro interior en coral en el cuello y refuerzos triangulares laterales; emblema triangular oscuro en el pecho izquierdo y puños abotonados. Tono índigo oscuro jaspeado.",
-    "fecha": "2026-11-12",
-    "sale": false,
-    "prontoVolvera": false,
-    "descuento": null
-  },
-  {
-    "id": 169,
-    "slug": "chumpa-acolchada-hummer-jeans-lt-169",
-    "notionId": "LT-169",
-    "nombre": "Chumpa acolchada",
-    "categoria": "Juvenil",
-    "tipo": "Chumpas / Suéteres / Sudaderas",
-    "subtipo": "",
-    "estilo": "",
-    "marca": "Hummer Jeans",
-    "color": "Azul / Celeste",
-    "colorHex": "#1B3A6B",
-    "tallas": [
-      "10",
-      "12",
-      "14",
-      "16"
-    ],
-    "imagenes": [
-      "/images/productos/669B7B1A-B309-4647-8568-B0B9D32EBD86.png"
-    ],
-    "precio": 400.0,
-    "tarjeta": 431.0,
-    "descripcion": "Chumpa acolchada juvenil (8-18 años) de Hummer Jeans, confección ligera que conserva el calor. Silueta acolchada de canales horizontales con cierre frontal completo de cremallera oscura y puños elásticos ajustados. Franja horizontal oscura en el pecho izquierdo con el nombre de la marca en relieve al tono y cuello alto acanalado bicolor. Dos bolsillos laterales verticales de ribete con broches de presión. Tono azul cobalto intenso.",
-    "fecha": "2026-11-12",
-    "sale": false,
-    "prontoVolvera": false,
-    "descuento": null
-  },
-  {
-    "id": 313,
-    "slug": "jean-pepe-vi228-skinny-fit-lt-313",
-    "notionId": "LT-313",
-    "nombre": "Jean Pepe VI228 Skinny Fit",
-    "categoria": "Infantil",
-    "tipo": "Pantalones",
-    "subtipo": "Jeans",
-    "estilo": "Skinny",
-    "marca": "Pepe",
-    "color": "Azul / Celeste",
-    "colorHex": "#1B3A6B",
-    "tallas": [
-      "4",
-      "6",
-      "8"
-    ],
-    "imagenes": [
-      "/images/productos/Vaqueros_infantiles_de_mezclilla_oscura.png",
-      "/images/productos/Vaqueros_Pepe_de_mezclilla_azul_ndigo.png",
-      "/images/productos/Primer_plano_de_vaqueros_azules_de_denim.png",
-      "/images/productos/Pepe_VI228_Skinny_0307_(3).png"
-    ],
-    "precio": 270.0,
-    "tarjeta": 291.0,
-    "descripcion": "Jean infantil Pepe (modelo VI228) de corte súper ajustado (skinny fit) y tiro medio, para niños de 2 a 8 años, en índigo oscuro con desgaste medio. Cierre de cremallera con botón metálico envejecido y cinco presillas. Estructura de cinco bolsillos. Efecto deslavado sutil en muslos y rodillas, pespuntes en tono tabaco y parche tipo piel en camel en la pretina.",
-    "fecha": "2026-11-12",
-    "sale": false,
-    "prontoVolvera": false,
-    "descuento": null
-  },
-  {
-    "id": 188,
-    "slug": "camisa-casual-a-cuadros-manga-corta-catano-kids-lt-188",
-    "notionId": "LT-188",
-    "nombre": "Camisa casual a cuadros manga corta",
-    "categoria": "Infantil",
-    "tipo": "Polos / Camisas / Playeras",
-    "subtipo": "",
-    "estilo": "",
-    "marca": "Cataño Kids",
+    "marca": "Kenneth Cole",
     "color": "Negro / Gris",
     "colorHex": "#2C2C2C",
     "tallas": [
-      "2",
-      "8"
+      "L",
+      "M",
+      "XL"
     ],
     "imagenes": [
-      "/images/productos/(INFANTIL)_Camisa_infantil_de_cuadros_marino.png"
+      "/images/productos/KCD3927_BLACK_1.webp",
+      "/images/productos/KCD3927_BLACK_3.webp",
+      "/images/productos/ChatGPT_Image_31_ago_2026_17_58_55.png"
     ],
-    "precio": 200.0,
-    "tarjeta": 223.0,
-    "descripcion": "Camisa de Cataño Kids para niño (2-8 años) en tejido ligero y transpirable, con cuadros clásicos. Corte de manga corta, cuello inglés estructurado, tapeta frontal de botones oscuros y ruedo redondeado. Mangas con doblez fijo sujeto por trabilla con botón, interior del cuello oscuro en contraste y sin bolsillo frontal. Tono azul marino con cuadros en blanco, gris acero y líneas carmesí.",
-    "fecha": "2026-11-12",
-    "sale": false,
-    "prontoVolvera": false,
-    "descuento": null
-  },
-  {
-    "id": 194,
-    "slug": "sudadera-estilo-universitario-lt-194",
-    "notionId": "LT-194",
-    "nombre": "Sudadera estilo universitario",
-    "categoria": "Infantil",
-    "tipo": "Chumpas / Suéteres / Sudaderas",
-    "subtipo": "",
-    "estilo": "",
-    "marca": "Otras",
-    "color": "Verde",
-    "colorHex": "#3D5C3A",
-    "tallas": [
-      "4",
-      "6",
-      "8"
-    ],
-    "imagenes": [
-      "/images/productos/(INFANTIL)_ChatGPT_Image_1_sept_2026_16_27_42.png"
-    ],
-    "precio": 200.0,
-    "tarjeta": 223.0,
-    "descripcion": "Sudadera de estilo universitario para niño (2-8 años) en confección afelpada, abrigadora y resistente. Corte de manga larga con capucha con cordones planos en contraste, cierre frontal completo de cremallera metálica y dos bolsillos laterales de ribete. Parche tipo felpa con la letra H bordada en relieve en el pecho izquierdo; puños y pretina anchos en tejido acanalado oscuro. Tono verde bosque con capucha interior mostaza y detalles azul marino.",
-    "fecha": "2026-11-12",
+    "precio": 350.0,
+    "tarjeta": 377.0,
+    "descripcion": "Camiseta fondo entero para hombre en tejido plano, de corte clásico, manga corta y cuello redondo. Caída suave que se adapta al cuerpo con libertad de movimiento. Composición: 95% algodón, 5% spandex.",
+    "fecha": "2026-11-10",
     "sale": false,
     "prontoVolvera": false,
     "descuento": null
@@ -553,30 +843,26 @@ export const products: Product[] = [
     "descuento": null
   },
   {
-    "id": 117,
-    "slug": "playera-con-tipografia-en-relieve-frontal-kenneth-cole-lt-117",
-    "notionId": "LT-117",
-    "nombre": "Playera con tipografía en relieve frontal",
-    "categoria": "Hombre",
-    "tipo": "Playeras",
+    "id": 198,
+    "slug": "sudadera-abierta-con-estampado-de-dinosaurios-lt-198",
+    "notionId": "LT-198",
+    "nombre": "Sudadera abierta con estampado de dinosaurios",
+    "categoria": "Infantil",
+    "tipo": "Chumpas / Suéteres / Sudaderas",
     "subtipo": "",
     "estilo": "",
-    "marca": "Kenneth Cole",
-    "color": "Negro / Gris",
-    "colorHex": "#2C2C2C",
+    "marca": "Otras",
+    "color": "Azul / Celeste",
+    "colorHex": "#1B3A6B",
     "tallas": [
-      "L",
-      "M",
-      "XL"
+      "6"
     ],
     "imagenes": [
-      "/images/productos/KCD3927_BLACK_1.webp",
-      "/images/productos/KCD3927_BLACK_3.webp",
-      "/images/productos/ChatGPT_Image_31_ago_2026_17_58_55.png"
+      "/images/productos/(INFANTIL)_ChatGPT_Image_1_sept_2026_16_13_37.png"
     ],
-    "precio": 350.0,
-    "tarjeta": 377.0,
-    "descripcion": "Camiseta fondo entero para hombre en tejido plano, de corte clásico, manga corta y cuello redondo. Caída suave que se adapta al cuerpo con libertad de movimiento. Composición: 95% algodón, 5% spandex.",
+    "precio": 200.0,
+    "tarjeta": 223.0,
+    "descripcion": "Sudadera con cierre completo para niño (2-8 años) en tejido de felpa suave, con gráficos de dinosaurios. Corte de manga larga con capucha amplia sin cordones, cierre frontal de cremallera al tono y bolsillo delantero tipo canguro. Seis ilustraciones de cráneos de dinosaurios estampadas en el pecho izquierdo y gráfico vertical con huellas y tipografía en la manga derecha. Puños y pretina de punto acanalado con dos líneas finas en contraste claro y dorado.",
     "fecha": "2026-11-10",
     "sale": false,
     "prontoVolvera": false,
@@ -641,35 +927,6 @@ export const products: Product[] = [
     "descuento": null
   },
   {
-    "id": 327,
-    "slug": "polo-entallada-con-cuello-bicolor-lt-327",
-    "notionId": "LT-327",
-    "nombre": "Polo Entallada con Cuello Bicolor",
-    "categoria": "Mujer",
-    "tipo": "Polos",
-    "subtipo": "",
-    "estilo": "",
-    "marca": "Otras",
-    "color": "Rojo / Corinto",
-    "colorHex": "#7B1E2C",
-    "tallas": [
-      "L",
-      "M",
-      "S"
-    ],
-    "imagenes": [
-      "/images/productos/Polo_rojo_con_detalles_azul_marino.png",
-      "/images/productos/Polo_rojo_con_cuello_a_rayas_y_escudo_bordado.png"
-    ],
-    "precio": 210.0,
-    "tarjeta": 223.0,
-    "descripcion": "Playera tipo polo para dama en tejido piqué transpirable, de corte entallado (slim fit) acinturado, manga corta, cuello camisero acanalado y pechera de tres botones. Pechera con vivo interior en blanco y azul marino y botones rojos grabados al tono. Cuello con borde en azul marino y puños acanalados con doble franja azul marino y blanco.",
-    "fecha": "2026-11-10",
-    "sale": false,
-    "prontoVolvera": false,
-    "descuento": null
-  },
-  {
     "id": 324,
     "slug": "sudadera-estilo-deportiva-entallada-lt-324",
     "notionId": "LT-324",
@@ -698,57 +955,30 @@ export const products: Product[] = [
     "descuento": null
   },
   {
-    "id": 198,
-    "slug": "sudadera-abierta-con-estampado-de-dinosaurios-lt-198",
-    "notionId": "LT-198",
-    "nombre": "Sudadera abierta con estampado de dinosaurios",
-    "categoria": "Infantil",
-    "tipo": "Chumpas / Suéteres / Sudaderas",
+    "id": 327,
+    "slug": "polo-entallada-con-cuello-bicolor-lt-327",
+    "notionId": "LT-327",
+    "nombre": "Polo Entallada con Cuello Bicolor",
+    "categoria": "Mujer",
+    "tipo": "Polos",
     "subtipo": "",
     "estilo": "",
     "marca": "Otras",
-    "color": "Azul / Celeste",
-    "colorHex": "#1B3A6B",
-    "tallas": [
-      "6"
-    ],
-    "imagenes": [
-      "/images/productos/(INFANTIL)_ChatGPT_Image_1_sept_2026_16_13_37.png"
-    ],
-    "precio": 200.0,
-    "tarjeta": 223.0,
-    "descripcion": "Sudadera con cierre completo para niño (2-8 años) en tejido de felpa suave, con gráficos de dinosaurios. Corte de manga larga con capucha amplia sin cordones, cierre frontal de cremallera al tono y bolsillo delantero tipo canguro. Seis ilustraciones de cráneos de dinosaurios estampadas en el pecho izquierdo y gráfico vertical con huellas y tipografía en la manga derecha. Puños y pretina de punto acanalado con dos líneas finas en contraste claro y dorado.",
-    "fecha": "2026-11-10",
-    "sale": false,
-    "prontoVolvera": false,
-    "descuento": null
-  },
-  {
-    "id": 113,
-    "slug": "sueter-quarter-zip-original-penguin-lt-113",
-    "notionId": "LT-113",
-    "nombre": "Suéter Quarter Zip",
-    "categoria": "Hombre",
-    "tipo": "Suéteres",
-    "subtipo": "",
-    "estilo": "",
-    "marca": "Original Penguin",
-    "color": "Azul / Celeste",
-    "colorHex": "#1B3A6B",
+    "color": "Rojo / Corinto",
+    "colorHex": "#7B1E2C",
     "tallas": [
       "L",
       "M",
-      "XL"
+      "S"
     ],
     "imagenes": [
-      "/images/productos/1743104993415-MKJAYM0U7W-5-0.webp",
-      "/images/productos/1743104993771-MKJAYM0U7W-5-2.webp",
-      "/images/productos/1743104993969-MKJAYM0U7W-5-3.webp"
+      "/images/productos/Polo_rojo_con_detalles_azul_marino.png",
+      "/images/productos/Polo_rojo_con_cuello_a_rayas_y_escudo_bordado.png"
     ],
-    "precio": 650.0,
-    "tarjeta": 692.0,
-    "descripcion": "Suéter tipo jersey Original Penguin en 100% algodón, de corte ajustado y silueta moderna. Cierre de cremallera de un cuarto (quarter zip) que facilita ponerlo y permite ajustar el estilo. Puños, cuello y dobladillo acanalados. Logotipo de Pete bordado en el pecho izquierdo. Composición: 100% algodón.",
-    "fecha": "2026-11-09",
+    "precio": 210.0,
+    "tarjeta": 223.0,
+    "descripcion": "Playera tipo polo para dama en tejido piqué transpirable, de corte entallado (slim fit) acinturado, manga corta, cuello camisero acanalado y pechera de tres botones. Pechera con vivo interior en blanco y azul marino y botones rojos grabados al tono. Cuello con borde en azul marino y puños acanalados con doble franja azul marino y blanco.",
+    "fecha": "2026-11-10",
     "sale": false,
     "prontoVolvera": false,
     "descuento": null
@@ -841,120 +1071,30 @@ export const products: Product[] = [
     "descuento": null
   },
   {
-    "id": 226,
-    "slug": "jean-levi-s-511-slim-fit-lt-226",
-    "notionId": "LT-226",
-    "nombre": "Jean Levi’s 511™ Slim Fit",
+    "id": 113,
+    "slug": "sueter-quarter-zip-original-penguin-lt-113",
+    "notionId": "LT-113",
+    "nombre": "Suéter Quarter Zip",
     "categoria": "Hombre",
-    "tipo": "Pantalones",
-    "subtipo": "Jeans",
-    "estilo": "511",
-    "marca": "Levi's",
-    "color": "Azul / Celeste",
-    "colorHex": "#1B3A6B",
-    "tallas": [
-      "28",
-      "30",
-      "32",
-      "33",
-      "34",
-      "36"
-    ],
-    "imagenes": [
-      "/images/productos/511-1390_1.webp",
-      "/images/productos/511-1390_3.webp",
-      "/images/productos/511-1390_4.webp"
-    ],
-    "precio": 735.0,
-    "tarjeta": 779.0,
-    "descripcion": "Jean Levi's 511™ Slim de corte moderno ajustado (sin llegar a pitillo), que se estrecha en cadera y muslo pero mantiene espacio. Acabado con la icónica costura arqueada y tecnología elástica en la trama para mayor flexibilidad sin deformarse. Estilo n.° 1390. Color: Dark Rinse (lavado oscuro).",
-    "fecha": "2026-11-09",
-    "sale": false,
-    "prontoVolvera": false,
-    "descuento": null
-  },
-  {
-    "id": 333,
-    "slug": "jean-bootcut-fit-cargo-de-dos-bolsas-lt-333",
-    "notionId": "LT-333",
-    "nombre": "Jean Bootcut Fit cargo de dos bolsas",
-    "categoria": "Mujer",
-    "tipo": "Pantalones",
-    "subtipo": "Jeans",
-    "estilo": "Bootcut",
-    "marca": "Otras",
-    "color": "Azul / Celeste",
-    "colorHex": "#1B3A6B",
-    "tallas": [
-      "14",
-      "4"
-    ],
-    "imagenes": [
-      "/images/productos/ChatGPT_Image_10_sept_2026_17_18_56.png"
-    ],
-    "precio": 350.0,
-    "tarjeta": 337.0,
-    "descripcion": "Jean acampanado cargo para dama en mezclilla elástica, de corte flare ajustado en cadera y muslo con caída amplia desde la rodilla. Tiro alto con pretina ancha, cierre de cremallera con triple botón metálico y ruedo amplio. Bolsillos delanteros curvos y dos bolsillos cargo planos con solapa en los muslos. Pespuntes en hilo ocre y sutil detalle desflecado en el borde inferior.",
-    "fecha": "2026-11-09",
-    "sale": false,
-    "prontoVolvera": false,
-    "descuento": null
-  },
-  {
-    "id": 317,
-    "slug": "blusa-acanalada-cuello-oja-lt-317",
-    "notionId": "LT-317",
-    "nombre": "Blusa Acanalada Cuello Oja",
-    "categoria": "Mujer",
-    "tipo": "Blusas",
+    "tipo": "Suéteres",
     "subtipo": "",
     "estilo": "",
-    "marca": "Otras",
-    "color": "Rojo / Corinto",
-    "colorHex": "#7B1E2C",
+    "marca": "Original Penguin",
+    "color": "Azul / Celeste",
+    "colorHex": "#1B3A6B",
     "tallas": [
       "L",
       "M",
-      "S"
+      "XL"
     ],
     "imagenes": [
-      "/images/productos/ChatGPT_Image_26_ago_2026_19_30_17.png"
+      "/images/productos/1743104993415-MKJAYM0U7W-5-0.webp",
+      "/images/productos/1743104993771-MKJAYM0U7W-5-2.webp",
+      "/images/productos/1743104993969-MKJAYM0U7W-5-3.webp"
     ],
-    "precio": 175.0,
-    "tarjeta": 195.0,
-    "descripcion": "Blusa de manga larga para dama en tejido canalé elástico, de corte entallado (slim fit), cuello redondo con abertura frontal en forma de gota (keyhole) y ruedo recto. Pasador metálico con pedrería (strass) que une los bordes superiores del escote. Punto acanalado vertical de grosor medio que estiliza el torso.",
-    "fecha": "2026-11-09",
-    "sale": false,
-    "prontoVolvera": false,
-    "descuento": null
-  },
-  {
-    "id": 345,
-    "slug": "jean-jordache-loose-fit-lt-345",
-    "notionId": "LT-345",
-    "nombre": "Jean Jordache Loose Fit",
-    "categoria": "Juvenil",
-    "tipo": "Pantalones",
-    "subtipo": "Jeans",
-    "estilo": "Baggy / Loose",
-    "marca": "Jordache",
-    "color": "Azul / Celeste",
-    "colorHex": "#1B3A6B",
-    "tallas": [
-      "10",
-      "12",
-      "14",
-      "16",
-      "18"
-    ],
-    "imagenes": [
-      "/images/productos/Jordache_Loose_Fit-1321.jpg",
-      "/images/productos/Jordache_Loose_Fit-1321_(3).png",
-      "/images/productos/Jordache_Loose_Fit-1321_(2).png"
-    ],
-    "precio": 300.0,
-    "tarjeta": 323.0,
-    "descripcion": "Aporta un aire fresco, relajado y lleno de estilo urbano para jóvenes de 10 a 18 años con este jeans modelo de corte loose fit Jordache juvenil, perfecto para el día a día, reuniones casuales o actividades escolares. Su mezclilla suave y resistente ofrece una amplitud cómoda en cadera y piernas, brindando libertad de movimiento y una caída holgada que luce genial sobre el calzado.   \n Textura: Mezclilla con acabado de lavado ácido sutil (acid wash 1321) que genera un tramado visual jaspeado y uniforme en toda la prenda.   Bolsillos y acabados: Estructura clásica de cinco bolsillos con remaches metálicos cobrizos en el frente, bolsillo monedero delantero, pespuntes en contraste tono tabaco, bolsillos traseros de parche con etiqueta roja de la marca y parche posterior negro tipo piel en la pretina.",
+    "precio": 650.0,
+    "tarjeta": 692.0,
+    "descripcion": "Suéter tipo jersey Original Penguin en 100% algodón, de corte ajustado y silueta moderna. Cierre de cremallera de un cuarto (quarter zip) que facilita ponerlo y permite ajustar el estilo. Puños, cuello y dobladillo acanalados. Logotipo de Pete bordado en el pecho izquierdo. Composición: 100% algodón.",
     "fecha": "2026-11-09",
     "sale": false,
     "prontoVolvera": false,
@@ -1046,6 +1186,126 @@ export const products: Product[] = [
     "descuento": null
   },
   {
+    "id": 226,
+    "slug": "jean-levi-s-511-slim-fit-lt-226",
+    "notionId": "LT-226",
+    "nombre": "Jean Levi’s 511™ Slim Fit",
+    "categoria": "Hombre",
+    "tipo": "Pantalones",
+    "subtipo": "Jeans",
+    "estilo": "511",
+    "marca": "Levi's",
+    "color": "Azul / Celeste",
+    "colorHex": "#1B3A6B",
+    "tallas": [
+      "28",
+      "30",
+      "32",
+      "33",
+      "34",
+      "36"
+    ],
+    "imagenes": [
+      "/images/productos/511-1390_1.webp",
+      "/images/productos/511-1390_3.webp",
+      "/images/productos/511-1390_4.webp"
+    ],
+    "precio": 735.0,
+    "tarjeta": 779.0,
+    "descripcion": "Jean Levi's 511™ Slim de corte moderno ajustado (sin llegar a pitillo), que se estrecha en cadera y muslo pero mantiene espacio. Acabado con la icónica costura arqueada y tecnología elástica en la trama para mayor flexibilidad sin deformarse. Estilo n.° 1390. Color: Dark Rinse (lavado oscuro).",
+    "fecha": "2026-11-09",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 317,
+    "slug": "blusa-acanalada-cuello-oja-lt-317",
+    "notionId": "LT-317",
+    "nombre": "Blusa Acanalada Cuello Oja",
+    "categoria": "Mujer",
+    "tipo": "Blusas",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Otras",
+    "color": "Rojo / Corinto",
+    "colorHex": "#7B1E2C",
+    "tallas": [
+      "L",
+      "M",
+      "S"
+    ],
+    "imagenes": [
+      "/images/productos/ChatGPT_Image_26_ago_2026_19_30_17.png"
+    ],
+    "precio": 175.0,
+    "tarjeta": 195.0,
+    "descripcion": "Blusa de manga larga para dama en tejido canalé elástico, de corte entallado (slim fit), cuello redondo con abertura frontal en forma de gota (keyhole) y ruedo recto. Pasador metálico con pedrería (strass) que une los bordes superiores del escote. Punto acanalado vertical de grosor medio que estiliza el torso.",
+    "fecha": "2026-11-09",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 333,
+    "slug": "jean-bootcut-fit-cargo-de-dos-bolsas-lt-333",
+    "notionId": "LT-333",
+    "nombre": "Jean Bootcut Fit cargo de dos bolsas",
+    "categoria": "Mujer",
+    "tipo": "Pantalones",
+    "subtipo": "Jeans",
+    "estilo": "Bootcut",
+    "marca": "Otras",
+    "color": "Azul / Celeste",
+    "colorHex": "#1B3A6B",
+    "tallas": [
+      "14",
+      "4"
+    ],
+    "imagenes": [
+      "/images/productos/ChatGPT_Image_10_sept_2026_17_18_56.png"
+    ],
+    "precio": 350.0,
+    "tarjeta": 337.0,
+    "descripcion": "Jean acampanado cargo para dama en mezclilla elástica, de corte flare ajustado en cadera y muslo con caída amplia desde la rodilla. Tiro alto con pretina ancha, cierre de cremallera con triple botón metálico y ruedo amplio. Bolsillos delanteros curvos y dos bolsillos cargo planos con solapa en los muslos. Pespuntes en hilo ocre y sutil detalle desflecado en el borde inferior.",
+    "fecha": "2026-11-09",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 345,
+    "slug": "jean-jordache-loose-fit-lt-345",
+    "notionId": "LT-345",
+    "nombre": "Jean Jordache Loose Fit",
+    "categoria": "Juvenil",
+    "tipo": "Pantalones",
+    "subtipo": "Jeans",
+    "estilo": "Baggy / Loose",
+    "marca": "Jordache",
+    "color": "Azul / Celeste",
+    "colorHex": "#1B3A6B",
+    "tallas": [
+      "10",
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "imagenes": [
+      "/images/productos/Jordache_Loose_Fit-1321.jpg",
+      "/images/productos/Jordache_Loose_Fit-1321_(3).png",
+      "/images/productos/Jordache_Loose_Fit-1321_(2).png"
+    ],
+    "precio": 300.0,
+    "tarjeta": 323.0,
+    "descripcion": "Aporta un aire fresco, relajado y lleno de estilo urbano para jóvenes de 10 a 18 años con este jeans modelo de corte loose fit Jordache juvenil, perfecto para el día a día, reuniones casuales o actividades escolares. Su mezclilla suave y resistente ofrece una amplitud cómoda en cadera y piernas, brindando libertad de movimiento y una caída holgada que luce genial sobre el calzado.   \n Textura: Mezclilla con acabado de lavado ácido sutil (acid wash 1321) que genera un tramado visual jaspeado y uniforme en toda la prenda.   Bolsillos y acabados: Estructura clásica de cinco bolsillos con remaches metálicos cobrizos en el frente, bolsillo monedero delantero, pespuntes en contraste tono tabaco, bolsillos traseros de parche con etiqueta roja de la marca y parche posterior negro tipo piel en la pretina.",
+    "fecha": "2026-11-09",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
     "id": 141,
     "slug": "chaqueta-utilitaria-con-cierre-metalico-carven-lt-141",
     "notionId": "LT-141",
@@ -1128,6 +1388,36 @@ export const products: Product[] = [
     "descuento": null
   },
   {
+    "id": 109,
+    "slug": "playera-graphic-set-in-neck-levi-s-lt-109",
+    "notionId": "LT-109",
+    "nombre": "Playera Graphic Set In Neck",
+    "categoria": "Hombre",
+    "tipo": "Playeras",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Levi's",
+    "color": "Azul / Celeste",
+    "colorHex": "#1B3A6B",
+    "tallas": [
+      "L",
+      "M",
+      "S"
+    ],
+    "imagenes": [
+      "/images/productos/912285-1600-auto.webp",
+      "/images/productos/912286-1600-auto.webp",
+      "/images/productos/ChatGPT_Image_31_ago_2026_19_14_26.png"
+    ],
+    "precio": 300.0,
+    "tarjeta": 323.0,
+    "descripcion": "(Levis) Nuestras remeras y jeans fueron hechas la una para el otro. Esta Graphic Set-In Neck es suave y cómoda, esta prenda básica está hecha con un corte relajado y lleva estampado el logo icónico \"batwing\" de Levi's® en el pecho. Combina esta remera con tus jeans favoritos y dale un renovado giro a tu look.\n  • Fit Regular \n  • Stretch Non Stretch\n  • Composición 100% Algodón\n  • Fit & Sizing Corte regular. Gráfico al frente. Cuello redondo. Manga corta.",
+    "fecha": "2026-11-07",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
     "id": 110,
     "slug": "sueter-tejido-texturizado-con-cierre-metalico-lt-110",
     "notionId": "LT-110",
@@ -1150,6 +1440,59 @@ export const products: Product[] = [
     "precio": 400.0,
     "tarjeta": 431.0,
     "descripcion": "Suéter tipo cárdigan de manga larga con cuello alto acanalado y cierre frontal completo de cremallera metálica plateada. Tejido de punto con relieve sutil tipo nido de abeja que aporta cuerpo y suavidad. Dos bolsillos laterales verticales con bordes ribeteados. Puños y pretina de punto elástico acanalado (rib) que conserva la forma.",
+    "fecha": "2026-11-07",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 202,
+    "slug": "chaleco-acolchonado-hummer-jeans-lt-202",
+    "notionId": "LT-202",
+    "nombre": "Chaleco acolchonado",
+    "categoria": "Infantil",
+    "tipo": "Chumpas / Suéteres / Sudaderas",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Hummer Jeans",
+    "color": "Rojo / Corinto",
+    "colorHex": "#7B1E2C",
+    "tallas": [
+      "8"
+    ],
+    "imagenes": [
+      "/images/productos/(INFANTIL_y_J)ChatGPT_Image_1_sept_2026_16_25_39 1.png"
+    ],
+    "precio": 325.0,
+    "tarjeta": 350.0,
+    "descripcion": "Chaleco acolchado infantil (2-8 años) de Hummer Jeans, ligero, de estilo deportivo. Corte recto sin mangas con acolchado de canales horizontales y cierre frontal completo de cremallera oscura. Cuello alto acanalado con finas líneas blancas en el borde, ribetes elásticos en sisas y cintura y parche triangular con el emblema de la firma en el pecho izquierdo. Dos bolsillos laterales integrados en las costuras. Tono vino tinto profundo.",
+    "fecha": "2026-11-07",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 322,
+    "slug": "sueter-cuello-alto-con-botones-lt-322",
+    "notionId": "LT-322",
+    "nombre": "Suéter Cuello Alto con Botones",
+    "categoria": "Mujer",
+    "tipo": "Chumpas / Suéteres / Sudaderas",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Otras",
+    "color": "Beige / Khaki",
+    "colorHex": "#B89B6E",
+    "tallas": [
+      "L",
+      "M"
+    ],
+    "imagenes": [
+      "/images/productos/ChatGPT_Image_26_ago_2026_19_43_54.png"
+    ],
+    "precio": 265.0,
+    "tarjeta": 289.0,
+    "descripcion": "Suéter de cuello alto para dama en tejido fino de textura aterciopelada, de corte regular ligeramente entallado, manga larga, cuello medio alto (mock neck) acanalado y ruedo recto, en arena tostado jaspeado. Abertura decorativa en el hombro izquierdo con una hilera de botones metálicos dorados. Acabado suave tipo gamuza. Composición: 75% viscosa, 20% poliéster, 5% elastano.",
     "fecha": "2026-11-07",
     "sale": false,
     "prontoVolvera": false,
@@ -1188,84 +1531,29 @@ export const products: Product[] = [
     "descuento": null
   },
   {
-    "id": 109,
-    "slug": "playera-graphic-set-in-neck-levi-s-lt-109",
-    "notionId": "LT-109",
-    "nombre": "Playera Graphic Set In Neck",
+    "id": 62,
+    "slug": "camisa-casual-lisa-hummer-jeans-lt-62",
+    "notionId": "LT-62",
+    "nombre": "Camisa casual lisa",
     "categoria": "Hombre",
-    "tipo": "Playeras",
-    "subtipo": "",
+    "tipo": "Camisas",
+    "subtipo": "Manga larga",
     "estilo": "",
-    "marca": "Levi's",
-    "color": "Azul / Celeste",
-    "colorHex": "#1B3A6B",
+    "marca": "Hummer Jeans",
+    "color": "Rojo / Corinto",
+    "colorHex": "#7B1E2C",
     "tallas": [
       "L",
       "M",
       "S"
     ],
     "imagenes": [
-      "/images/productos/912285-1600-auto.webp",
-      "/images/productos/912286-1600-auto.webp",
-      "/images/productos/ChatGPT_Image_31_ago_2026_19_14_26.png"
+      "/images/productos/Camisa_burdeos_de_estilo_minimalista.png"
     ],
-    "precio": 300.0,
-    "tarjeta": 323.0,
-    "descripcion": "(Levis) Nuestras remeras y jeans fueron hechas la una para el otro. Esta Graphic Set-In Neck es suave y cómoda, esta prenda básica está hecha con un corte relajado y lleva estampado el logo icónico \"batwing\" de Levi's® en el pecho. Combina esta remera con tus jeans favoritos y dale un renovado giro a tu look.\n  • Fit Regular \n  • Stretch Non Stretch\n  • Composición 100% Algodón\n  • Fit & Sizing Corte regular. Gráfico al frente. Cuello redondo. Manga corta.",
-    "fecha": "2026-11-07",
-    "sale": false,
-    "prontoVolvera": false,
-    "descuento": null
-  },
-  {
-    "id": 322,
-    "slug": "sueter-cuello-alto-con-botones-lt-322",
-    "notionId": "LT-322",
-    "nombre": "Suéter Cuello Alto con Botones",
-    "categoria": "Mujer",
-    "tipo": "Chumpas / Suéteres / Sudaderas",
-    "subtipo": "",
-    "estilo": "",
-    "marca": "Otras",
-    "color": "Beige / Khaki",
-    "colorHex": "#B89B6E",
-    "tallas": [
-      "L",
-      "M"
-    ],
-    "imagenes": [
-      "/images/productos/ChatGPT_Image_26_ago_2026_19_43_54.png"
-    ],
-    "precio": 265.0,
-    "tarjeta": 289.0,
-    "descripcion": "Suéter de cuello alto para dama en tejido fino de textura aterciopelada, de corte regular ligeramente entallado, manga larga, cuello medio alto (mock neck) acanalado y ruedo recto, en arena tostado jaspeado. Abertura decorativa en el hombro izquierdo con una hilera de botones metálicos dorados. Acabado suave tipo gamuza. Composición: 75% viscosa, 20% poliéster, 5% elastano.",
-    "fecha": "2026-11-07",
-    "sale": false,
-    "prontoVolvera": false,
-    "descuento": null
-  },
-  {
-    "id": 202,
-    "slug": "chaleco-acolchonado-hummer-jeans-lt-202",
-    "notionId": "LT-202",
-    "nombre": "Chaleco acolchonado",
-    "categoria": "Infantil",
-    "tipo": "Chumpas / Suéteres / Sudaderas",
-    "subtipo": "",
-    "estilo": "",
-    "marca": "Hummer Jeans",
-    "color": "Rojo / Corinto",
-    "colorHex": "#7B1E2C",
-    "tallas": [
-      "8"
-    ],
-    "imagenes": [
-      "/images/productos/(INFANTIL_y_J)ChatGPT_Image_1_sept_2026_16_25_39 1.png"
-    ],
-    "precio": 325.0,
-    "tarjeta": 350.0,
-    "descripcion": "Chaleco acolchado infantil (2-8 años) de Hummer Jeans, ligero, de estilo deportivo. Corte recto sin mangas con acolchado de canales horizontales y cierre frontal completo de cremallera oscura. Cuello alto acanalado con finas líneas blancas en el borde, ribetes elásticos en sisas y cintura y parche triangular con el emblema de la firma en el pecho izquierdo. Dos bolsillos laterales integrados en las costuras. Tono vino tinto profundo.",
-    "fecha": "2026-11-07",
+    "precio": 375.0,
+    "tarjeta": 399.0,
+    "descripcion": "Camisa de Hummer Jeans de estética minimalista, en tejido plano de algodón liso con lavado suavizante, de calce moderno. Corte entallado de manga larga, cuello inglés clásico, tapeta frontal sin bolsillo y ruedo redondeado. Botones oscuros grabados al tono y emblema metálico con la inicial de la marca en una presilla en el canesú de la espalda. Puños rectos abotonados.",
+    "fecha": "2026-11-06",
     "sale": false,
     "prontoVolvera": false,
     "descuento": null
@@ -1302,28 +1590,81 @@ export const products: Product[] = [
     "descuento": null
   },
   {
-    "id": 62,
-    "slug": "camisa-casual-lisa-hummer-jeans-lt-62",
-    "notionId": "LT-62",
-    "nombre": "Camisa casual lisa",
-    "categoria": "Hombre",
-    "tipo": "Camisas",
-    "subtipo": "Manga larga",
+    "id": 161,
+    "slug": "polo-con-borde-a-rayas-u-s-polo-assn-lt-161",
+    "notionId": "LT-161",
+    "nombre": "Polo con borde a rayas",
+    "categoria": "Juvenil",
+    "tipo": "Polos / Camisas / Playeras",
+    "subtipo": "",
     "estilo": "",
-    "marca": "Hummer Jeans",
-    "color": "Rojo / Corinto",
-    "colorHex": "#7B1E2C",
+    "marca": "U.S Polo Assn",
+    "color": "Negro / Gris",
+    "colorHex": "#2C2C2C",
     "tallas": [
       "L",
-      "M",
-      "S"
+      "S",
+      "XL"
     ],
     "imagenes": [
-      "/images/productos/Camisa_burdeos_de_estilo_minimalista.png"
+      "/images/productos/ChatGPT_Image_14_sept_2026_20_28_15.png"
     ],
-    "precio": 375.0,
-    "tarjeta": 399.0,
-    "descripcion": "Camisa de Hummer Jeans de estética minimalista, en tejido plano de algodón liso con lavado suavizante, de calce moderno. Corte entallado de manga larga, cuello inglés clásico, tapeta frontal sin bolsillo y ruedo redondeado. Botones oscuros grabados al tono y emblema metálico con la inicial de la marca en una presilla en el canesú de la espalda. Puños rectos abotonados.",
+    "precio": 275.0,
+    "tarjeta": 296.0,
+    "descripcion": "Polo de U.S. Polo Assn. para joven (10-18 años) en tejido de punto piqué suave y transpirable. Corte clásico de manga corta, tapeta frontal de dos botones perlados y cinta interior en contraste vibrante en el cuello. Cuello tipo polo y puños en tejido acanalado con doble línea clara en el filo. Emblema tradicional bordado en contraste en el pecho izquierdo. Composición: 100% algodón.",
+    "fecha": "2026-11-06",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 182,
+    "slug": "sudadera-estilo-universitario-lt-182",
+    "notionId": "LT-182",
+    "nombre": "Sudadera estilo universitario",
+    "categoria": "Juvenil",
+    "tipo": "Chumpas / Suéteres / Sudaderas",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Otras",
+    "color": "Negro / Gris",
+    "colorHex": "#2C2C2C",
+    "tallas": [
+      "12"
+    ],
+    "imagenes": [
+      "/images/productos/Chaqueta_negra_deportiva_con_textura_y_emblema_H.png"
+    ],
+    "precio": 300.0,
+    "tarjeta": 323.0,
+    "descripcion": "Sudadera juvenil estilo bomber en acabado monocromático, para jóvenes de 10 a 18 años. Cuello alto acanalado con dos líneas blancas, puños y pretina de punto elástico. Parche tipo felpa con la letra H en el pecho izquierdo y cierre frontal completo en contraste claro. Dos bolsillos laterales en diagonal con cremalleras visibles. Composición: 65% poliéster, 35% algodón.",
+    "fecha": "2026-11-06",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 203,
+    "slug": "playera-basica-con-rectangulo-jordache-lt-203",
+    "notionId": "LT-203",
+    "nombre": "Playera básica con rectángulo",
+    "categoria": "Infantil",
+    "tipo": "Polos / Camisas / Playeras",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Jordache",
+    "color": "Negro / Gris",
+    "colorHex": "#2C2C2C",
+    "tallas": [
+      "2",
+      "4"
+    ],
+    "imagenes": [
+      "/images/productos/(INFANTIL)_Camiseta_Jordache_gris_flotante.png"
+    ],
+    "precio": 150.0,
+    "tarjeta": 171.0,
+    "descripcion": "Playera de Jordache para niño (2-8 años) en confección suave, con estampado de efecto tramado. Corte clásico de manga corta, cuello redondo acanalado y costuras reforzadas en hombros y mangas. Bloque rectangular de micro-puntos oscuros en el centro del pecho que enmarca el nombre de la firma y la leyenda New York en contraste claro, con etiqueta textil oscura en el borde inferior izquierdo. Tono gris perla con gráfico en negro y blanco.",
     "fecha": "2026-11-06",
     "sale": false,
     "prontoVolvera": false,
@@ -1387,63 +1728,6 @@ export const products: Product[] = [
     "descuento": null
   },
   {
-    "id": 330,
-    "slug": "pantalon-de-tela-relaxed-fit-lt-330",
-    "notionId": "LT-330",
-    "nombre": "Pantalón de tela relaxed Fit",
-    "categoria": "Mujer",
-    "tipo": "Pantalones",
-    "subtipo": "Tela / Gabardina",
-    "estilo": "Wide Leg",
-    "marca": "Otras",
-    "color": "Blanco",
-    "colorHex": "#FFFFFF",
-    "tallas": [
-      "M",
-      "S"
-    ],
-    "imagenes": [
-      "/images/productos/Tela_Blanca_(2).png",
-      "/images/productos/Tela_Blanca.png",
-      "/images/productos/Tela_Blanca_(3).png"
-    ],
-    "precio": 280.0,
-    "tarjeta": 312.0,
-    "descripcion": "Pantalón de pierna ancha para dama en tejido liviano de caída fluida, de corte wide leg holgado (tipo palazzo) y tiro alto con pretina lisa, cierre frontal oculto con botón al tono y ruedo ancho. Pliegues y pinzas verticales sutiles al frente que favorecen la caída desde la cintura. Bolsillos laterales en la costura. Composición: 70% rayón viscosa, 30% lino.",
-    "fecha": "2026-11-06",
-    "sale": false,
-    "prontoVolvera": false,
-    "descuento": null
-  },
-  {
-    "id": 318,
-    "slug": "crop-top-cuello-cuadrado-lt-318",
-    "notionId": "LT-318",
-    "nombre": "Crop Top Cuello Cuadrado",
-    "categoria": "Mujer",
-    "tipo": "Blusas",
-    "subtipo": "",
-    "estilo": "",
-    "marca": "Otras",
-    "color": "Negro / Gris",
-    "colorHex": "#2C2C2C",
-    "tallas": [
-      "L",
-      "M",
-      "S"
-    ],
-    "imagenes": [
-      "/images/productos/ChatGPT_Image_26_ago_2026_19_30_22.png"
-    ],
-    "precio": 175.0,
-    "tarjeta": 195.0,
-    "descripcion": "Crop top de manga corta para dama en tejido rib de tacto suave, de corte corto (cropped) entallado, escote cuadrado amplio y ruedo recto. Ribetes tejidos en contraste blanco que enmarcan el escote, el borde de las mangas y la cintura. Punto acanalado fino (canalé) con elasticidad bidireccional que se amolda al cuerpo.",
-    "fecha": "2026-11-06",
-    "sale": false,
-    "prontoVolvera": false,
-    "descuento": null
-  },
-  {
     "id": 310,
     "slug": "jean-jordache-slim-fit-115-lt-310",
     "notionId": "LT-310",
@@ -1470,60 +1754,6 @@ export const products: Product[] = [
     "precio": 275.0,
     "tarjeta": 296.0,
     "descripcion": "Jean juvenil Jordache línea Basics (modelo 115-D), de corte entallado (slim fit) y tiro medio, en mezclilla flexible con acabado jaspeado, en índigo medio lavado. Cierre de cremallera con botón metálico plateado grabado y cinco presillas. Estructura de cinco bolsillos. Efecto deslavado suave en muslos, pespuntes en tono tabaco, parche tipo piel en camel y etiqueta textil roja en el bolsillo trasero derecho.",
-    "fecha": "2026-11-06",
-    "sale": false,
-    "prontoVolvera": false,
-    "descuento": null
-  },
-  {
-    "id": 161,
-    "slug": "polo-con-borde-a-rayas-u-s-polo-assn-lt-161",
-    "notionId": "LT-161",
-    "nombre": "Polo con borde a rayas",
-    "categoria": "Juvenil",
-    "tipo": "Polos / Camisas / Playeras",
-    "subtipo": "",
-    "estilo": "",
-    "marca": "U.S Polo Assn",
-    "color": "Negro / Gris",
-    "colorHex": "#2C2C2C",
-    "tallas": [
-      "L",
-      "S",
-      "XL"
-    ],
-    "imagenes": [
-      "/images/productos/ChatGPT_Image_14_sept_2026_20_28_15.png"
-    ],
-    "precio": 275.0,
-    "tarjeta": 296.0,
-    "descripcion": "Polo de U.S. Polo Assn. para joven (10-18 años) en tejido de punto piqué suave y transpirable. Corte clásico de manga corta, tapeta frontal de dos botones perlados y cinta interior en contraste vibrante en el cuello. Cuello tipo polo y puños en tejido acanalado con doble línea clara en el filo. Emblema tradicional bordado en contraste en el pecho izquierdo. Composición: 100% algodón.",
-    "fecha": "2026-11-06",
-    "sale": false,
-    "prontoVolvera": false,
-    "descuento": null
-  },
-  {
-    "id": 182,
-    "slug": "sudadera-estilo-universitario-lt-182",
-    "notionId": "LT-182",
-    "nombre": "Sudadera estilo universitario",
-    "categoria": "Juvenil",
-    "tipo": "Chumpas / Suéteres / Sudaderas",
-    "subtipo": "",
-    "estilo": "",
-    "marca": "Otras",
-    "color": "Negro / Gris",
-    "colorHex": "#2C2C2C",
-    "tallas": [
-      "12"
-    ],
-    "imagenes": [
-      "/images/productos/Chaqueta_negra_deportiva_con_textura_y_emblema_H.png"
-    ],
-    "precio": 300.0,
-    "tarjeta": 323.0,
-    "descripcion": "Sudadera juvenil estilo bomber en acabado monocromático, para jóvenes de 10 a 18 años. Cuello alto acanalado con dos líneas blancas, puños y pretina de punto elástico. Parche tipo felpa con la letra H en el pecho izquierdo y cierre frontal completo en contraste claro. Dos bolsillos laterales en diagonal con cremalleras visibles. Composición: 65% poliéster, 35% algodón.",
     "fecha": "2026-11-06",
     "sale": false,
     "prontoVolvera": false,
@@ -1561,27 +1791,57 @@ export const products: Product[] = [
     "descuento": null
   },
   {
-    "id": 203,
-    "slug": "playera-basica-con-rectangulo-jordache-lt-203",
-    "notionId": "LT-203",
-    "nombre": "Playera básica con rectángulo",
-    "categoria": "Infantil",
-    "tipo": "Polos / Camisas / Playeras",
+    "id": 318,
+    "slug": "crop-top-cuello-cuadrado-lt-318",
+    "notionId": "LT-318",
+    "nombre": "Crop Top Cuello Cuadrado",
+    "categoria": "Mujer",
+    "tipo": "Blusas",
     "subtipo": "",
     "estilo": "",
-    "marca": "Jordache",
+    "marca": "Otras",
     "color": "Negro / Gris",
     "colorHex": "#2C2C2C",
     "tallas": [
-      "2",
-      "4"
+      "L",
+      "M",
+      "S"
     ],
     "imagenes": [
-      "/images/productos/(INFANTIL)_Camiseta_Jordache_gris_flotante.png"
+      "/images/productos/ChatGPT_Image_26_ago_2026_19_30_22.png"
     ],
-    "precio": 150.0,
-    "tarjeta": 171.0,
-    "descripcion": "Playera de Jordache para niño (2-8 años) en confección suave, con estampado de efecto tramado. Corte clásico de manga corta, cuello redondo acanalado y costuras reforzadas en hombros y mangas. Bloque rectangular de micro-puntos oscuros en el centro del pecho que enmarca el nombre de la firma y la leyenda New York en contraste claro, con etiqueta textil oscura en el borde inferior izquierdo. Tono gris perla con gráfico en negro y blanco.",
+    "precio": 175.0,
+    "tarjeta": 195.0,
+    "descripcion": "Crop top de manga corta para dama en tejido rib de tacto suave, de corte corto (cropped) entallado, escote cuadrado amplio y ruedo recto. Ribetes tejidos en contraste blanco que enmarcan el escote, el borde de las mangas y la cintura. Punto acanalado fino (canalé) con elasticidad bidireccional que se amolda al cuerpo.",
+    "fecha": "2026-11-06",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 330,
+    "slug": "pantalon-de-tela-relaxed-fit-lt-330",
+    "notionId": "LT-330",
+    "nombre": "Pantalón de tela relaxed Fit",
+    "categoria": "Mujer",
+    "tipo": "Pantalones",
+    "subtipo": "Tela / Gabardina",
+    "estilo": "Wide Leg",
+    "marca": "Otras",
+    "color": "Blanco",
+    "colorHex": "#FFFFFF",
+    "tallas": [
+      "M",
+      "S"
+    ],
+    "imagenes": [
+      "/images/productos/Tela_Blanca_(2).png",
+      "/images/productos/Tela_Blanca.png",
+      "/images/productos/Tela_Blanca_(3).png"
+    ],
+    "precio": 280.0,
+    "tarjeta": 312.0,
+    "descripcion": "Pantalón de pierna ancha para dama en tejido liviano de caída fluida, de corte wide leg holgado (tipo palazzo) y tiro alto con pretina lisa, cierre frontal oculto con botón al tono y ruedo ancho. Pliegues y pinzas verticales sutiles al frente que favorecen la caída desde la cintura. Bolsillos laterales en la costura. Composición: 70% rayón viscosa, 30% lino.",
     "fecha": "2026-11-06",
     "sale": false,
     "prontoVolvera": false,
@@ -1725,33 +1985,6 @@ export const products: Product[] = [
     "descuento": null
   },
   {
-    "id": 137,
-    "slug": "chumpa-acolchada-cuello-alto-jetty-beige-totto-lt-137",
-    "notionId": "LT-137",
-    "nombre": "Chumpa Acolchada cuello alto jetty beige",
-    "categoria": "Hombre",
-    "tipo": "Chumpas",
-    "subtipo": "",
-    "estilo": "",
-    "marca": "Totto",
-    "color": "Beige / Khaki",
-    "colorHex": "#B89B6E",
-    "tallas": [
-      "L",
-      "M"
-    ],
-    "imagenes": [
-      "/images/productos/Chaqueta_acolchada_en_tonos_taupe.png"
-    ],
-    "precio": 750.0,
-    "tarjeta": 798.0,
-    "descripcion": "Chaqueta Jetty acolchada con relleno RPET: frente acolchado para abrigo, mangas y espalda en tejido de punto para flexibilidad. Cuello alto. Bolsillos laterales con cremallera. Confeccionada en mezcla de nylon y poliéster. Regular fit, liviana. Tono beige.",
-    "fecha": "2026-11-03",
-    "sale": false,
-    "prontoVolvera": false,
-    "descuento": null
-  },
-  {
     "id": 53,
     "slug": "camisa-casual-de-cuadros-vichy-ted-lapidus-lt-53",
     "notionId": "LT-53",
@@ -1803,6 +2036,118 @@ export const products: Product[] = [
     "precio": 275.0,
     "tarjeta": 296.0,
     "descripcion": "Moderna, juvenil y con un toque gráfico artístico que aporta dinamismo a cualquier conjunto diario, esta playera de U.S. Polo Assn. destaca por su tipografía cursiva de efecto tricolor en el pecho. Su confección ligera ofrece máxima suavidad y comodidad para el uso cotidiano.\n• Diseño: Corte clásico de manga corta con cuello redondo acanalado y ruedo inferior recto de caída natural.\n• Detalles: Luce un estampado frontal de firma manuscrita dividido en tres tonos en contraste, acompañado del emblema característico de la marca bordado discretamente en la parte inferior izquierda y una pequeña etiqueta lateral.Composición: 90% algodón, 10% poliéster.",
+    "fecha": "2026-11-03",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 137,
+    "slug": "chumpa-acolchada-cuello-alto-jetty-beige-totto-lt-137",
+    "notionId": "LT-137",
+    "nombre": "Chumpa Acolchada cuello alto jetty beige",
+    "categoria": "Hombre",
+    "tipo": "Chumpas",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Totto",
+    "color": "Beige / Khaki",
+    "colorHex": "#B89B6E",
+    "tallas": [
+      "L",
+      "M"
+    ],
+    "imagenes": [
+      "/images/productos/Chaqueta_acolchada_en_tonos_taupe.png"
+    ],
+    "precio": 750.0,
+    "tarjeta": 798.0,
+    "descripcion": "Chaqueta Jetty acolchada con relleno RPET: frente acolchado para abrigo, mangas y espalda en tejido de punto para flexibilidad. Cuello alto. Bolsillos laterales con cremallera. Confeccionada en mezcla de nylon y poliéster. Regular fit, liviana. Tono beige.",
+    "fecha": "2026-11-03",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 168,
+    "slug": "chumpa-acolchada-lt-168",
+    "notionId": "LT-168",
+    "nombre": "Chumpa acolchada",
+    "categoria": "Juvenil",
+    "tipo": "Chumpas / Suéteres / Sudaderas",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Otras",
+    "color": "Negro / Gris",
+    "colorHex": "#2C2C2C",
+    "tallas": [
+      "12",
+      "14",
+      "16"
+    ],
+    "imagenes": [
+      "/images/productos/ChatGPT_Image_26_ago_2026_19_55_58.png"
+    ],
+    "precio": 325.0,
+    "tarjeta": 350.0,
+    "descripcion": "Chumpa acolchada juvenil (10-18 años) con patrón capitonado de líneas curvas, ligera y abrigadora. Corte acolchado de canales horizontales ligeramente curvos con capucha integrada de borde ribeteado, cierre frontal completo y puños elásticos. Dos bolsillos laterales verticales con cierre de cremallera y tiradores en contraste neón. Tono gris pizarra mate.",
+    "fecha": "2026-11-03",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 180,
+    "slug": "playera-manga-larga-u-s-polo-assn-lt-180",
+    "notionId": "LT-180",
+    "nombre": "Playera manga larga",
+    "categoria": "Juvenil",
+    "tipo": "Polos / Camisas / Playeras",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "U.S Polo Assn",
+    "color": "Negro / Gris",
+    "colorHex": "#2C2C2C",
+    "tallas": [
+      "L",
+      "M",
+      "XL"
+    ],
+    "imagenes": [
+      "/images/productos/Camiseta_gris_U.S._Polo_Assn_(1).png"
+    ],
+    "precio": 250.0,
+    "tarjeta": 272.0,
+    "descripcion": "Versátil y perfecta para días frescos o actividades escolares de jóvenes de 10 a 18 años, esta playera de manga larga de U.S. Polo Assn. combina abrigo ligero con un gráfico tricolor de inspiración náutica. Su tejido suave garantiza confort durante todo el día.\n• Diseño: Corte clásico de manga larga con cuello redondo acanalado, cinta interior tricolor en la nuca y puños rectos limpios.\n• Detalles frontales: Incorpora un recuadro rectangular estampado en el pecho dividido en franjas verticales tricolor con el emblema y el nombre de la firma en el centro.Composición: 90% algodón, 10% poliéster.",
+    "fecha": "2026-11-03",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 190,
+    "slug": "camisa-lisa-con-cuello-bordado-catano-kids-lt-190",
+    "notionId": "LT-190",
+    "nombre": "Camisa lisa con cuello bordado",
+    "categoria": "Infantil",
+    "tipo": "Polos / Camisas / Playeras",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Cataño Kids",
+    "color": "Rosa",
+    "colorHex": "#D98A95",
+    "tallas": [
+      "2",
+      "4",
+      "6",
+      "8"
+    ],
+    "imagenes": [
+      "/images/productos/(INFANTIL)_Camisa_infantil_rosa_CATAO_KIDS.png"
+    ],
+    "precio": 200.0,
+    "tarjeta": 223.0,
+    "descripcion": "Camisa de Cataño Kids para niño (2-8 años) en tejido ligero de caída impecable, con sutiles acentos gráficos. Corte clásico de manga larga, cuello inglés con líneas bordadas en contraste en las puntas, tapeta de botones perlados y ruedo redondeado. Forro interior a rayas verticales en el cuello, placa metálica oscura en el pecho izquierdo y mangas ajustables con trabilla y botón. Tono salmón pastel con acentos azul marino y rojo. Composición: 100% algodón.",
     "fecha": "2026-11-03",
     "sale": false,
     "prontoVolvera": false,
@@ -1960,91 +2305,6 @@ export const products: Product[] = [
     "descuento": null
   },
   {
-    "id": 180,
-    "slug": "playera-manga-larga-u-s-polo-assn-lt-180",
-    "notionId": "LT-180",
-    "nombre": "Playera manga larga",
-    "categoria": "Juvenil",
-    "tipo": "Polos / Camisas / Playeras",
-    "subtipo": "",
-    "estilo": "",
-    "marca": "U.S Polo Assn",
-    "color": "Negro / Gris",
-    "colorHex": "#2C2C2C",
-    "tallas": [
-      "L",
-      "M",
-      "XL"
-    ],
-    "imagenes": [
-      "/images/productos/Camiseta_gris_U.S._Polo_Assn_(1).png"
-    ],
-    "precio": 250.0,
-    "tarjeta": 272.0,
-    "descripcion": "Versátil y perfecta para días frescos o actividades escolares de jóvenes de 10 a 18 años, esta playera de manga larga de U.S. Polo Assn. combina abrigo ligero con un gráfico tricolor de inspiración náutica. Su tejido suave garantiza confort durante todo el día.\n• Diseño: Corte clásico de manga larga con cuello redondo acanalado, cinta interior tricolor en la nuca y puños rectos limpios.\n• Detalles frontales: Incorpora un recuadro rectangular estampado en el pecho dividido en franjas verticales tricolor con el emblema y el nombre de la firma en el centro.Composición: 90% algodón, 10% poliéster.",
-    "fecha": "2026-11-03",
-    "sale": false,
-    "prontoVolvera": false,
-    "descuento": null
-  },
-  {
-    "id": 168,
-    "slug": "chumpa-acolchada-lt-168",
-    "notionId": "LT-168",
-    "nombre": "Chumpa acolchada",
-    "categoria": "Juvenil",
-    "tipo": "Chumpas / Suéteres / Sudaderas",
-    "subtipo": "",
-    "estilo": "",
-    "marca": "Otras",
-    "color": "Negro / Gris",
-    "colorHex": "#2C2C2C",
-    "tallas": [
-      "12",
-      "14",
-      "16"
-    ],
-    "imagenes": [
-      "/images/productos/ChatGPT_Image_26_ago_2026_19_55_58.png"
-    ],
-    "precio": 325.0,
-    "tarjeta": 350.0,
-    "descripcion": "Chumpa acolchada juvenil (10-18 años) con patrón capitonado de líneas curvas, ligera y abrigadora. Corte acolchado de canales horizontales ligeramente curvos con capucha integrada de borde ribeteado, cierre frontal completo y puños elásticos. Dos bolsillos laterales verticales con cierre de cremallera y tiradores en contraste neón. Tono gris pizarra mate.",
-    "fecha": "2026-11-03",
-    "sale": false,
-    "prontoVolvera": false,
-    "descuento": null
-  },
-  {
-    "id": 190,
-    "slug": "camisa-lisa-con-cuello-bordado-catano-kids-lt-190",
-    "notionId": "LT-190",
-    "nombre": "Camisa lisa con cuello bordado",
-    "categoria": "Infantil",
-    "tipo": "Polos / Camisas / Playeras",
-    "subtipo": "",
-    "estilo": "",
-    "marca": "Cataño Kids",
-    "color": "Rosa",
-    "colorHex": "#D98A95",
-    "tallas": [
-      "2",
-      "4",
-      "6",
-      "8"
-    ],
-    "imagenes": [
-      "/images/productos/(INFANTIL)_Camisa_infantil_rosa_CATAO_KIDS.png"
-    ],
-    "precio": 200.0,
-    "tarjeta": 223.0,
-    "descripcion": "Camisa de Cataño Kids para niño (2-8 años) en tejido ligero de caída impecable, con sutiles acentos gráficos. Corte clásico de manga larga, cuello inglés con líneas bordadas en contraste en las puntas, tapeta de botones perlados y ruedo redondeado. Forro interior a rayas verticales en el cuello, placa metálica oscura en el pecho izquierdo y mangas ajustables con trabilla y botón. Tono salmón pastel con acentos azul marino y rojo. Composición: 100% algodón.",
-    "fecha": "2026-11-03",
-    "sale": false,
-    "prontoVolvera": false,
-    "descuento": null
-  },
-  {
     "id": 21,
     "slug": "polo-johnny-honeycomb-original-penguin-lt-21",
     "notionId": "LT-21",
@@ -2102,32 +2362,6 @@ export const products: Product[] = [
     "descuento": null
   },
   {
-    "id": 106,
-    "slug": "sueter-tejido-acanalado-lt-106",
-    "notionId": "LT-106",
-    "nombre": "Suéter tejido acanalado",
-    "categoria": "Hombre",
-    "tipo": "Suéteres",
-    "subtipo": "",
-    "estilo": "",
-    "marca": "Otras",
-    "color": "Negro / Gris",
-    "colorHex": "#2C2C2C",
-    "tallas": [
-      "S"
-    ],
-    "imagenes": [
-      "/images/productos/ChatGPT_Image_1_sept_2026_15_47_18.png"
-    ],
-    "precio": 400.0,
-    "tarjeta": 431.0,
-    "descripcion": "Suéter tipo cárdigan en tejido de punto acanalado vertical, de apariencia pulcra. Corte clásico de manga larga con cuello alto acanalado y cierre frontal completo de cremallera metálica hasta el borde superior. Relieve vertical fino con ribete interior a rayas en la zona del cuello. Dos bolsillos laterales verticales integrados en las costuras. Puños y pretina de tejido elástico acanalado (rib).",
-    "fecha": "2026-11-01",
-    "sale": false,
-    "prontoVolvera": false,
-    "descuento": null
-  },
-  {
     "id": 80,
     "slug": "camisa-casual-de-cuadros-manga-corta-levi-s-lt-80",
     "notionId": "LT-80",
@@ -2156,25 +2390,26 @@ export const products: Product[] = [
     "descuento": null
   },
   {
-    "id": 288,
-    "slug": "billetera-de-cuero-cafe-manhattan-lt-288",
-    "notionId": "LT-288",
-    "nombre": "Billetera de cuero café",
+    "id": 106,
+    "slug": "sueter-tejido-acanalado-lt-106",
+    "notionId": "LT-106",
+    "nombre": "Suéter tejido acanalado",
     "categoria": "Hombre",
-    "tipo": "Accesorios",
-    "subtipo": "Billeteras",
+    "tipo": "Suéteres",
+    "subtipo": "",
     "estilo": "",
-    "marca": "Manhattan",
-    "color": "Café",
-    "colorHex": "#5C3317",
-    "tallas": [],
-    "imagenes": [
-      "/images/productos/Billetera_MN-10011DK.webp",
-      "/images/productos/Billetera_MN-10011DK_1.webp"
+    "marca": "Otras",
+    "color": "Negro / Gris",
+    "colorHex": "#2C2C2C",
+    "tallas": [
+      "S"
     ],
-    "precio": 250.0,
-    "tarjeta": 272.0,
-    "descripcion": "Conoce nuestra BILLETERA MANHATTAN, es un accesorio elegante, tiene un tamaño compacto y ligero, que cabe fácilmente en el bolsillo, cuenta con varios espacios para tarjetas. Es una opción ideal para los hombres que buscan un accesorio funcional que les facilite el manejo de su dinero y tarjetas.",
+    "imagenes": [
+      "/images/productos/ChatGPT_Image_1_sept_2026_15_47_18.png"
+    ],
+    "precio": 400.0,
+    "tarjeta": 431.0,
+    "descripcion": "Suéter tipo cárdigan en tejido de punto acanalado vertical, de apariencia pulcra. Corte clásico de manga larga con cuello alto acanalado y cierre frontal completo de cremallera metálica hasta el borde superior. Relieve vertical fino con ribete interior a rayas en la zona del cuello. Dos bolsillos laterales verticales integrados en las costuras. Puños y pretina de tejido elástico acanalado (rib).",
     "fecha": "2026-11-01",
     "sale": false,
     "prontoVolvera": false,
@@ -2213,33 +2448,26 @@ export const products: Product[] = [
     "descuento": null
   },
   {
-    "id": 130,
-    "slug": "chaqueta-bomber-kenneth-cole-lt-130",
-    "notionId": "LT-130",
-    "nombre": "Chaqueta Bomber",
+    "id": 288,
+    "slug": "billetera-de-cuero-cafe-manhattan-lt-288",
+    "notionId": "LT-288",
+    "nombre": "Billetera de cuero café",
     "categoria": "Hombre",
-    "tipo": "Chumpas",
-    "subtipo": "",
+    "tipo": "Accesorios",
+    "subtipo": "Billeteras",
     "estilo": "",
-    "marca": "Kenneth Cole",
-    "color": "Negro / Gris",
-    "colorHex": "#2C2C2C",
-    "tallas": [
-      "L",
-      "M",
-      "XL"
-    ],
+    "marca": "Manhattan",
+    "color": "Café",
+    "colorHex": "#5C3317",
+    "tallas": [],
     "imagenes": [
-      "/images/productos/FK37DR17_BLACK_3.webp",
-      "/images/productos/FK37DR17_BLACK_6.webp",
-      "/images/productos/FK37DR17_BLACK_1.webp",
-      "/images/productos/FK37DR17_BLACK_2.webp",
-      "/images/productos/ChatGPT_Image_13_sept_2026_19_22_38.png"
+      "/images/productos/Billetera_MN-10011DK.webp",
+      "/images/productos/Billetera_MN-10011DK_1.webp"
     ],
-    "precio": 725.0,
-    "tarjeta": 772.0,
-    "descripcion": "Chaqueta bomber para hombre de ajuste moderno, confeccionada en tejido plano que aporta ligereza y transpirabilidad. Diseño de manga larga y cuello redondo, de estética contemporánea y versátil. Composición: 90% poliéster y 10% spandex, para elasticidad y durabilidad.",
-    "fecha": "2026-10-31",
+    "precio": 250.0,
+    "tarjeta": 272.0,
+    "descripcion": "Conoce nuestra BILLETERA MANHATTAN, es un accesorio elegante, tiene un tamaño compacto y ligero, que cabe fácilmente en el bolsillo, cuenta con varios espacios para tarjetas. Es una opción ideal para los hombres que buscan un accesorio funcional que les facilite el manejo de su dinero y tarjetas.",
+    "fecha": "2026-11-01",
     "sale": false,
     "prontoVolvera": false,
     "descuento": null
@@ -2274,28 +2502,32 @@ export const products: Product[] = [
     "descuento": null
   },
   {
-    "id": 173,
-    "slug": "playera-con-estampado-de-franjas-u-s-polo-assn-lt-173",
-    "notionId": "LT-173",
-    "nombre": "Playera con estampado de franjas",
-    "categoria": "Juvenil",
-    "tipo": "Polos / Camisas / Playeras",
+    "id": 130,
+    "slug": "chaqueta-bomber-kenneth-cole-lt-130",
+    "notionId": "LT-130",
+    "nombre": "Chaqueta Bomber",
+    "categoria": "Hombre",
+    "tipo": "Chumpas",
     "subtipo": "",
     "estilo": "",
-    "marca": "U.S Polo Assn",
-    "color": "Azul / Celeste",
-    "colorHex": "#1B3A6B",
+    "marca": "Kenneth Cole",
+    "color": "Negro / Gris",
+    "colorHex": "#2C2C2C",
     "tallas": [
       "L",
       "M",
-      "S"
+      "XL"
     ],
     "imagenes": [
-      "/images/productos/Camiseta_negra_U.S._Polo_Assn.png"
+      "/images/productos/FK37DR17_BLACK_3.webp",
+      "/images/productos/FK37DR17_BLACK_6.webp",
+      "/images/productos/FK37DR17_BLACK_1.webp",
+      "/images/productos/FK37DR17_BLACK_2.webp",
+      "/images/productos/ChatGPT_Image_13_sept_2026_19_22_38.png"
     ],
-    "precio": 250.0,
-    "tarjeta": 272.0,
-    "descripcion": "Sobria y con un gráfico de líneas horizontales que aporta estructura visual para jóvenes de 10 a 18 años, esta playera de U.S. Polo Assn. es fácil de combinar con cualquier prenda inferior. Su tejido de punto suave asegura frescura y confort durante todo el día.\n• Diseño: Corte clásico de manga corta con cuello redondo acanalado y cinta interior tricolor en la zona del cuello.\n• Detalles frontales: Incorpora un recuadro de franjas horizontales en contraste sobre el pecho con el nombre de la firma a la izquierda y el emblema clásico superpuesto a la derecha.",
+    "precio": 725.0,
+    "tarjeta": 772.0,
+    "descripcion": "Chaqueta bomber para hombre de ajuste moderno, confeccionada en tejido plano que aporta ligereza y transpirabilidad. Diseño de manga larga y cuello redondo, de estética contemporánea y versátil. Composición: 90% poliéster y 10% spandex, para elasticidad y durabilidad.",
     "fecha": "2026-10-31",
     "sale": false,
     "prontoVolvera": false,
@@ -2325,6 +2557,34 @@ export const products: Product[] = [
     "precio": 400.0,
     "tarjeta": 431.0,
     "descripcion": "Chumpa acolchada juvenil (8-18 años) de Hummer Jeans, confección ligera que conserva el calor. Silueta acolchada de canales horizontales con cierre frontal completo de cremallera oscura y puños elásticos ajustados. Franja horizontal oscura en el pecho izquierdo con el nombre de la marca en relieve al tono y cuello alto acanalado bicolor. Dos bolsillos laterales verticales de ribete con broches de presión.",
+    "fecha": "2026-10-31",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 173,
+    "slug": "playera-con-estampado-de-franjas-u-s-polo-assn-lt-173",
+    "notionId": "LT-173",
+    "nombre": "Playera con estampado de franjas",
+    "categoria": "Juvenil",
+    "tipo": "Polos / Camisas / Playeras",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "U.S Polo Assn",
+    "color": "Azul / Celeste",
+    "colorHex": "#1B3A6B",
+    "tallas": [
+      "L",
+      "M",
+      "S"
+    ],
+    "imagenes": [
+      "/images/productos/Camiseta_negra_U.S._Polo_Assn.png"
+    ],
+    "precio": 250.0,
+    "tarjeta": 272.0,
+    "descripcion": "Sobria y con un gráfico de líneas horizontales que aporta estructura visual para jóvenes de 10 a 18 años, esta playera de U.S. Polo Assn. es fácil de combinar con cualquier prenda inferior. Su tejido de punto suave asegura frescura y confort durante todo el día.\n• Diseño: Corte clásico de manga corta con cuello redondo acanalado y cinta interior tricolor en la zona del cuello.\n• Detalles frontales: Incorpora un recuadro de franjas horizontales en contraste sobre el pecho con el nombre de la firma a la izquierda y el emblema clásico superpuesto a la derecha.",
     "fecha": "2026-10-31",
     "sale": false,
     "prontoVolvera": false,
@@ -2444,6 +2704,38 @@ export const products: Product[] = [
     "descuento": null
   },
   {
+    "id": 263,
+    "slug": "jean-jordache-slim-fit-115-lt-263",
+    "notionId": "LT-263",
+    "nombre": "Jean Jordache Slim Fit 115",
+    "categoria": "Juvenil",
+    "tipo": "Pantalones",
+    "subtipo": "Jeans",
+    "estilo": "Slim",
+    "marca": "Jordache",
+    "color": "Azul / Celeste",
+    "colorHex": "#1B3A6B",
+    "tallas": [
+      "10",
+      "12",
+      "14",
+      "16"
+    ],
+    "imagenes": [
+      "/images/productos/Vaqueros_Jordache_sobre_fondo_claro.png",
+      "/images/productos/Vaqueros_Jordache_clsicos_sobre_fondo_neutro.png",
+      "/images/productos/Vaqueros_ndigo_con_etiqueta_Lordache.png",
+      "/images/productos/jordache_52J-115-DD_espalda_fondo_blanco.png"
+    ],
+    "precio": 275.0,
+    "tarjeta": 296.0,
+    "descripcion": "Jean juvenil Jordache línea Basics (modelo 115-DD), de corte entallado (slim fit) y tiro medio, con ajuste moderno en mezclilla flexible, en índigo medio lavado con desgaste sutil. Cierre de cremallera con botón metálico oscuro grabado y cinco presillas. Estructura de cinco bolsillos. Pespuntes en tono tabaco, parche tipo piel en camel y etiqueta textil roja en el bolsillo trasero derecho.",
+    "fecha": "2026-10-30",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
     "id": 281,
     "slug": "cincho-de-vestir-reversible-manhattan-lt-281",
     "notionId": "LT-281",
@@ -2520,38 +2812,6 @@ export const products: Product[] = [
     "precio": 495.0,
     "tarjeta": 533.0,
     "descripcion": "Chumpa con capucha Totto para dama en tejido afelpado, de corte regular ligeramente entallado, manga larga, capucha forrada con cordones ajustables, cierre frontal completo y pretina acanalada, en rosa pastel empolvado. Bolsillos frontales tipo canguro con cremallera central. Puños y cintura en acanalado (rib) y parche circular en la manga izquierda. Composición: 60% algodón, 40% poliéster.",
-    "fecha": "2026-10-30",
-    "sale": false,
-    "prontoVolvera": false,
-    "descuento": null
-  },
-  {
-    "id": 263,
-    "slug": "jean-jordache-slim-fit-115-lt-263",
-    "notionId": "LT-263",
-    "nombre": "Jean Jordache Slim Fit 115",
-    "categoria": "Juvenil",
-    "tipo": "Pantalones",
-    "subtipo": "Jeans",
-    "estilo": "Slim",
-    "marca": "Jordache",
-    "color": "Azul / Celeste",
-    "colorHex": "#1B3A6B",
-    "tallas": [
-      "10",
-      "12",
-      "14",
-      "16"
-    ],
-    "imagenes": [
-      "/images/productos/Vaqueros_Jordache_sobre_fondo_claro.png",
-      "/images/productos/Vaqueros_Jordache_clsicos_sobre_fondo_neutro.png",
-      "/images/productos/Vaqueros_ndigo_con_etiqueta_Lordache.png",
-      "/images/productos/jordache_52J-115-DD_espalda_fondo_blanco.png"
-    ],
-    "precio": 275.0,
-    "tarjeta": 296.0,
-    "descripcion": "Jean juvenil Jordache línea Basics (modelo 115-DD), de corte entallado (slim fit) y tiro medio, con ajuste moderno en mezclilla flexible, en índigo medio lavado con desgaste sutil. Cierre de cremallera con botón metálico oscuro grabado y cinco presillas. Estructura de cinco bolsillos. Pespuntes en tono tabaco, parche tipo piel en camel y etiqueta textil roja en el bolsillo trasero derecho.",
     "fecha": "2026-10-30",
     "sale": false,
     "prontoVolvera": false,
@@ -2705,31 +2965,6 @@ export const products: Product[] = [
     "descuento": null
   },
   {
-    "id": 289,
-    "slug": "billetera-de-cuero-negra-manhattan-lt-289",
-    "notionId": "LT-289",
-    "nombre": "Billetera de cuero negra",
-    "categoria": "Hombre",
-    "tipo": "Accesorios",
-    "subtipo": "Billeteras",
-    "estilo": "",
-    "marca": "Manhattan",
-    "color": "Negro / Gris",
-    "colorHex": "#2C2C2C",
-    "tallas": [],
-    "imagenes": [
-      "/images/productos/Billetera_MN-10012NG.webp",
-      "/images/productos/Billetera_MN-10012NG_1.webp"
-    ],
-    "precio": 250.0,
-    "tarjeta": 272.0,
-    "descripcion": "Conoce nuestra BILLETERA MANHATTAN, es un accesorio elegante, tiene un tamaño compacto y ligero, que cabe fácilmente en el bolsillo, cuenta con varios espacios para tarjetas.\n\nEs una opción ideal para los hombres que buscan un accesorio funcional que les facilite el manejo de su dinero y tarjetas.\n\n100% Cuero",
-    "fecha": "2026-10-28",
-    "sale": false,
-    "prontoVolvera": false,
-    "descuento": null
-  },
-  {
     "id": 163,
     "slug": "polo-estilo-deportiva-universitario-u-s-polo-assn-lt-163",
     "notionId": "LT-163",
@@ -2758,34 +2993,26 @@ export const products: Product[] = [
     "descuento": null
   },
   {
-    "id": 148,
-    "slug": "chumpa-acolchada-termolight-2-0-azul-totto-lt-148",
-    "notionId": "LT-148",
-    "nombre": "Chumpa Acolchada Termolight 2.0 Azul",
+    "id": 289,
+    "slug": "billetera-de-cuero-negra-manhattan-lt-289",
+    "notionId": "LT-289",
+    "nombre": "Billetera de cuero negra",
     "categoria": "Hombre",
-    "tipo": "Chumpas",
-    "subtipo": "",
+    "tipo": "Accesorios",
+    "subtipo": "Billeteras",
     "estilo": "",
-    "marca": "Totto",
-    "color": "Azul / Celeste",
-    "colorHex": "#1B3A6B",
-    "tallas": [
-      "L",
-      "M",
-      "S",
-      "XL"
-    ],
+    "marca": "Manhattan",
+    "color": "Negro / Gris",
+    "colorHex": "#2C2C2C",
+    "tallas": [],
     "imagenes": [
-      "/images/productos/RA41743-2520-Z71L_1.webp",
-      "/images/productos/RA41743-2520-Z71L_5.webp",
-      "/images/productos/RA41743-2520-Z71L_4.webp",
-      "/images/productos/RA41743-2520-Z71L_3.webp",
-      "/images/productos/RA41743-2520-Z71L_7.webp"
+      "/images/productos/Billetera_MN-10012NG.webp",
+      "/images/productos/Billetera_MN-10012NG_1.webp"
     ],
-    "precio": 750.0,
-    "tarjeta": 798.0,
-    "descripcion": "Chamarra acolchada Termolight 2.0 ultraliviana con relleno RPET y print interno metalizado que retiene el calor. Bolsillos ocultos con cremallera, puños internos ajustables que bloquean el viento y se pliega en su bolsa. Bolsillo secreto, regular fit. Material: exterior poliamida 100%; forro poliéster 100%; relleno poliéster 100%. Tono azul.",
-    "fecha": "2026-10-27",
+    "precio": 250.0,
+    "tarjeta": 272.0,
+    "descripcion": "Conoce nuestra BILLETERA MANHATTAN, es un accesorio elegante, tiene un tamaño compacto y ligero, que cabe fácilmente en el bolsillo, cuenta con varios espacios para tarjetas.\n\nEs una opción ideal para los hombres que buscan un accesorio funcional que les facilite el manejo de su dinero y tarjetas.\n\n100% Cuero",
+    "fecha": "2026-10-28",
     "sale": false,
     "prontoVolvera": false,
     "descuento": null
@@ -2850,89 +3077,33 @@ export const products: Product[] = [
     "descuento": null
   },
   {
-    "id": 240,
-    "slug": "jean-511-slim-fit-performance-cool-men-s-levi-s-lt-240",
-    "notionId": "LT-240",
-    "nombre": "Jean 511™ Slim Fit Performance Cool Men's",
+    "id": 148,
+    "slug": "chumpa-acolchada-termolight-2-0-azul-totto-lt-148",
+    "notionId": "LT-148",
+    "nombre": "Chumpa Acolchada Termolight 2.0 Azul",
     "categoria": "Hombre",
-    "tipo": "Pantalones",
-    "subtipo": "Jeans",
-    "estilo": "511",
-    "marca": "Levi's",
-    "color": "Azul / Celeste",
-    "colorHex": "#1B3A6B",
-    "tallas": [
-      "30",
-      "31",
-      "32",
-      "33",
-      "34"
-    ],
-    "imagenes": [
-      "/images/productos/511-6321.jpg",
-      "/images/productos/511-6321(3).jpg",
-      "/images/productos/511-6321(2).jpg",
-      "/images/productos/511-6321(1).jpg"
-    ],
-    "precio": 735.0,
-    "tarjeta": 779.0,
-    "descripcion": "Jean Levi's 511™ Slim de corte moderno ajustado, que se estrecha en cadera y muslo pero mantiene espacio. Acabado con la icónica costura arqueada. Confeccionado con Performance Cool, tecnología transpirable y ligera que absorbe la humedad, con un toque de elasticidad. Estilo n.° 6321. Color: River Bank Cool (lavado oscuro).",
-    "fecha": "2026-10-27",
-    "sale": false,
-    "prontoVolvera": false,
-    "descuento": null
-  },
-  {
-    "id": 304,
-    "slug": "3pack-de-calcetas-altas-pepe-lt-304",
-    "notionId": "LT-304",
-    "nombre": "3Pack de Calcetas Altas",
-    "categoria": "Hombre",
-    "tipo": "Ropa Interior",
-    "subtipo": "Calcetines",
+    "tipo": "Chumpas",
+    "subtipo": "",
     "estilo": "",
-    "marca": "Pepe",
-    "color": "Negro / Gris",
-    "colorHex": "#2C2C2C",
-    "tallas": [],
-    "imagenes": [
-      "/images/productos/Tres_calcetines_negros_Pepe_acanalados.png"
-    ],
-    "precio": 79.0,
-    "tarjeta": null,
-    "descripcion": "Calcetas altas de hombre, con sellos de marca en tono contraste y efecto acanalado en la parte superior. Estas medias elaboradas en mezcla de algodón especial y fibras de bambú, ligeramente sedosos para darte comodidad; flexibles, confortables y sobre todo transpirables para brindarte frescura.",
-    "fecha": "2026-10-27",
-    "sale": false,
-    "prontoVolvera": false,
-    "descuento": null
-  },
-  {
-    "id": 265,
-    "slug": "jean-pepe-vi228-skinny-fit-lt-265",
-    "notionId": "LT-265",
-    "nombre": "Jean Pepe VI228 Skinny Fit",
-    "categoria": "Juvenil",
-    "tipo": "Pantalones",
-    "subtipo": "Jeans",
-    "estilo": "Skinny",
-    "marca": "Pepe",
+    "marca": "Totto",
     "color": "Azul / Celeste",
     "colorHex": "#1B3A6B",
     "tallas": [
-      "10",
-      "12",
-      "14",
-      "16"
+      "L",
+      "M",
+      "S",
+      "XL"
     ],
     "imagenes": [
-      "/images/productos/Vaqueros_ndigo_de_corte_slim.png",
-      "/images/productos/Jeans_ndigo_con_detalles_de_cuero_y_costuras_contrastantes.png",
-      "/images/productos/Jeans_Pepe_VI228_Skinny020(2).png",
-      "/images/productos/Jeans_Pepe_VI228_Skinny020(1).png"
+      "/images/productos/RA41743-2520-Z71L_1.webp",
+      "/images/productos/RA41743-2520-Z71L_5.webp",
+      "/images/productos/RA41743-2520-Z71L_4.webp",
+      "/images/productos/RA41743-2520-Z71L_3.webp",
+      "/images/productos/RA41743-2520-Z71L_7.webp"
     ],
-    "precio": 275.0,
-    "tarjeta": 296.0,
-    "descripcion": "Jean Pepe (modelo VI228) de corte súper ajustado (skinny fit) y tiro medio, con acabado uniforme sin desgaste marcado, en índigo oscuro profundo. Cierre de cremallera con botón metálico oscuro grabado y cinco presillas. Estructura clásica de cinco bolsillos. Pespuntes en tono tabaco, parche tipo piel grabado con el monograma y pestaña textil blanca en el bolsillo trasero derecho.",
+    "precio": 750.0,
+    "tarjeta": 798.0,
+    "descripcion": "Chamarra acolchada Termolight 2.0 ultraliviana con relleno RPET y print interno metalizado que retiene el calor. Bolsillos ocultos con cremallera, puños internos ajustables que bloquean el viento y se pliega en su bolsa. Bolsillo secreto, regular fit. Material: exterior poliamida 100%; forro poliéster 100%; relleno poliéster 100%. Tono azul.",
     "fecha": "2026-10-27",
     "sale": false,
     "prontoVolvera": false,
@@ -2989,6 +3160,95 @@ export const products: Product[] = [
     "precio": 240.0,
     "tarjeta": 259.0,
     "descripcion": "Polo de U.S. Polo Assn. para niño (2-8 años) de inspiración náutica, en tejido de punto piqué transpirable y suave. Corte clásico de manga corta, cuello y puños acanalados, tapeta de dos botones perlados, cinta interior tricolor en la nuca y aberturas laterales en el ruedo. Nombre de la firma bordado en relieve al tono, franja horizontal bicolor en el costado izquierdo y emblema clásico bordado en blanco. Tono azul marino con bloques en blanco y rojo carmesí.",
+    "fecha": "2026-10-27",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 240,
+    "slug": "jean-511-slim-fit-performance-cool-men-s-levi-s-lt-240",
+    "notionId": "LT-240",
+    "nombre": "Jean 511™ Slim Fit Performance Cool Men's",
+    "categoria": "Hombre",
+    "tipo": "Pantalones",
+    "subtipo": "Jeans",
+    "estilo": "511",
+    "marca": "Levi's",
+    "color": "Azul / Celeste",
+    "colorHex": "#1B3A6B",
+    "tallas": [
+      "30",
+      "31",
+      "32",
+      "33",
+      "34"
+    ],
+    "imagenes": [
+      "/images/productos/511-6321.jpg",
+      "/images/productos/511-6321(3).jpg",
+      "/images/productos/511-6321(2).jpg",
+      "/images/productos/511-6321(1).jpg"
+    ],
+    "precio": 735.0,
+    "tarjeta": 779.0,
+    "descripcion": "Jean Levi's 511™ Slim de corte moderno ajustado, que se estrecha en cadera y muslo pero mantiene espacio. Acabado con la icónica costura arqueada. Confeccionado con Performance Cool, tecnología transpirable y ligera que absorbe la humedad, con un toque de elasticidad. Estilo n.° 6321. Color: River Bank Cool (lavado oscuro).",
+    "fecha": "2026-10-27",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 265,
+    "slug": "jean-pepe-vi228-skinny-fit-lt-265",
+    "notionId": "LT-265",
+    "nombre": "Jean Pepe VI228 Skinny Fit",
+    "categoria": "Juvenil",
+    "tipo": "Pantalones",
+    "subtipo": "Jeans",
+    "estilo": "Skinny",
+    "marca": "Pepe",
+    "color": "Azul / Celeste",
+    "colorHex": "#1B3A6B",
+    "tallas": [
+      "10",
+      "12",
+      "14",
+      "16"
+    ],
+    "imagenes": [
+      "/images/productos/Vaqueros_ndigo_de_corte_slim.png",
+      "/images/productos/Jeans_ndigo_con_detalles_de_cuero_y_costuras_contrastantes.png",
+      "/images/productos/Jeans_Pepe_VI228_Skinny020(2).png",
+      "/images/productos/Jeans_Pepe_VI228_Skinny020(1).png"
+    ],
+    "precio": 275.0,
+    "tarjeta": 296.0,
+    "descripcion": "Jean Pepe (modelo VI228) de corte súper ajustado (skinny fit) y tiro medio, con acabado uniforme sin desgaste marcado, en índigo oscuro profundo. Cierre de cremallera con botón metálico oscuro grabado y cinco presillas. Estructura clásica de cinco bolsillos. Pespuntes en tono tabaco, parche tipo piel grabado con el monograma y pestaña textil blanca en el bolsillo trasero derecho.",
+    "fecha": "2026-10-27",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 304,
+    "slug": "3pack-de-calcetas-altas-pepe-lt-304",
+    "notionId": "LT-304",
+    "nombre": "3Pack de Calcetas Altas",
+    "categoria": "Hombre",
+    "tipo": "Ropa Interior",
+    "subtipo": "Calcetines",
+    "estilo": "",
+    "marca": "Pepe",
+    "color": "Negro / Gris",
+    "colorHex": "#2C2C2C",
+    "tallas": [],
+    "imagenes": [
+      "/images/productos/Tres_calcetines_negros_Pepe_acanalados.png"
+    ],
+    "precio": 79.0,
+    "tarjeta": null,
+    "descripcion": "Calcetas altas de hombre, con sellos de marca en tono contraste y efecto acanalado en la parte superior. Estas medias elaboradas en mezcla de algodón especial y fibras de bambú, ligeramente sedosos para darte comodidad; flexibles, confortables y sobre todo transpirables para brindarte frescura.",
     "fecha": "2026-10-27",
     "sale": false,
     "prontoVolvera": false,
@@ -3114,6 +3374,35 @@ export const products: Product[] = [
     "descuento": null
   },
   {
+    "id": 157,
+    "slug": "camisa-a-cuadros-diagonales-catano-kids-lt-157",
+    "notionId": "LT-157",
+    "nombre": "Camisa a cuadros diagonales",
+    "categoria": "Juvenil",
+    "tipo": "Polos / Camisas / Playeras",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Cataño Kids",
+    "color": "Azul / Celeste",
+    "colorHex": "#1B3A6B",
+    "tallas": [
+      "10",
+      "12",
+      "14",
+      "16"
+    ],
+    "imagenes": [
+      "/images/productos/(INFANTIL_y_J)_Camisa_a_cuadros_Catao_Kids.png"
+    ],
+    "precio": 225.0,
+    "tarjeta": 245.0,
+    "descripcion": "Camisa de Cataño Kids para joven (10-18 años) en confección ligera, con cuadros orientados en diagonal en el torso. Corte clásico de manga larga, cuello inglés tradicional, tapeta de botones perlados y ruedo redondeado. Dos bolsillos frontales de parche con solapa abotonada y puños abotonados con abertura reforzada. Tono crema con cuadros en azul cobalto y gris acero.",
+    "fecha": "2026-10-25",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
     "id": 269,
     "slug": "gorra-ajustable-totto-lt-269",
     "notionId": "LT-269",
@@ -3199,63 +3488,6 @@ export const products: Product[] = [
     "descuento": null
   },
   {
-    "id": 157,
-    "slug": "camisa-a-cuadros-diagonales-catano-kids-lt-157",
-    "notionId": "LT-157",
-    "nombre": "Camisa a cuadros diagonales",
-    "categoria": "Juvenil",
-    "tipo": "Polos / Camisas / Playeras",
-    "subtipo": "",
-    "estilo": "",
-    "marca": "Cataño Kids",
-    "color": "Azul / Celeste",
-    "colorHex": "#1B3A6B",
-    "tallas": [
-      "10",
-      "12",
-      "14",
-      "16"
-    ],
-    "imagenes": [
-      "/images/productos/(INFANTIL_y_J)_Camisa_a_cuadros_Catao_Kids.png"
-    ],
-    "precio": 225.0,
-    "tarjeta": 245.0,
-    "descripcion": "Camisa de Cataño Kids para joven (10-18 años) en confección ligera, con cuadros orientados en diagonal en el torso. Corte clásico de manga larga, cuello inglés tradicional, tapeta de botones perlados y ruedo redondeado. Dos bolsillos frontales de parche con solapa abotonada y puños abotonados con abertura reforzada. Tono crema con cuadros en azul cobalto y gris acero.",
-    "fecha": "2026-10-25",
-    "sale": false,
-    "prontoVolvera": false,
-    "descuento": null
-  },
-  {
-    "id": 131,
-    "slug": "chaqueta-liviana-barbadelo-dougger-lt-131",
-    "notionId": "LT-131",
-    "nombre": "Chaqueta Liviana BARBADELO",
-    "categoria": "Hombre",
-    "tipo": "Chumpas",
-    "subtipo": "",
-    "estilo": "",
-    "marca": "Dougger",
-    "color": "Azul / Celeste",
-    "colorHex": "#1B3A6B",
-    "tallas": [
-      "M",
-      "S"
-    ],
-    "imagenes": [
-      "/images/productos/Chaqueta_bomber_azul_marino_DOUGGER.png",
-      "/images/productos/Primer_plano_de_cuello_de_chaqueta_azul_marino.png"
-    ],
-    "precio": 700.0,
-    "tarjeta": 745.0,
-    "descripcion": "Chaqueta liviana de nylon resistente para hombre, de corte regular y ajuste cómodo. Cuello alto que ofrece protección contra el viento y el frío. Incluye un bolsillo de seguridad para objetos personales. Material ligero y duradero, fácil de transportar, para el uso diario.",
-    "fecha": "2026-10-24",
-    "sale": false,
-    "prontoVolvera": false,
-    "descuento": null
-  },
-  {
     "id": 12,
     "slug": "polo-interlock-tipo-sweater-celeste-original-penguin-lt-12",
     "notionId": "LT-12",
@@ -3285,30 +3517,28 @@ export const products: Product[] = [
     "descuento": null
   },
   {
-    "id": 251,
-    "slug": "jean-levi-s-502-tapered-fit-lt-251",
-    "notionId": "LT-251",
-    "nombre": "Jean Levi's 502 Tapered Fit",
+    "id": 131,
+    "slug": "chaqueta-liviana-barbadelo-dougger-lt-131",
+    "notionId": "LT-131",
+    "nombre": "Chaqueta Liviana BARBADELO",
     "categoria": "Hombre",
-    "tipo": "Pantalones",
-    "subtipo": "Jeans",
-    "estilo": "502",
-    "marca": "Levi's",
+    "tipo": "Chumpas",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Dougger",
     "color": "Azul / Celeste",
     "colorHex": "#1B3A6B",
     "tallas": [
-      "30",
-      "32",
-      "34"
+      "M",
+      "S"
     ],
     "imagenes": [
-      "/images/productos/502-29507-1260.jpg",
-      "/images/productos/502-29507-1260(1).jpg",
-      "/images/productos/502-29507-1260(2).webp"
+      "/images/productos/Chaqueta_bomber_azul_marino_DOUGGER.png",
+      "/images/productos/Primer_plano_de_cuello_de_chaqueta_azul_marino.png"
     ],
-    "precio": 735.0,
-    "tarjeta": 779.0,
-    "descripcion": "Jean Levi's 502™ Taper de corte ajustado pero con espacio para comodidad y pierna cónica estilizada, una alternativa moderna a los jeans rectos. Confeccionado con un toque de elasticidad y fabricado con agua reciclada. Estilo n.° 1260. Color: Encendido y apagado (lavado oscuro, elástico).",
+    "precio": 700.0,
+    "tarjeta": 745.0,
+    "descripcion": "Chaqueta liviana de nylon resistente para hombre, de corte regular y ajuste cómodo. Cuello alto que ofrece protección contra el viento y el frío. Incluye un bolsillo de seguridad para objetos personales. Material ligero y duradero, fácil de transportar, para el uso diario.",
     "fecha": "2026-10-24",
     "sale": false,
     "prontoVolvera": false,
@@ -3369,6 +3599,36 @@ export const products: Product[] = [
     "descuento": null
   },
   {
+    "id": 251,
+    "slug": "jean-levi-s-502-tapered-fit-lt-251",
+    "notionId": "LT-251",
+    "nombre": "Jean Levi's 502 Tapered Fit",
+    "categoria": "Hombre",
+    "tipo": "Pantalones",
+    "subtipo": "Jeans",
+    "estilo": "502",
+    "marca": "Levi's",
+    "color": "Azul / Celeste",
+    "colorHex": "#1B3A6B",
+    "tallas": [
+      "30",
+      "32",
+      "34"
+    ],
+    "imagenes": [
+      "/images/productos/502-29507-1260.jpg",
+      "/images/productos/502-29507-1260(1).jpg",
+      "/images/productos/502-29507-1260(2).webp"
+    ],
+    "precio": 735.0,
+    "tarjeta": 779.0,
+    "descripcion": "Jean Levi's 502™ Taper de corte ajustado pero con espacio para comodidad y pierna cónica estilizada, una alternativa moderna a los jeans rectos. Confeccionado con un toque de elasticidad y fabricado con agua reciclada. Estilo n.° 1260. Color: Encendido y apagado (lavado oscuro, elástico).",
+    "fecha": "2026-10-24",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
     "id": 95,
     "slug": "playera-basica-algodon-organico-black-original-penguin-lt-95",
     "notionId": "LT-95",
@@ -3399,26 +3659,30 @@ export const products: Product[] = [
     "descuento": null
   },
   {
-    "id": 335,
-    "slug": "jean-bootcut-fit-colombiano-tiro-alto-lt-335",
-    "notionId": "LT-335",
-    "nombre": "Jean Bootcut Fit Colombiano Tiro Alto",
-    "categoria": "Mujer",
-    "tipo": "Pantalones",
-    "subtipo": "Jeans",
-    "estilo": "Bootcut",
-    "marca": "Otras",
-    "color": "Azul / Celeste",
-    "colorHex": "#1B3A6B",
+    "id": 159,
+    "slug": "camisa-casual-a-cuadros-hummer-jeans-lt-159",
+    "notionId": "LT-159",
+    "nombre": "Camisa casual a cuadros",
+    "categoria": "Juvenil",
+    "tipo": "Polos / Camisas / Playeras",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Hummer Jeans",
+    "color": "Rojo / Corinto",
+    "colorHex": "#7B1E2C",
     "tallas": [
-      "6"
+      "12",
+      "14",
+      "16"
     ],
     "imagenes": [
-      "/images/productos/ChatGPT_Image_10_sept_2026_17_32_57.png"
+      "/images/productos/Camisa_a_cuadros_roja_y_azul.png",
+      "/images/productos/Detalle_de_dobladillo_de_camisa_de_cuadros.png",
+      "/images/productos/Camisa_de_cuadros_rojos_y_azul_marino.png"
     ],
-    "precio": 550.0,
-    "tarjeta": 592.0,
-    "descripcion": "Jean acampanado clásico de tiro alto para dama en mezclilla suave de buena estructura, de corte flare pronunciado con sujeción firme en el abdomen y caída amplia desde la rodilla. Pretina ancha, cierre de cremallera con triple botón metálico y ruedo ancho de doble costura. Bolsillos delanteros curvos con bolsillo monedero y remache cobrizo. Pespuntes en contraste claro.",
+    "precio": 275.0,
+    "tarjeta": 296.0,
+    "descripcion": "Camisa de Hummer Jeans para joven (10-18 años) en confección ligera, con entramado de cuadros. Corte clásico de manga corta, cuello inglés abotonado (button-down), tapeta de botones perlados y ruedo redondeado. Bolsillo de parche en el pecho izquierdo con el patrón en diagonal, forro interior celeste con cinta roja en el cuello y nombre de la firma bordado verticalmente en el costado inferior derecho. Tono blanco con cuadros en rojo carmesí y azul marino.",
     "fecha": "2026-10-23",
     "sale": false,
     "prontoVolvera": false,
@@ -3457,30 +3721,26 @@ export const products: Product[] = [
     "descuento": null
   },
   {
-    "id": 159,
-    "slug": "camisa-casual-a-cuadros-hummer-jeans-lt-159",
-    "notionId": "LT-159",
-    "nombre": "Camisa casual a cuadros",
-    "categoria": "Juvenil",
-    "tipo": "Polos / Camisas / Playeras",
-    "subtipo": "",
-    "estilo": "",
-    "marca": "Hummer Jeans",
-    "color": "Rojo / Corinto",
-    "colorHex": "#7B1E2C",
+    "id": 335,
+    "slug": "jean-bootcut-fit-colombiano-tiro-alto-lt-335",
+    "notionId": "LT-335",
+    "nombre": "Jean Bootcut Fit Colombiano Tiro Alto",
+    "categoria": "Mujer",
+    "tipo": "Pantalones",
+    "subtipo": "Jeans",
+    "estilo": "Bootcut",
+    "marca": "Otras",
+    "color": "Azul / Celeste",
+    "colorHex": "#1B3A6B",
     "tallas": [
-      "12",
-      "14",
-      "16"
+      "6"
     ],
     "imagenes": [
-      "/images/productos/Camisa_a_cuadros_roja_y_azul.png",
-      "/images/productos/Detalle_de_dobladillo_de_camisa_de_cuadros.png",
-      "/images/productos/Camisa_de_cuadros_rojos_y_azul_marino.png"
+      "/images/productos/ChatGPT_Image_10_sept_2026_17_32_57.png"
     ],
-    "precio": 275.0,
-    "tarjeta": 296.0,
-    "descripcion": "Camisa de Hummer Jeans para joven (10-18 años) en confección ligera, con entramado de cuadros. Corte clásico de manga corta, cuello inglés abotonado (button-down), tapeta de botones perlados y ruedo redondeado. Bolsillo de parche en el pecho izquierdo con el patrón en diagonal, forro interior celeste con cinta roja en el cuello y nombre de la firma bordado verticalmente en el costado inferior derecho. Tono blanco con cuadros en rojo carmesí y azul marino.",
+    "precio": 550.0,
+    "tarjeta": 592.0,
+    "descripcion": "Jean acampanado clásico de tiro alto para dama en mezclilla suave de buena estructura, de corte flare pronunciado con sujeción firme en el abdomen y caída amplia desde la rodilla. Pretina ancha, cierre de cremallera con triple botón metálico y ruedo ancho de doble costura. Bolsillos delanteros curvos con bolsillo monedero y remache cobrizo. Pespuntes en contraste claro.",
     "fecha": "2026-10-23",
     "sale": false,
     "prontoVolvera": false,
@@ -3548,6 +3808,33 @@ export const products: Product[] = [
     "descuento": null
   },
   {
+    "id": 200,
+    "slug": "playera-con-recuadro-geometrico-jordache-lt-200",
+    "notionId": "LT-200",
+    "nombre": "Playera con recuadro geométrico",
+    "categoria": "Infantil",
+    "tipo": "Polos / Camisas / Playeras",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Jordache",
+    "color": "Azul / Celeste",
+    "colorHex": "#1B3A6B",
+    "tallas": [
+      "2",
+      "4"
+    ],
+    "imagenes": [
+      "/images/productos/(INFANTIL)_Camiseta_infantil_azul_marino_JOECO.png"
+    ],
+    "precio": 150.0,
+    "tarjeta": 171.0,
+    "descripcion": "Sobria, moderna y con un gráfico lineal de inspiración urbana pensado para niños de 2 a 8 años, esta playera de Jordache es fácil de combinar con jeans o bermudas. Su tejido ligero ofrece transpirabilidad y confort en la rutina diaria.\n• Diseño: Corte clásico de manga corta con cuello redondo acanalado y una cinta interior en contraste luminoso en la zona de la nuca.\n• Detalles frontales: Presenta un marco rectangular abierto en gris medio que encierra la tipografía JOE + CO estampada en tono claro en el centro del torso, junto con una discreta etiqueta textil oscura en el costado izquierdo.",
+    "fecha": "2026-10-22",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
     "id": 270,
     "slug": "cincho-dutton-lt-270",
     "notionId": "LT-270",
@@ -3601,28 +3888,32 @@ export const products: Product[] = [
     "descuento": null
   },
   {
-    "id": 200,
-    "slug": "playera-con-recuadro-geometrico-jordache-lt-200",
-    "notionId": "LT-200",
-    "nombre": "Playera con recuadro geométrico",
-    "categoria": "Infantil",
-    "tipo": "Polos / Camisas / Playeras",
+    "id": 102,
+    "slug": "playera-fondo-entero-kc-clasica-kenneth-cole-lt-102",
+    "notionId": "LT-102",
+    "nombre": "Playera fondo entero KC Clásica",
+    "categoria": "Hombre",
+    "tipo": "Playeras",
     "subtipo": "",
     "estilo": "",
-    "marca": "Jordache",
-    "color": "Azul / Celeste",
-    "colorHex": "#1B3A6B",
+    "marca": "Kenneth Cole",
+    "color": "Negro / Gris",
+    "colorHex": "#2C2C2C",
     "tallas": [
-      "2",
-      "4"
+      "L",
+      "M",
+      "S",
+      "XL"
     ],
     "imagenes": [
-      "/images/productos/(INFANTIL)_Camiseta_infantil_azul_marino_JOECO.png"
+      "/images/productos/KCCOI20CAM-09-02_BLACK_1.webp",
+      "/images/productos/KCCOI20CAM-09-02_BLACK_3.webp",
+      "/images/productos/KCCOI20CAM-09-02_BLACK_2.webp"
     ],
-    "precio": 150.0,
-    "tarjeta": 171.0,
-    "descripcion": "Sobria, moderna y con un gráfico lineal de inspiración urbana pensado para niños de 2 a 8 años, esta playera de Jordache es fácil de combinar con jeans o bermudas. Su tejido ligero ofrece transpirabilidad y confort en la rutina diaria.\n• Diseño: Corte clásico de manga corta con cuello redondo acanalado y una cinta interior en contraste luminoso en la zona de la nuca.\n• Detalles frontales: Presenta un marco rectangular abierto en gris medio que encierra la tipografía JOE + CO estampada en tono claro en el centro del torso, junto con una discreta etiqueta textil oscura en el costado izquierdo.",
-    "fecha": "2026-10-22",
+    "precio": 350.0,
+    "tarjeta": 377.0,
+    "descripcion": "Camiseta fondo entero para hombre en tejido plano resistente y ligero, de manga corta y cuello redondo clásico. Costuras reforzadas. Composición: 95% algodón y 5% spandex, para suavidad y elasticidad.",
+    "fecha": "2026-10-21",
     "sale": false,
     "prontoVolvera": false,
     "descuento": null
@@ -3679,37 +3970,6 @@ export const products: Product[] = [
     "precio": 750.0,
     "tarjeta": 798.0,
     "descripcion": "Chumpa acolchada Kenneth Cole con estructura capitonada de canales horizontales y cierre frontal completo de cremallera hasta el cuello alto. Capucha desmontable con bordes elásticos y cordones ajustables. Dos bolsillos laterales verticales con cierre y ribetes elásticos en puños y ruedo. Emblema circular con las iniciales de la marca en la manga izquierda.",
-    "fecha": "2026-10-21",
-    "sale": false,
-    "prontoVolvera": false,
-    "descuento": null
-  },
-  {
-    "id": 102,
-    "slug": "playera-fondo-entero-kc-clasica-kenneth-cole-lt-102",
-    "notionId": "LT-102",
-    "nombre": "Playera fondo entero KC Clásica",
-    "categoria": "Hombre",
-    "tipo": "Playeras",
-    "subtipo": "",
-    "estilo": "",
-    "marca": "Kenneth Cole",
-    "color": "Negro / Gris",
-    "colorHex": "#2C2C2C",
-    "tallas": [
-      "L",
-      "M",
-      "S",
-      "XL"
-    ],
-    "imagenes": [
-      "/images/productos/KCCOI20CAM-09-02_BLACK_1.webp",
-      "/images/productos/KCCOI20CAM-09-02_BLACK_3.webp",
-      "/images/productos/KCCOI20CAM-09-02_BLACK_2.webp"
-    ],
-    "precio": 350.0,
-    "tarjeta": 377.0,
-    "descripcion": "Camiseta fondo entero para hombre en tejido plano resistente y ligero, de manga corta y cuello redondo clásico. Costuras reforzadas. Composición: 95% algodón y 5% spandex, para suavidad y elasticidad.",
     "fecha": "2026-10-21",
     "sale": false,
     "prontoVolvera": false,
@@ -3811,39 +4071,6 @@ export const products: Product[] = [
     "descuento": null
   },
   {
-    "id": 267,
-    "slug": "jean-jordache-straight-fit-comfort-lt-267",
-    "notionId": "LT-267",
-    "nombre": "Jean Jordache Straight Fit Comfort",
-    "categoria": "Juvenil",
-    "tipo": "Pantalones",
-    "subtipo": "Jeans",
-    "estilo": "Straight",
-    "marca": "Jordache",
-    "color": "Azul / Celeste",
-    "colorHex": "#1B3A6B",
-    "tallas": [
-      "10",
-      "12",
-      "14",
-      "16",
-      "8"
-    ],
-    "imagenes": [
-      "/images/productos/Vaqueros_ndigo_clsicos_con_etiqueta_roja.png",
-      "/images/productos/Jeans_Jordache_en_denim_azul.png",
-      "/images/productos/Detalle_de_vaqueros_ndigo_con_etiqueta_roja_ordach.png",
-      "/images/productos/jordache_straight_espalda_fondo_blanco_v2.png"
-    ],
-    "precio": 275.0,
-    "tarjeta": 296.0,
-    "descripcion": "Jean Jordache de corte recto cómodo (Straight Fit Comfort), tiro medio, con caída limpia de la rodilla al tobillo, en índigo medio lavado. Cierre de cremallera con botón metálico plateado grabado y cinco presillas. Estructura tradicional de cinco bolsillos. Pespuntes en contraste tono tabaco, parche trasero tipo piel con emblema grabado y etiqueta textil roja en la cintura.",
-    "fecha": "2026-10-20",
-    "sale": false,
-    "prontoVolvera": false,
-    "descuento": null
-  },
-  {
     "id": 158,
     "slug": "camisa-casual-a-cuadros-hummer-jeans-lt-158",
     "notionId": "LT-158",
@@ -3896,6 +4123,68 @@ export const products: Product[] = [
     "tarjeta": 323.0,
     "descripcion": "Sudadera juvenil (10-18 años) de Levi's en tejido de felpa suave, de estética limpia. Corte estándar de manga larga con capucha amplia sin cordones, cierre frontal completo de cremallera metálica y bolsillo delantero tipo canguro. Logotipo clásico rojo de la firma en el pecho izquierdo, pestaña textil roja en el costado y puños y pretina de punto acanalado.",
     "fecha": "2026-10-20",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 267,
+    "slug": "jean-jordache-straight-fit-comfort-lt-267",
+    "notionId": "LT-267",
+    "nombre": "Jean Jordache Straight Fit Comfort",
+    "categoria": "Juvenil",
+    "tipo": "Pantalones",
+    "subtipo": "Jeans",
+    "estilo": "Straight",
+    "marca": "Jordache",
+    "color": "Azul / Celeste",
+    "colorHex": "#1B3A6B",
+    "tallas": [
+      "10",
+      "12",
+      "14",
+      "16",
+      "8"
+    ],
+    "imagenes": [
+      "/images/productos/Vaqueros_ndigo_clsicos_con_etiqueta_roja.png",
+      "/images/productos/Jeans_Jordache_en_denim_azul.png",
+      "/images/productos/Detalle_de_vaqueros_ndigo_con_etiqueta_roja_ordach.png",
+      "/images/productos/jordache_straight_espalda_fondo_blanco_v2.png"
+    ],
+    "precio": 275.0,
+    "tarjeta": 296.0,
+    "descripcion": "Jean Jordache de corte recto cómodo (Straight Fit Comfort), tiro medio, con caída limpia de la rodilla al tobillo, en índigo medio lavado. Cierre de cremallera con botón metálico plateado grabado y cinco presillas. Estructura tradicional de cinco bolsillos. Pespuntes en contraste tono tabaco, parche trasero tipo piel con emblema grabado y etiqueta textil roja en la cintura.",
+    "fecha": "2026-10-20",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 191,
+    "slug": "camisa-a-cuadros-diagonales-manga-larga-catano-kids-lt-191",
+    "notionId": "LT-191",
+    "nombre": "Camisa a cuadros diagonales manga larga",
+    "categoria": "Infantil",
+    "tipo": "Polos / Camisas / Playeras",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Cataño Kids",
+    "color": "Azul / Celeste",
+    "colorHex": "#1B3A6B",
+    "tallas": [
+      "2",
+      "4",
+      "6",
+      "8"
+    ],
+    "imagenes": [
+      "/images/productos/(INFANTIL_y_J)_Camisa_a_cuadros_Catao_Kids 1.png"
+    ],
+    "precio": 200.0,
+    "tarjeta": 223.0,
+    "descripcion": "Camisa de Cataño Kids infantil (2-8 años) en confección ligera, con cuadros orientados en diagonal en el torso. Corte clásico de manga larga, cuello inglés tradicional, tapeta de botones perlados y ruedo redondeado. Dos bolsillos frontales de parche con solapa abotonada y puños abotonados con abertura reforzada. Tono crema con cuadros en azul cobalto y gris acero.",
+    "fecha": "2026-10-19",
     "sale": false,
     "prontoVolvera": false,
     "descuento": null
@@ -3961,64 +4250,6 @@ export const products: Product[] = [
     "descuento": null
   },
   {
-    "id": 191,
-    "slug": "camisa-a-cuadros-diagonales-manga-larga-catano-kids-lt-191",
-    "notionId": "LT-191",
-    "nombre": "Camisa a cuadros diagonales manga larga",
-    "categoria": "Infantil",
-    "tipo": "Polos / Camisas / Playeras",
-    "subtipo": "",
-    "estilo": "",
-    "marca": "Cataño Kids",
-    "color": "Azul / Celeste",
-    "colorHex": "#1B3A6B",
-    "tallas": [
-      "2",
-      "4",
-      "6",
-      "8"
-    ],
-    "imagenes": [
-      "/images/productos/(INFANTIL_y_J)_Camisa_a_cuadros_Catao_Kids 1.png"
-    ],
-    "precio": 200.0,
-    "tarjeta": 223.0,
-    "descripcion": "Camisa de Cataño Kids infantil (2-8 años) en confección ligera, con cuadros orientados en diagonal en el torso. Corte clásico de manga larga, cuello inglés tradicional, tapeta de botones perlados y ruedo redondeado. Dos bolsillos frontales de parche con solapa abotonada y puños abotonados con abertura reforzada. Tono crema con cuadros en azul cobalto y gris acero.",
-    "fecha": "2026-10-19",
-    "sale": false,
-    "prontoVolvera": false,
-    "descuento": null
-  },
-  {
-    "id": 143,
-    "slug": "chumpa-reversible-acolchada-dougger-lt-143",
-    "notionId": "LT-143",
-    "nombre": "Chumpa reversible acolchada",
-    "categoria": "Hombre",
-    "tipo": "Chumpas",
-    "subtipo": "",
-    "estilo": "",
-    "marca": "Dougger",
-    "color": "Rojo / Corinto",
-    "colorHex": "#7B1E2C",
-    "tallas": [
-      "L",
-      "M",
-      "S"
-    ],
-    "imagenes": [
-      "/images/productos/Chaqueta_roja_acolchada_DOUGGER.png",
-      "/images/productos/Chaqueta_acolchada_azul_marino_DOUGGER.png"
-    ],
-    "precio": 700.0,
-    "tarjeta": 745.0,
-    "descripcion": "Chumpa reversible acolchada de Dougger, ligera, que ofrece dos estilos en una pieza. Una cara capitonada con costuras en ángulo y detalles en contraste, y un reverso liso. Cuello alto protector y cierre frontal completo de cremallera reversible. Dos bolsillos laterales con cremallera en el lado acolchado y dos de ribete vertical en la cara lisa. Ribetes elásticos en puños y cintura; placa metálica con el logotipo en el pecho en ambas vistas.",
-    "fecha": "2026-10-18",
-    "sale": false,
-    "prontoVolvera": false,
-    "descuento": null
-  },
-  {
     "id": 71,
     "slug": "camisa-de-rayas-combinadas-estilo-patchwork-hummer-jeans-lt-71",
     "notionId": "LT-71",
@@ -4074,33 +4305,29 @@ export const products: Product[] = [
     "descuento": null
   },
   {
-    "id": 235,
-    "slug": "jean-pepe-816-skinny-fit-lt-235",
-    "notionId": "LT-235",
-    "nombre": "Jean Pepe 816 Skinny Fit",
+    "id": 143,
+    "slug": "chumpa-reversible-acolchada-dougger-lt-143",
+    "notionId": "LT-143",
+    "nombre": "Chumpa reversible acolchada",
     "categoria": "Hombre",
-    "tipo": "Pantalones",
-    "subtipo": "Jeans",
-    "estilo": "Skinny",
-    "marca": "Pepe",
-    "color": "Negro / Gris",
-    "colorHex": "#2C2C2C",
+    "tipo": "Chumpas",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Dougger",
+    "color": "Rojo / Corinto",
+    "colorHex": "#7B1E2C",
     "tallas": [
-      "27",
-      "29",
-      "30",
-      "31",
-      "34"
+      "L",
+      "M",
+      "S"
     ],
     "imagenes": [
-      "/images/productos/PP816_1021_GRIS_OSCURO.webp",
-      "/images/productos/PP816_1021_GRIS_OSCURO_3.webp",
-      "/images/productos/PP816_1021_GRIS_OSCURO_1.jpg",
-      "/images/productos/PP816_1021_GRIS_OSCURO_2.jpg"
+      "/images/productos/Chaqueta_roja_acolchada_DOUGGER.png",
+      "/images/productos/Chaqueta_acolchada_azul_marino_DOUGGER.png"
     ],
-    "precio": 300.0,
-    "tarjeta": 323.0,
-    "descripcion": "Jean para hombre, bota ajustada, tiro medio, tela elástica premium. El corte ajustado o skinny  es nuestro jean más popular diseñado con pierna ajustada  a partir de la cadera y hasta los tobillos, esto lo hace perfecto para moverse sin ningún problema.  Su elaboración en telas de excelente calidad te dará una prenda duradera y con mucho estilo.",
+    "precio": 700.0,
+    "tarjeta": 745.0,
+    "descripcion": "Chumpa reversible acolchada de Dougger, ligera, que ofrece dos estilos en una pieza. Una cara capitonada con costuras en ángulo y detalles en contraste, y un reverso liso. Cuello alto protector y cierre frontal completo de cremallera reversible. Dos bolsillos laterales con cremallera en el lado acolchado y dos de ribete vertical en la cara lisa. Ribetes elásticos en puños y cintura; placa metálica con el logotipo en el pecho en ambas vistas.",
     "fecha": "2026-10-18",
     "sale": false,
     "prontoVolvera": false,
@@ -4129,6 +4356,39 @@ export const products: Product[] = [
     "precio": 225.0,
     "tarjeta": 245.0,
     "descripcion": "Polo a rayas horizontales juvenil (10-18 años) en tejido suave y transpirable, de aire marinero. Corte clásico de manga corta, cuello tipo polo liso, tapeta de dos botones perlados con costuras en contraste y aberturas laterales en el ruedo. Rayas horizontales finas a partir del pecho que continúan en las mangas, bolsillo de parche en el lado izquierdo con cinta tricolor decorativa y bordado en la manga izquierda. Tono azul cobalto con rayas blancas y detalles carmesí.",
+    "fecha": "2026-10-18",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 235,
+    "slug": "jean-pepe-816-skinny-fit-lt-235",
+    "notionId": "LT-235",
+    "nombre": "Jean Pepe 816 Skinny Fit",
+    "categoria": "Hombre",
+    "tipo": "Pantalones",
+    "subtipo": "Jeans",
+    "estilo": "Skinny",
+    "marca": "Pepe",
+    "color": "Negro / Gris",
+    "colorHex": "#2C2C2C",
+    "tallas": [
+      "27",
+      "29",
+      "30",
+      "31",
+      "34"
+    ],
+    "imagenes": [
+      "/images/productos/PP816_1021_GRIS_OSCURO.webp",
+      "/images/productos/PP816_1021_GRIS_OSCURO_3.webp",
+      "/images/productos/PP816_1021_GRIS_OSCURO_1.jpg",
+      "/images/productos/PP816_1021_GRIS_OSCURO_2.jpg"
+    ],
+    "precio": 300.0,
+    "tarjeta": 323.0,
+    "descripcion": "Jean para hombre, bota ajustada, tiro medio, tela elástica premium. El corte ajustado o skinny  es nuestro jean más popular diseñado con pierna ajustada  a partir de la cadera y hasta los tobillos, esto lo hace perfecto para moverse sin ningún problema.  Su elaboración en telas de excelente calidad te dará una prenda duradera y con mucho estilo.",
     "fecha": "2026-10-18",
     "sale": false,
     "prontoVolvera": false,
@@ -4256,35 +4516,6 @@ export const products: Product[] = [
     "descuento": null
   },
   {
-    "id": 142,
-    "slug": "chumpa-de-abrigo-con-doble-cuello-oscar-de-la-renta-lt-142",
-    "notionId": "LT-142",
-    "nombre": "Chumpa de abrigo con doble cuello",
-    "categoria": "Hombre",
-    "tipo": "Chumpas",
-    "subtipo": "",
-    "estilo": "",
-    "marca": "Oscar de la Renta",
-    "color": "Azul / Celeste",
-    "colorHex": "#1B3A6B",
-    "tallas": [
-      "L",
-      "M",
-      "S",
-      "XL"
-    ],
-    "imagenes": [
-      "/images/productos/ChatGPT_Image_26_ago_2026_19_49_24.png"
-    ],
-    "precio": 750.0,
-    "tarjeta": 798.0,
-    "descripcion": "Chumpa de abrigo de Oscar de la Renta de estructura ligeramente acolchada, de diseño utilitario. Corte recto tipo chaqueta de campo con doble cierre frontal: cremallera metálica completa y tapeta con botones al tono. Cuello camisero tradicional con segundo cuello interior alto de punto acanalado. Cuatro bolsillos frontales de parche con solapas angulares. Puños rectos con cierre de botón ajustable.",
-    "fecha": "2026-10-15",
-    "sale": false,
-    "prontoVolvera": false,
-    "descuento": null
-  },
-  {
     "id": 16,
     "slug": "polo-lisa-minimalista-carven-lt-16",
     "notionId": "LT-16",
@@ -4344,32 +4575,29 @@ export const products: Product[] = [
     "descuento": null
   },
   {
-    "id": 227,
-    "slug": "jean-hummer-celeste-palido-hummer-jeans-lt-227",
-    "notionId": "LT-227",
-    "nombre": "Jean Hummer Celeste Palido",
+    "id": 142,
+    "slug": "chumpa-de-abrigo-con-doble-cuello-oscar-de-la-renta-lt-142",
+    "notionId": "LT-142",
+    "nombre": "Chumpa de abrigo con doble cuello",
     "categoria": "Hombre",
-    "tipo": "Pantalones",
-    "subtipo": "Jeans",
-    "estilo": "Slim",
-    "marca": "Hummer Jeans",
+    "tipo": "Chumpas",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Oscar de la Renta",
     "color": "Azul / Celeste",
     "colorHex": "#1B3A6B",
     "tallas": [
-      "28",
-      "30",
-      "32",
-      "34"
+      "L",
+      "M",
+      "S",
+      "XL"
     ],
     "imagenes": [
-      "/images/productos/HUMMER-CelestePalido(2).png",
-      "/images/productos/HUMMER-CelestePalido(3).png",
-      "/images/productos/HUMMER-CelestePalido.png",
-      "/images/productos/HUMMER-CelestePalido(1).png"
+      "/images/productos/ChatGPT_Image_26_ago_2026_19_49_24.png"
     ],
-    "precio": 300.0,
-    "tarjeta": 323.0,
-    "descripcion": "Jeans de corte recto tradicional y tiro medio, con efecto lavado uniforme, en índigo medio lavado. Cierre de cremallera con botón metálico oscuro grabado y presillas para cinturón. Estructura clásica de cinco bolsillos. Pespuntes en contraste tono tabaco y parche tipo piel en camel con el nombre de la firma en la pretina trasera.",
+    "precio": 750.0,
+    "tarjeta": 798.0,
+    "descripcion": "Chumpa de abrigo de Oscar de la Renta de estructura ligeramente acolchada, de diseño utilitario. Corte recto tipo chaqueta de campo con doble cierre frontal: cremallera metálica completa y tapeta con botones al tono. Cuello camisero tradicional con segundo cuello interior alto de punto acanalado. Cuatro bolsillos frontales de parche con solapas angulares. Puños rectos con cierre de botón ajustable.",
     "fecha": "2026-10-15",
     "sale": false,
     "prontoVolvera": false,
@@ -4430,6 +4658,65 @@ export const products: Product[] = [
     "descuento": null
   },
   {
+    "id": 227,
+    "slug": "jean-hummer-celeste-palido-hummer-jeans-lt-227",
+    "notionId": "LT-227",
+    "nombre": "Jean Hummer Celeste Palido",
+    "categoria": "Hombre",
+    "tipo": "Pantalones",
+    "subtipo": "Jeans",
+    "estilo": "Slim",
+    "marca": "Hummer Jeans",
+    "color": "Azul / Celeste",
+    "colorHex": "#1B3A6B",
+    "tallas": [
+      "28",
+      "30",
+      "32",
+      "34"
+    ],
+    "imagenes": [
+      "/images/productos/HUMMER-CelestePalido(2).png",
+      "/images/productos/HUMMER-CelestePalido(3).png",
+      "/images/productos/HUMMER-CelestePalido.png",
+      "/images/productos/HUMMER-CelestePalido(1).png"
+    ],
+    "precio": 300.0,
+    "tarjeta": 323.0,
+    "descripcion": "Jeans de corte recto tradicional y tiro medio, con efecto lavado uniforme, en índigo medio lavado. Cierre de cremallera con botón metálico oscuro grabado y presillas para cinturón. Estructura clásica de cinco bolsillos. Pespuntes en contraste tono tabaco y parche tipo piel en camel con el nombre de la firma en la pretina trasera.",
+    "fecha": "2026-10-15",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 183,
+    "slug": "sudadera-cerrada-levi-s-lt-183",
+    "notionId": "LT-183",
+    "nombre": "Sudadera cerrada",
+    "categoria": "Juvenil",
+    "tipo": "Chumpas / Suéteres / Sudaderas",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Levi's",
+    "color": "Azul / Celeste",
+    "colorHex": "#1B3A6B",
+    "tallas": [
+      "XL"
+    ],
+    "imagenes": [
+      "/images/productos/KD_86581-0009_LSE_CL_A1.jpg",
+      "/images/productos/KD_86581-0009_LSE_CM_FV.jpg"
+    ],
+    "precio": 300.0,
+    "tarjeta": 323.0,
+    "descripcion": "Sudadera cerrada Levi's tipo pullover de manga larga, en felpa suave, para jóvenes de 10 a 18 años, en azul marino. Capucha cruzada en el cuello y amplio bolsillo frontal tipo canguro. Logotipo tipo ala de murciélago (batwing) estampado en el centro del pecho y pestaña roja en el bolsillo. Puños y pretina acanalados. Composición: 60% algodón, 40% poliéster.",
+    "fecha": "2026-10-14",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
     "id": 266,
     "slug": "jean-jordache-slim-fit-115-lt-266",
     "notionId": "LT-266",
@@ -4458,33 +4745,6 @@ export const products: Product[] = [
     "precio": 275.0,
     "tarjeta": 296.0,
     "descripcion": "Jean juvenil Jordache línea Basics (modelo 115), de corte entallado (slim fit) y tiro medio, con acabado monocromático uniforme en mezclilla flexible. Cierre de cremallera con botón metálico plateado grabado y cinco presillas. Estructura tradicional de cinco bolsillos. Pespuntes discretos al tono, parche trasero tipo piel oscuro y etiqueta textil roja en el bolsillo trasero derecho.",
-    "fecha": "2026-10-14",
-    "sale": false,
-    "prontoVolvera": false,
-    "descuento": null
-  },
-  {
-    "id": 183,
-    "slug": "sudadera-cerrada-levi-s-lt-183",
-    "notionId": "LT-183",
-    "nombre": "Sudadera cerrada",
-    "categoria": "Juvenil",
-    "tipo": "Chumpas / Suéteres / Sudaderas",
-    "subtipo": "",
-    "estilo": "",
-    "marca": "Levi's",
-    "color": "Azul / Celeste",
-    "colorHex": "#1B3A6B",
-    "tallas": [
-      "XL"
-    ],
-    "imagenes": [
-      "/images/productos/KD_86581-0009_LSE_CL_A1.jpg",
-      "/images/productos/KD_86581-0009_LSE_CM_FV.jpg"
-    ],
-    "precio": 300.0,
-    "tarjeta": 323.0,
-    "descripcion": "Sudadera cerrada Levi's tipo pullover de manga larga, en felpa suave, para jóvenes de 10 a 18 años, en azul marino. Capucha cruzada en el cuello y amplio bolsillo frontal tipo canguro. Logotipo tipo ala de murciélago (batwing) estampado en el centro del pecho y pestaña roja en el bolsillo. Puños y pretina acanalados. Composición: 60% algodón, 40% poliéster.",
     "fecha": "2026-10-14",
     "sale": false,
     "prontoVolvera": false,
@@ -4520,30 +4780,6 @@ export const products: Product[] = [
     "descuento": null
   },
   {
-    "id": 300,
-    "slug": "3pack-de-calcetines-cortos-pepe-lt-300",
-    "notionId": "LT-300",
-    "nombre": "3Pack de calcetines cortos",
-    "categoria": "Hombre",
-    "tipo": "Ropa Interior",
-    "subtipo": "Calcetines",
-    "estilo": "",
-    "marca": "Pepe",
-    "color": "Multicolor / Estampado",
-    "colorHex": "#888888",
-    "tallas": [],
-    "imagenes": [
-      "/images/productos/Tres_calcetines_clsicos_en_fila.png"
-    ],
-    "precio": 49.0,
-    "tarjeta": null,
-    "descripcion": "Pack de 3 pares de calcetines tobilleros talla US 9-12, en negro, gris y blanco, diseñados para comodidad y soporte diario. Tejido suave y transpirable con tecnología que ayuda a absorber la humedad, soporte de arco y suela acolchada para mayor confort.",
-    "fecha": "2026-10-13",
-    "sale": false,
-    "prontoVolvera": false,
-    "descuento": null
-  },
-  {
     "id": 197,
     "slug": "polo-con-microfiguras-lt-197",
     "notionId": "LT-197",
@@ -4572,29 +4808,25 @@ export const products: Product[] = [
     "descuento": null
   },
   {
-    "id": 140,
-    "slug": "chaqueta-utilitaria-con-cuello-camisero-carven-lt-140",
-    "notionId": "LT-140",
-    "nombre": "Chaqueta utilitaria con cuello camisero",
+    "id": 300,
+    "slug": "3pack-de-calcetines-cortos-pepe-lt-300",
+    "notionId": "LT-300",
+    "nombre": "3Pack de calcetines cortos",
     "categoria": "Hombre",
-    "tipo": "Chumpas",
-    "subtipo": "",
+    "tipo": "Ropa Interior",
+    "subtipo": "Calcetines",
     "estilo": "",
-    "marca": "Carven",
-    "color": "Verde",
-    "colorHex": "#3D5C3A",
-    "tallas": [
-      "L",
-      "M",
-      "XL"
-    ],
+    "marca": "Pepe",
+    "color": "Multicolor / Estampado",
+    "colorHex": "#888888",
+    "tallas": [],
     "imagenes": [
-      "/images/productos/Chaqueta_Carven_verde_flotante.png"
+      "/images/productos/Tres_calcetines_clsicos_en_fila.png"
     ],
-    "precio": 800.0,
-    "tarjeta": 861.0,
-    "descripcion": "Chaqueta utilitaria de Carven en tono verde oliva, de silueta limpia y estructurada, resistente. Corte recto clásico con cuello camisero tradicional y cierre frontal completo de cremallera metálica oscura. Dos bolsillos frontales de parche con solapa recta. Puños y pretina de tejido elástico acanalado (rib).",
-    "fecha": "2026-10-12",
+    "precio": 49.0,
+    "tarjeta": null,
+    "descripcion": "Pack de 3 pares de calcetines tobilleros talla US 9-12, en negro, gris y blanco, diseñados para comodidad y soporte diario. Tejido suave y transpirable con tecnología que ayuda a absorber la humedad, soporte de arco y suela acolchada para mayor confort.",
+    "fecha": "2026-10-13",
     "sale": false,
     "prontoVolvera": false,
     "descuento": null
@@ -4656,31 +4888,28 @@ export const products: Product[] = [
     "descuento": null
   },
   {
-    "id": 258,
-    "slug": "pantalon-manhattan-de-vestir-cooling-comfort-lt-258",
-    "notionId": "LT-258",
-    "nombre": "Pantalón Manhattan de vestir Cooling Comfort",
+    "id": 140,
+    "slug": "chaqueta-utilitaria-con-cuello-camisero-carven-lt-140",
+    "notionId": "LT-140",
+    "nombre": "Chaqueta utilitaria con cuello camisero",
     "categoria": "Hombre",
-    "tipo": "Pantalones",
-    "subtipo": "Tela / Gabardina",
-    "estilo": "Slim",
-    "marca": "Manhattan",
-    "color": "Azul / Celeste",
-    "colorHex": "#1B3A6B",
+    "tipo": "Chumpas",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Carven",
+    "color": "Verde",
+    "colorHex": "#3D5C3A",
     "tallas": [
-      "30",
-      "31",
-      "32",
-      "34"
+      "L",
+      "M",
+      "XL"
     ],
     "imagenes": [
-      "/images/productos/MHCoolingComfort-MO-0103302.png",
-      "/images/productos/MHCoolingComfort-MO-0103302(2).webp",
-      "/images/productos/MHCoolingComfort-MO-0103302(1).webp"
+      "/images/productos/Chaqueta_Carven_verde_flotante.png"
     ],
-    "precio": 400.0,
-    "tarjeta": 431.0,
-    "descripcion": "Frescura activa y transpirabilidad: Su tejido ayuda a reducir la sensación de calor para mantenerte más cómodo durante el día.\n\nSKU: MO-0103302",
+    "precio": 800.0,
+    "tarjeta": 861.0,
+    "descripcion": "Chaqueta utilitaria de Carven en tono verde oliva, de silueta limpia y estructurada, resistente. Corte recto clásico con cuello camisero tradicional y cierre frontal completo de cremallera metálica oscura. Dos bolsillos frontales de parche con solapa recta. Puños y pretina de tejido elástico acanalado (rib).",
     "fecha": "2026-10-12",
     "sale": false,
     "prontoVolvera": false,
@@ -4709,6 +4938,37 @@ export const products: Product[] = [
     "precio": 275.0,
     "tarjeta": 296.0,
     "descripcion": "Polo de U.S. Polo Assn. para joven (10-18 años) en confección ligera y resistente, con detalles gráficos de alto contraste. Corte clásico de manga corta, cuello tipo polo acanalado, tapeta de dos botones claros y aberturas laterales en el ruedo. Franja horizontal ancha en contraste que cruza el torso, emblema de la firma bordado en tamaño grande en el pecho izquierdo y número 3 aplicado en la manga derecha.",
+    "fecha": "2026-10-12",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 258,
+    "slug": "pantalon-manhattan-de-vestir-cooling-comfort-lt-258",
+    "notionId": "LT-258",
+    "nombre": "Pantalón Manhattan de vestir Cooling Comfort",
+    "categoria": "Hombre",
+    "tipo": "Pantalones",
+    "subtipo": "Tela / Gabardina",
+    "estilo": "Slim",
+    "marca": "Manhattan",
+    "color": "Azul / Celeste",
+    "colorHex": "#1B3A6B",
+    "tallas": [
+      "30",
+      "31",
+      "32",
+      "34"
+    ],
+    "imagenes": [
+      "/images/productos/MHCoolingComfort-MO-0103302.png",
+      "/images/productos/MHCoolingComfort-MO-0103302(2).webp",
+      "/images/productos/MHCoolingComfort-MO-0103302(1).webp"
+    ],
+    "precio": 400.0,
+    "tarjeta": 431.0,
+    "descripcion": "Frescura activa y transpirabilidad: Su tejido ayuda a reducir la sensación de calor para mantenerte más cómodo durante el día.\n\nSKU: MO-0103302",
     "fecha": "2026-10-12",
     "sale": false,
     "prontoVolvera": false,
@@ -4805,34 +5065,6 @@ export const products: Product[] = [
     "descuento": null
   },
   {
-    "id": 273,
-    "slug": "boxer-estampados-por-unidad-u-s-polo-assn-lt-273",
-    "notionId": "LT-273",
-    "nombre": "Boxer estampados por Unidad",
-    "categoria": "Hombre",
-    "tipo": "Ropa Interior",
-    "subtipo": "Bóxer",
-    "estilo": "",
-    "marca": "U.S Polo Assn",
-    "color": "Multicolor / Estampado",
-    "colorHex": "#888888",
-    "tallas": [
-      "L",
-      "M"
-    ],
-    "imagenes": [
-      "/images/productos/Boxer_USJBOX-52-423L-NAVY-F.jpg",
-      "/images/productos/Boxer_USJBOX-52-423L-NAVY-B.jpg"
-    ],
-    "precio": 105.0,
-    "tarjeta": null,
-    "descripcion": "Dinámicos y con un estampado integral que resalta la identidad clásica de la firma, este paquete de tres bóxers de U.S. Polo Assn. aporta frescura y estilo a tu ropa interior diaria. Su tejido suave con ligera elasticidad garantiza un calce cómodo que acompaña cada movimiento.",
-    "fecha": "2026-10-10",
-    "sale": false,
-    "prontoVolvera": false,
-    "descuento": null
-  },
-  {
     "id": 175,
     "slug": "playera-con-estampado-tipografico-u-s-polo-assn-lt-175",
     "notionId": "LT-175",
@@ -4882,6 +5114,34 @@ export const products: Product[] = [
     "precio": 200.0,
     "tarjeta": 223.0,
     "descripcion": "Polo de Jordache para niño (2-8 años) en tejido de punto con micro-relieve geométrico, suave y fresco. Corte clásico de manga corta, cuello y puños acanalados al tono, tapeta de dos botones con interior en contraste oscuro y aberturas laterales reforzadas en el ruedo. Parche cuadrado en el pecho izquierdo con las siglas de la firma y etiqueta textil oscura en el costado izquierdo.",
+    "fecha": "2026-10-10",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 273,
+    "slug": "boxer-estampados-por-unidad-u-s-polo-assn-lt-273",
+    "notionId": "LT-273",
+    "nombre": "Boxer estampados por Unidad",
+    "categoria": "Hombre",
+    "tipo": "Ropa Interior",
+    "subtipo": "Bóxer",
+    "estilo": "",
+    "marca": "U.S Polo Assn",
+    "color": "Multicolor / Estampado",
+    "colorHex": "#888888",
+    "tallas": [
+      "L",
+      "M"
+    ],
+    "imagenes": [
+      "/images/productos/Boxer_USJBOX-52-423L-NAVY-F.jpg",
+      "/images/productos/Boxer_USJBOX-52-423L-NAVY-B.jpg"
+    ],
+    "precio": 105.0,
+    "tarjeta": null,
+    "descripcion": "Dinámicos y con un estampado integral que resalta la identidad clásica de la firma, este paquete de tres bóxers de U.S. Polo Assn. aporta frescura y estilo a tu ropa interior diaria. Su tejido suave con ligera elasticidad garantiza un calce cómodo que acompaña cada movimiento.",
     "fecha": "2026-10-10",
     "sale": false,
     "prontoVolvera": false,
@@ -5068,6 +5328,34 @@ export const products: Product[] = [
     "descuento": null
   },
   {
+    "id": 174,
+    "slug": "playera-jaspeada-con-franja-u-s-polo-assn-lt-174",
+    "notionId": "LT-174",
+    "nombre": "playera jaspeada con franja",
+    "categoria": "Juvenil",
+    "tipo": "Polos / Camisas / Playeras",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "U.S Polo Assn",
+    "color": "Negro / Gris",
+    "colorHex": "#2C2C2C",
+    "tallas": [
+      "L",
+      "M",
+      "XL"
+    ],
+    "imagenes": [
+      "/images/productos/Camiseta_gris_U.S._Polo_Assn.png"
+    ],
+    "precio": 250.0,
+    "tarjeta": 272.0,
+    "descripcion": "Moderna y con un efecto visual degradado que aporta dinamismo a un básico diario para jóvenes de 10 a 18 años, esta playera de U.S. Polo Assn. destaca por su franja horizontal en el torso. Su tejido ligero brinda frescura y suavidad al tacto.\n• Diseño: Corte clásico de manga corta con cuello redondo acanalado y caída recta cómoda.\n• Detalles frontales: Presenta una banda horizontal estampada con patrón de puntos degradados en tres tonos, acompañada del nombre de la marca a la izquierda y el emblema clásico a la derecha.Composición: 90% algodón, 10% poliéster.",
+    "fecha": "2026-10-07",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
     "id": 292,
     "slug": "boxer-con-rayas-en-la-cintura-lupo-lt-292",
     "notionId": "LT-292",
@@ -5095,29 +5383,30 @@ export const products: Product[] = [
     "descuento": null
   },
   {
-    "id": 174,
-    "slug": "playera-jaspeada-con-franja-u-s-polo-assn-lt-174",
-    "notionId": "LT-174",
-    "nombre": "playera jaspeada con franja",
-    "categoria": "Juvenil",
-    "tipo": "Polos / Camisas / Playeras",
+    "id": 33,
+    "slug": "polo-de-pique-de-manga-larga-original-penguin-lt-33",
+    "notionId": "LT-33",
+    "nombre": "Polo de piqué de manga larga",
+    "categoria": "Hombre",
+    "tipo": "Polos",
     "subtipo": "",
     "estilo": "",
-    "marca": "U.S Polo Assn",
-    "color": "Negro / Gris",
-    "colorHex": "#2C2C2C",
+    "marca": "Original Penguin",
+    "color": "Rojo / Corinto",
+    "colorHex": "#7B1E2C",
     "tallas": [
       "L",
-      "M",
-      "XL"
+      "S"
     ],
     "imagenes": [
-      "/images/productos/Camiseta_gris_U.S._Polo_Assn.png"
+      "/images/productos/Long-Sleeve-Pique-Polo-Port-Royale-Original-Penguin.webp",
+      "/images/productos/y8fmepoelhty4vmdg8s7_1800x1800.png",
+      "/images/productos/crwkxtnqxyjmb380xqwr_1800x1800.png"
     ],
-    "precio": 250.0,
-    "tarjeta": 272.0,
-    "descripcion": "Moderna y con un efecto visual degradado que aporta dinamismo a un básico diario para jóvenes de 10 a 18 años, esta playera de U.S. Polo Assn. destaca por su franja horizontal en el torso. Su tejido ligero brinda frescura y suavidad al tacto.\n• Diseño: Corte clásico de manga corta con cuello redondo acanalado y caída recta cómoda.\n• Detalles frontales: Presenta una banda horizontal estampada con patrón de puntos degradados en tres tonos, acompañada del nombre de la marca a la izquierda y el emblema clásico a la derecha.Composición: 90% algodón, 10% poliéster.",
-    "fecha": "2026-10-07",
+    "precio": 575.0,
+    "tarjeta": 619.0,
+    "descripcion": "Este polo de piqué de manga larga Raised Ottoman combina comodidad y estilo atemporal. Confeccionado en un corte ajustado, presenta un elegante cuello y puños acanalados, una tapeta de dos botones y el logotipo de Pete bordado en el lado izquierdo del pecho. El bajo recto le confiere una silueta sofisticada, perfecta para cualquier ocasión.\n \n• Ajuste entallado\n• Cuello y puños acanalados\n• Dobladillo recto\n• Tapeta de 2 botones\n• Logotipo de Pete bordado en el lado izquierdo del pecho.\n• Lavadora\nFabricación:\n• 67% algodón, 32% Tencel, 4% elastano\n• Pique Fabrication",
+    "fecha": "2026-10-06",
     "sale": false,
     "prontoVolvera": false,
     "descuento": null
@@ -5147,35 +5436,6 @@ export const products: Product[] = [
     "precio": 750.0,
     "tarjeta": 798.0,
     "descripcion": "Chaqueta fondo entero para hombre en tejido plano de textura premium, resistente. Manga larga y cuello redondo, de acabado moderno y versátil. Composición: 92% poliéster y 8% spandex, para comodidad y ajuste.",
-    "fecha": "2026-10-06",
-    "sale": false,
-    "prontoVolvera": false,
-    "descuento": null
-  },
-  {
-    "id": 33,
-    "slug": "polo-de-pique-de-manga-larga-original-penguin-lt-33",
-    "notionId": "LT-33",
-    "nombre": "Polo de piqué de manga larga",
-    "categoria": "Hombre",
-    "tipo": "Polos",
-    "subtipo": "",
-    "estilo": "",
-    "marca": "Original Penguin",
-    "color": "Rojo / Corinto",
-    "colorHex": "#7B1E2C",
-    "tallas": [
-      "L",
-      "S"
-    ],
-    "imagenes": [
-      "/images/productos/Long-Sleeve-Pique-Polo-Port-Royale-Original-Penguin.webp",
-      "/images/productos/y8fmepoelhty4vmdg8s7_1800x1800.png",
-      "/images/productos/crwkxtnqxyjmb380xqwr_1800x1800.png"
-    ],
-    "precio": 575.0,
-    "tarjeta": 619.0,
-    "descripcion": "Este polo de piqué de manga larga Raised Ottoman combina comodidad y estilo atemporal. Confeccionado en un corte ajustado, presenta un elegante cuello y puños acanalados, una tapeta de dos botones y el logotipo de Pete bordado en el lado izquierdo del pecho. El bajo recto le confiere una silueta sofisticada, perfecta para cualquier ocasión.\n \n• Ajuste entallado\n• Cuello y puños acanalados\n• Dobladillo recto\n• Tapeta de 2 botones\n• Logotipo de Pete bordado en el lado izquierdo del pecho.\n• Lavadora\nFabricación:\n• 67% algodón, 32% Tencel, 4% elastano\n• Pique Fabrication",
     "fecha": "2026-10-06",
     "sale": false,
     "prontoVolvera": false,
@@ -5300,6 +5560,32 @@ export const products: Product[] = [
     "descuento": null
   },
   {
+    "id": 199,
+    "slug": "playera-estilo-sport-en-contraste-u-s-polo-assn-lt-199",
+    "notionId": "LT-199",
+    "nombre": "Playera estilo sport en contraste",
+    "categoria": "Infantil",
+    "tipo": "Polos / Camisas / Playeras",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "U.S Polo Assn",
+    "color": "Rojo / Corinto",
+    "colorHex": "#7B1E2C",
+    "tallas": [
+      "4"
+    ],
+    "imagenes": [
+      "/images/productos/(INFANTIL_y_J)_Camiseta_roja_U.S._Polo_Assn 1.png"
+    ],
+    "precio": 185.0,
+    "tarjeta": 199.0,
+    "descripcion": "Playera de U.S. Polo Assn. para joven (10-18 años) en tejido suave y resistente, de estética deportiva universitaria. Corte clásico de manga corta con la manga derecha en contraste oscuro, cuello redondo acanalado y cinta interior tricolor en la nuca. Franja bicolor horizontal con el nombre y emblema de la firma en el pecho y número 3 estampado en la manga derecha. Tono rojo carmesí con manga azul marino y detalles blancos. Composición: 100% algodón.",
+    "fecha": "2026-10-05",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
     "id": 275,
     "slug": "boxer-sin-costuras-con-pretina-geometrica-lupo-lt-275",
     "notionId": "LT-275",
@@ -5321,32 +5607,6 @@ export const products: Product[] = [
     "precio": 105.0,
     "tarjeta": null,
     "descripcion": "Tecnología sin costuras con puño cómodo que se adapta al cuerpo sin oprimir, proporcionando un tacto suave y un ajuste perfecto. Logotipo \"L\" en contraste en el puño. Confeccionada en microfibra resistente y flexible que, además de garantizar durabilidad y secado rápido, ofrece una sensación suave y sedosa.",
-    "fecha": "2026-10-05",
-    "sale": false,
-    "prontoVolvera": false,
-    "descuento": null
-  },
-  {
-    "id": 199,
-    "slug": "playera-estilo-sport-en-contraste-u-s-polo-assn-lt-199",
-    "notionId": "LT-199",
-    "nombre": "Playera estilo sport en contraste",
-    "categoria": "Infantil",
-    "tipo": "Polos / Camisas / Playeras",
-    "subtipo": "",
-    "estilo": "",
-    "marca": "U.S Polo Assn",
-    "color": "Rojo / Corinto",
-    "colorHex": "#7B1E2C",
-    "tallas": [
-      "4"
-    ],
-    "imagenes": [
-      "/images/productos/(INFANTIL_y_J)_Camiseta_roja_U.S._Polo_Assn 1.png"
-    ],
-    "precio": 185.0,
-    "tarjeta": 199.0,
-    "descripcion": "Playera de U.S. Polo Assn. para joven (10-18 años) en tejido suave y resistente, de estética deportiva universitaria. Corte clásico de manga corta con la manga derecha en contraste oscuro, cuello redondo acanalado y cinta interior tricolor en la nuca. Franja bicolor horizontal con el nombre y emblema de la firma en el pecho y número 3 estampado en la manga derecha. Tono rojo carmesí con manga azul marino y detalles blancos. Composición: 100% algodón.",
     "fecha": "2026-10-05",
     "sale": false,
     "prontoVolvera": false,
@@ -5617,33 +5877,6 @@ export const products: Product[] = [
     "descuento": null
   },
   {
-    "id": 135,
-    "slug": "chaqueta-bomber-casual-estivaneli-lt-135",
-    "notionId": "LT-135",
-    "nombre": "Chaqueta Bomber casual",
-    "categoria": "Hombre",
-    "tipo": "Chumpas",
-    "subtipo": "",
-    "estilo": "",
-    "marca": "Estivaneli",
-    "color": "Beige / Khaki",
-    "colorHex": "#B89B6E",
-    "tallas": [
-      "M",
-      "XL"
-    ],
-    "imagenes": [
-      "/images/productos/1D17E3B7-B29C-4F16-B8D7-B100F8DC2CA7.png"
-    ],
-    "precio": 500.0,
-    "tarjeta": 538.0,
-    "descripcion": "Chaqueta exterior de Estivaneli en tono beige, de líneas limpias, en tejido ligero y resistente que protege del viento. Silueta estilizada con cuello alto tipo mao con trabilla y botón de ajuste y cierre frontal completo de cremallera metálica. Dos bolsillos laterales en diagonal con cierres de cremallera. Puños y cintura de tejido elástico acanalado (rib). Interior del cuello acanalado.",
-    "fecha": "2026-10-01",
-    "sale": false,
-    "prontoVolvera": false,
-    "descuento": null
-  },
-  {
     "id": 83,
     "slug": "camisa-de-rayas-verticales-manga-corta-beverly-hills-polo-club-lt-83",
     "notionId": "LT-83",
@@ -5699,27 +5932,28 @@ export const products: Product[] = [
     "descuento": null
   },
   {
-    "id": 138,
-    "slug": "chaqueta-bomber-casual-estivaneli-lt-138",
-    "notionId": "LT-138",
+    "id": 135,
+    "slug": "chaqueta-bomber-casual-estivaneli-lt-135",
+    "notionId": "LT-135",
     "nombre": "Chaqueta Bomber casual",
     "categoria": "Hombre",
     "tipo": "Chumpas",
     "subtipo": "",
     "estilo": "",
     "marca": "Estivaneli",
-    "color": "Café",
-    "colorHex": "#5C3317",
+    "color": "Beige / Khaki",
+    "colorHex": "#B89B6E",
     "tallas": [
-      "L"
+      "M",
+      "XL"
     ],
     "imagenes": [
-      "/images/productos/ChatGPT_Image_22_ago_2026_17_44_34.png"
+      "/images/productos/1D17E3B7-B29C-4F16-B8D7-B100F8DC2CA7.png"
     ],
     "precio": 500.0,
     "tarjeta": 538.0,
-    "descripcion": "Chaqueta exterior de Estivaneli en tono camel, de líneas limpias, en tejido ligero y resistente que protege del viento. Silueta estilizada con cuello alto tipo mao con trabilla y botón de ajuste y cierre frontal completo de cremallera metálica. Dos bolsillos laterales en diagonal con cierres de cremallera. Puños y cintura de tejido elástico acanalado (rib). Interior del cuello acanalado.",
-    "fecha": "2026-09-30",
+    "descripcion": "Chaqueta exterior de Estivaneli en tono beige, de líneas limpias, en tejido ligero y resistente que protege del viento. Silueta estilizada con cuello alto tipo mao con trabilla y botón de ajuste y cierre frontal completo de cremallera metálica. Dos bolsillos laterales en diagonal con cierres de cremallera. Puños y cintura de tejido elástico acanalado (rib). Interior del cuello acanalado.",
+    "fecha": "2026-10-01",
     "sale": false,
     "prontoVolvera": false,
     "descuento": null
@@ -5748,6 +5982,60 @@ export const products: Product[] = [
     "precio": 300.0,
     "tarjeta": 323.0,
     "descripcion": "Camisa de Van Heusen en tejido ligero de caída natural, de calce estructurado, con entramado geométrico luminoso. Corte clásico de manga corta, cuello inglés abotonado (button-down), tapeta de botones perlados en contraste y ruedo redondeado. Estampado de cuadros tipo ventana (windowpane) de finas líneas entrecruzadas. Bolsillo en el pecho izquierdo integrado al patrón con el emblema bordado al tono. Tono azul cobalto con cuadrícula blanca.",
+    "fecha": "2026-09-30",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 138,
+    "slug": "chaqueta-bomber-casual-estivaneli-lt-138",
+    "notionId": "LT-138",
+    "nombre": "Chaqueta Bomber casual",
+    "categoria": "Hombre",
+    "tipo": "Chumpas",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Estivaneli",
+    "color": "Café",
+    "colorHex": "#5C3317",
+    "tallas": [
+      "L"
+    ],
+    "imagenes": [
+      "/images/productos/ChatGPT_Image_22_ago_2026_17_44_34.png"
+    ],
+    "precio": 500.0,
+    "tarjeta": 538.0,
+    "descripcion": "Chaqueta exterior de Estivaneli en tono camel, de líneas limpias, en tejido ligero y resistente que protege del viento. Silueta estilizada con cuello alto tipo mao con trabilla y botón de ajuste y cierre frontal completo de cremallera metálica. Dos bolsillos laterales en diagonal con cierres de cremallera. Puños y cintura de tejido elástico acanalado (rib). Interior del cuello acanalado.",
+    "fecha": "2026-09-30",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 156,
+    "slug": "camisa-lisa-catano-kids-lt-156",
+    "notionId": "LT-156",
+    "nombre": "Camisa lisa",
+    "categoria": "Juvenil",
+    "tipo": "Polos / Camisas / Playeras",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Cataño Kids",
+    "color": "Azul / Celeste",
+    "colorHex": "#1B3A6B",
+    "tallas": [
+      "12",
+      "16",
+      "18"
+    ],
+    "imagenes": [
+      "/images/productos/Camisa_infantil_azul_cielo_clsica.png"
+    ],
+    "precio": 225.0,
+    "tarjeta": 245.0,
+    "descripcion": "Camisa de Cataño Kids para joven (10-18 años) en tejido suave de caída impecable, con sutiles acentos gráficos. Corte clásico de manga larga, cuello inglés con líneas bordadas en contraste en las puntas, tapeta de botones perlados y ruedo redondeado. Forro interior a rayas verticales en el cuello, placa metálica oscura en el pecho izquierdo y puños abotonados. Tono celeste cielo con acentos azul marino y rojo.",
     "fecha": "2026-09-30",
     "sale": false,
     "prontoVolvera": false,
@@ -5814,9 +6102,9 @@ export const products: Product[] = [
   },
   {
     "id": 311,
-    "slug": "jean-pepe-vi227-slim-fit-lt-311",
+    "slug": "jean-pepe-vi227-skinny-fit-lt-311",
     "notionId": "LT-311",
-    "nombre": "Jean Pepe VI227 Slim Fit",
+    "nombre": "Jean Pepe VI227 Skinny Fit",
     "categoria": "Juvenil",
     "tipo": "Pantalones",
     "subtipo": "Jeans",
@@ -5837,34 +6125,6 @@ export const products: Product[] = [
     "precio": 275.0,
     "tarjeta": 296.0,
     "descripcion": "Jean juvenil Pepe (modelo VI227) de corte súper ajustado (skinny fit) y tiro medio, que se ajusta de la cadera al tobillo, en índigo medio lavado uniforme. Cierre de cremallera con botón metálico envejecido y cinco presillas. Estructura de cinco bolsillos. Lavado medio con textura jaspeada sutil, pespuntes en tono tabaco y parche tipo piel en tono claro con el nombre de la firma.",
-    "fecha": "2026-09-30",
-    "sale": false,
-    "prontoVolvera": false,
-    "descuento": null
-  },
-  {
-    "id": 156,
-    "slug": "camisa-lisa-catano-kids-lt-156",
-    "notionId": "LT-156",
-    "nombre": "Camisa lisa",
-    "categoria": "Juvenil",
-    "tipo": "Polos / Camisas / Playeras",
-    "subtipo": "",
-    "estilo": "",
-    "marca": "Cataño Kids",
-    "color": "Azul / Celeste",
-    "colorHex": "#1B3A6B",
-    "tallas": [
-      "12",
-      "16",
-      "18"
-    ],
-    "imagenes": [
-      "/images/productos/Camisa_infantil_azul_cielo_clsica.png"
-    ],
-    "precio": 225.0,
-    "tarjeta": 245.0,
-    "descripcion": "Camisa de Cataño Kids para joven (10-18 años) en tejido suave de caída impecable, con sutiles acentos gráficos. Corte clásico de manga larga, cuello inglés con líneas bordadas en contraste en las puntas, tapeta de botones perlados y ruedo redondeado. Forro interior a rayas verticales en el cuello, placa metálica oscura en el pecho izquierdo y puños abotonados. Tono celeste cielo con acentos azul marino y rojo.",
     "fecha": "2026-09-30",
     "sale": false,
     "prontoVolvera": false,
@@ -5930,6 +6190,34 @@ export const products: Product[] = [
     "descuento": null
   },
   {
+    "id": 116,
+    "slug": "playera-texturizada-de-canale-vertical-perrry-ellis-lt-116",
+    "notionId": "LT-116",
+    "nombre": "Playera texturizada de canalé vertical",
+    "categoria": "Hombre",
+    "tipo": "Playeras",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Perrry Ellis",
+    "color": "Rosa",
+    "colorHex": "#D98A95",
+    "tallas": [
+      "M",
+      "S",
+      "XL"
+    ],
+    "imagenes": [
+      "/images/productos/Camiseta_granate_texturizada_Perry_Ellis_(1).png"
+    ],
+    "precio": 350.0,
+    "tarjeta": 377.0,
+    "descripcion": "Playera Perry Ellis en tejido de punto acanalado vertical (rib) con elasticidad natural, de corte moderno y manga corta, en terracota envejecido. Cuello redondo acanalado y cinta interior en contraste en la nuca. Pequeña etiqueta textil con el nombre de la firma en el borde inferior izquierdo. Composición: 75% algodón, 25% elastano.",
+    "fecha": "2026-09-27",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
     "id": 144,
     "slug": "chumpa-reversible-acolchada-dougger-lt-144",
     "notionId": "LT-144",
@@ -5958,28 +6246,28 @@ export const products: Product[] = [
     "descuento": null
   },
   {
-    "id": 116,
-    "slug": "playera-texturizada-de-canale-vertical-perrry-ellis-lt-116",
-    "notionId": "LT-116",
-    "nombre": "Playera texturizada de canalé vertical",
-    "categoria": "Hombre",
-    "tipo": "Playeras",
+    "id": 162,
+    "slug": "polo-con-franja-horizontal-bicolor-u-s-polo-assn-lt-162",
+    "notionId": "LT-162",
+    "nombre": "polo con franja horizontal bicolor",
+    "categoria": "Juvenil",
+    "tipo": "Polos / Camisas / Playeras",
     "subtipo": "",
     "estilo": "",
-    "marca": "Perrry Ellis",
-    "color": "Rosa",
-    "colorHex": "#D98A95",
+    "marca": "U.S Polo Assn",
+    "color": "Azul / Celeste",
+    "colorHex": "#1B3A6B",
     "tallas": [
+      "L",
       "M",
-      "S",
-      "XL"
+      "S"
     ],
     "imagenes": [
-      "/images/productos/Camiseta_granate_texturizada_Perry_Ellis_(1).png"
+      "/images/productos/ChatGPT_Image_26_ago_2026_19_09_59.png"
     ],
-    "precio": 350.0,
-    "tarjeta": 377.0,
-    "descripcion": "Playera Perry Ellis en tejido de punto acanalado vertical (rib) con elasticidad natural, de corte moderno y manga corta, en terracota envejecido. Cuello redondo acanalado y cinta interior en contraste en la nuca. Pequeña etiqueta textil con el nombre de la firma en el borde inferior izquierdo. Composición: 75% algodón, 25% elastano.",
+    "precio": 275.0,
+    "tarjeta": 296.0,
+    "descripcion": "Polo de U.S. Polo Assn. para joven (10-18 años) en confección ligera de caída impecable. Corte clásico de manga corta, tapeta frontal de dos botones perlados y aberturas laterales en el ruedo reforzadas con cinta bicolor. Franja horizontal doble en contraste que atraviesa el pecho, cuello y puños acanalados con filo vibrante, y emblema de la firma bordado en el pecho izquierdo.",
     "fecha": "2026-09-27",
     "sale": false,
     "prontoVolvera": false,
@@ -6013,34 +6301,6 @@ export const products: Product[] = [
     "precio": 735.0,
     "tarjeta": 779.0,
     "descripcion": "Jean Levi's 505™ Regular de pierna recta versátil y estilo clásico, con la bragueta de cremallera original de 1967. Fit relajado y cómodo, con un toque de elástico para comodidad y libertad de movimiento durante todo el día. Style # 1447. Color: Dark Rinse (lavado oscuro).",
-    "fecha": "2026-09-27",
-    "sale": false,
-    "prontoVolvera": false,
-    "descuento": null
-  },
-  {
-    "id": 162,
-    "slug": "polo-con-franja-horizontal-bicolor-u-s-polo-assn-lt-162",
-    "notionId": "LT-162",
-    "nombre": "polo con franja horizontal bicolor",
-    "categoria": "Juvenil",
-    "tipo": "Polos / Camisas / Playeras",
-    "subtipo": "",
-    "estilo": "",
-    "marca": "U.S Polo Assn",
-    "color": "Azul / Celeste",
-    "colorHex": "#1B3A6B",
-    "tallas": [
-      "L",
-      "M",
-      "S"
-    ],
-    "imagenes": [
-      "/images/productos/ChatGPT_Image_26_ago_2026_19_09_59.png"
-    ],
-    "precio": 275.0,
-    "tarjeta": 296.0,
-    "descripcion": "Polo de U.S. Polo Assn. para joven (10-18 años) en confección ligera de caída impecable. Corte clásico de manga corta, tapeta frontal de dos botones perlados y aberturas laterales en el ruedo reforzadas con cinta bicolor. Franja horizontal doble en contraste que atraviesa el pecho, cuello y puños acanalados con filo vibrante, y emblema de la firma bordado en el pecho izquierdo.",
     "fecha": "2026-09-27",
     "sale": false,
     "prontoVolvera": false,
@@ -6542,34 +6802,6 @@ export const products: Product[] = [
     "descuento": null
   },
   {
-    "id": 136,
-    "slug": "chaqueta-bomber-con-cuello-alto-carven-lt-136",
-    "notionId": "LT-136",
-    "nombre": "Chaqueta bomber con cuello alto",
-    "categoria": "Hombre",
-    "tipo": "Chumpas",
-    "subtipo": "",
-    "estilo": "",
-    "marca": "Carven",
-    "color": "Verde",
-    "colorHex": "#3D5C3A",
-    "tallas": [
-      "L",
-      "M",
-      "XL"
-    ],
-    "imagenes": [
-      "/images/productos/A4C8F92B-E684-481A-96FE-EAF4172CB54D.png"
-    ],
-    "precio": 800.0,
-    "tarjeta": 861.0,
-    "descripcion": "Chumpa de Carven en tono verde bosque, de estructura limpia y ligera que protege del viento. Corte estilo bomber con cuello alto acanalado decorado con finas franjas en contraste en el borde superior. Cierre frontal completo de cremallera con ribete claro a los costados. Dos bolsillos laterales verticales con cierre de cremallera. Puños y pretina de tejido elástico acanalado (rib).",
-    "fecha": "2026-09-15",
-    "sale": false,
-    "prontoVolvera": false,
-    "descuento": null
-  },
-  {
     "id": 30,
     "slug": "polo-pique-con-franja-en-hombros-oscar-de-la-renta-lt-30",
     "notionId": "LT-30",
@@ -6650,6 +6882,34 @@ export const products: Product[] = [
     "precio": 325.0,
     "tarjeta": 350.0,
     "descripcion": "Camisa de Ted Lapidus en confección ligera de calce estructurado, con estampado geométrico limpio. Corte entallado de manga larga, cuello inglés abotonado (button-down), tapeta de botones perlados en contraste y ruedo redondeado. Estampado de cuadros amplios tipo ventana (windowpane) de líneas dobles claras sobre un entramado sutil. Bolsillo en el pecho izquierdo con iniciales bordadas en el borde superior y puños abotonados. Tono azul petróleo con líneas celeste claro.",
+    "fecha": "2026-09-15",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 136,
+    "slug": "chaqueta-bomber-con-cuello-alto-carven-lt-136",
+    "notionId": "LT-136",
+    "nombre": "Chaqueta bomber con cuello alto",
+    "categoria": "Hombre",
+    "tipo": "Chumpas",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Carven",
+    "color": "Verde",
+    "colorHex": "#3D5C3A",
+    "tallas": [
+      "L",
+      "M",
+      "XL"
+    ],
+    "imagenes": [
+      "/images/productos/A4C8F92B-E684-481A-96FE-EAF4172CB54D.png"
+    ],
+    "precio": 800.0,
+    "tarjeta": 861.0,
+    "descripcion": "Chumpa de Carven en tono verde bosque, de estructura limpia y ligera que protege del viento. Corte estilo bomber con cuello alto acanalado decorado con finas franjas en contraste en el borde superior. Cierre frontal completo de cremallera con ribete claro a los costados. Dos bolsillos laterales verticales con cierre de cremallera. Puños y pretina de tejido elástico acanalado (rib).",
     "fecha": "2026-09-15",
     "sale": false,
     "prontoVolvera": false,
@@ -8530,38 +8790,6 @@ export const products: Product[] = [
     "tarjeta": 323.0,
     "descripcion": "Jeans de corte entallado (slim fit) y tiro medio, de estética monocromática negra. Cierre de cremallera con botón metálico oscuro de centro en contraste y presillas en la pretina. Estructura tradicional de cinco bolsillos. Pespuntes discretos al tono, parche trasero mate y costura interior en contraste rojo en la cintura.",
     "fecha": "2026-07-03",
-    "sale": false,
-    "prontoVolvera": false,
-    "descuento": null
-  },
-  {
-    "id": 348,
-    "slug": "jean-pepe-baggy-fit-829-lt-348",
-    "notionId": "LT-348",
-    "nombre": "Jean Pepe Baggy Fit 829",
-    "categoria": "Hombre",
-    "tipo": "Pantalones",
-    "subtipo": "Jeans",
-    "estilo": "Baggy / Loose",
-    "marca": "Pepe",
-    "color": "Azul / Celeste",
-    "colorHex": "#1B3A6B",
-    "tallas": [
-      "28",
-      "30",
-      "31",
-      "32"
-    ],
-    "imagenes": [
-      "/images/productos/PEPE_BAGGY0015_INDIGO_OSCURO.webp",
-      "/images/productos/PEPE_BAGGY0015_INDIGO_OSCURO(1).webp",
-      "/images/productos/PEPE_BAGGY0015_INDIGO_OSCURO().jpg",
-      "/images/productos/PEPE_BAGGY0015_INDIGO_OSCURO(2).jpg"
-    ],
-    "precio": 325.0,
-    "tarjeta": 350.0,
-    "descripcion": "Proyecta un estilo urbano contemporáneo, relajado y con máxima comodidad con este jeans modelo 829 de corte baggy fit Pepe para caballero, confeccionado en mezclilla resistente de tacto suave, ofrece una silueta amplia desde la cadera hasta la bota para brindar total libertad de movimiento y una caída fluida sobre el calzado.   \n• Diseño: Corte amplio (829 Baggy Fit) holgado en muslos, rodillas y bota, tiro medio con pretina clásica y pasadores para cinturón, cierre frontal de cremallera con botón metálico oscuro y ruedo recto.   \n• Acabados: Bolsillos traseros de parche lisos con costura doble al tono, pequeño aplique metálico negro grabado con el logotipo en el borde del bolsillo derecho y parche posterior negro mate tipo piel en la cintura.   \n• Tono: Azul índigo oscuro profundo lavado con sutiles degradados en muslos y rodillas.",
-    "fecha": null,
     "sale": false,
     "prontoVolvera": false,
     "descuento": null

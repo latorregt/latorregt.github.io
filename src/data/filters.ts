@@ -29,6 +29,12 @@ export const tiposByCategoria: Record<string, string[]> = {
   ]
 }
 export const subtiposByTipo: Record<string, string[]> = {
+  "Accesorios": [
+    "Billeteras",
+    "Cinturones",
+    "Gorras",
+    "Perfumes"
+  ],
   "Camisas": [
     "Manga corta",
     "Manga larga"
@@ -38,11 +44,6 @@ export const subtiposByTipo: Record<string, string[]> = {
     "Jogger",
     "Tela / Gabardina"
   ],
-  "Accesorios": [
-    "Billeteras",
-    "Cinturones",
-    "Gorras"
-  ],
   "Ropa Interior": [
     "Bóxer",
     "Calcetines"
@@ -50,6 +51,7 @@ export const subtiposByTipo: Record<string, string[]> = {
 }
 export const marcasByCategoria: Record<string, string[]> = {
   "Hombre": [
+    "Afnan",
     "Beverly Hills Polo Club",
     "Carven",
     "Denizen",
@@ -72,6 +74,7 @@ export const marcasByCategoria: Record<string, string[]> = {
     "Pierre Cardin",
     "Polo Club Long Beach",
     "Ted Lapidus",
+    "Tommy Hilfiger",
     "Totto",
     "U.S Polo Assn",
     "Van Heusen"
@@ -103,19 +106,17 @@ export const marcasByCategoria: Record<string, string[]> = {
 }
 export const coloresAll: string[] = ["Amarillo", "Azul / Celeste", "Beige / Khaki", "Blanco", "Café", "Morado", "Multicolor / Estampado", "Naranja", "Negro / Gris", "Rojo / Corinto", "Rosa", "Verde"]
 export const tallasByContext: Record<string, string[]> = {
-  "Hombre|Chumpas": [
-    "L",
-    "M",
-    "S",
-    "XL"
+  "Hombre|Accesorios": [
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "36",
+    "40",
+    "42"
   ],
-  "Hombre|Suéteres": [
-    "L",
-    "M",
-    "S",
-    "XL"
-  ],
-  "Hombre|Polos": [
+  "Hombre|Playeras": [
     "L",
     "M",
     "S",
@@ -123,13 +124,6 @@ export const tallasByContext: Record<string, string[]> = {
     "XS"
   ],
   "Hombre|Camisas": [
-    "L",
-    "M",
-    "S",
-    "XL",
-    "XS"
-  ],
-  "Hombre|Playeras": [
     "L",
     "M",
     "S",
@@ -148,59 +142,25 @@ export const tallasByContext: Record<string, string[]> = {
     "36",
     "38"
   ],
-  "Hombre|Accesorios": [
-    "30",
-    "31",
-    "32",
-    "33",
-    "34",
-    "36",
-    "40",
-    "42"
+  "Hombre|Suéteres": [
+    "L",
+    "M",
+    "S",
+    "XL",
+    "XS"
   ],
-  "Hombre|Ropa Interior": [
+  "Hombre|Polos": [
+    "L",
+    "M",
+    "S",
+    "XL",
+    "XS"
+  ],
+  "Hombre|Chumpas": [
     "L",
     "M",
     "S",
     "XL"
-  ],
-  "Mujer|Polos": [
-    "L",
-    "M",
-    "S"
-  ],
-  "Mujer|Pantalones": [
-    "3",
-    "4",
-    "5",
-    "6",
-    "8",
-    "14",
-    "1/2",
-    "3/4",
-    "5/6",
-    "7/8",
-    "9/10",
-    "M",
-    "S"
-  ],
-  "Mujer|Blusas": [
-    "L",
-    "M",
-    "S"
-  ],
-  "Mujer|Chumpas / Suéteres / Sudaderas": [
-    "L",
-    "M",
-    "S"
-  ],
-  "Juvenil|Pantalones": [
-    "8",
-    "10",
-    "12",
-    "14",
-    "16",
-    "18"
   ],
   "Juvenil|Polos / Camisas / Playeras": [
     "8",
@@ -225,13 +185,6 @@ export const tallasByContext: Record<string, string[]> = {
     "M",
     "XL"
   ],
-  "Infantil|Pantalones": [
-    "3",
-    "4",
-    "5",
-    "6",
-    "8"
-  ],
   "Infantil|Polos / Camisas / Playeras": [
     "2",
     "3",
@@ -244,6 +197,57 @@ export const tallasByContext: Record<string, string[]> = {
     "4",
     "6",
     "8"
+  ],
+  "Hombre|Ropa Interior": [
+    "L",
+    "M",
+    "S",
+    "XL"
+  ],
+  "Infantil|Pantalones": [
+    "3",
+    "4",
+    "5",
+    "6",
+    "8"
+  ],
+  "Mujer|Blusas": [
+    "L",
+    "M",
+    "S"
+  ],
+  "Mujer|Chumpas / Suéteres / Sudaderas": [
+    "L",
+    "M",
+    "S"
+  ],
+  "Mujer|Polos": [
+    "L",
+    "M",
+    "S"
+  ],
+  "Mujer|Pantalones": [
+    "3",
+    "4",
+    "5",
+    "6",
+    "8",
+    "14",
+    "1/2",
+    "3/4",
+    "5/6",
+    "7/8",
+    "9/10",
+    "M",
+    "S"
+  ],
+  "Juvenil|Pantalones": [
+    "8",
+    "10",
+    "12",
+    "14",
+    "16",
+    "18"
   ],
   "Hombre|Calzado": [
     "7",
