@@ -210,5 +210,6 @@ export function paramsToFilter(params: URLSearchParams): FilterState | null {
   for (const [k, name] of URL_KEYS) { const v = params.get(name); if (v) { (f[k] as string[]) = v.split(',').filter(Boolean); any = true } }
   const q = params.get('q'); if (q) { f.search = q; any = true }
   if (params.get('sale') === 'true') { f.sale = true; any = true }
+  if (params.get('ver') === 'todo') any = true
   return any ? f : null
 }

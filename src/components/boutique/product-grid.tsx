@@ -1,6 +1,6 @@
 'use client'
 import { useState, useMemo, useEffect, useRef } from 'react'
-import { applyFilter, opcionesTipo, type FilterState, type SortMode } from '@/lib/boutique/catalog'
+import { applyFilter, opcionesTipo, filterToParams, type FilterState, type SortMode } from '@/lib/boutique/catalog'
 import { marcasByCategoria, coloresAll, allCategorias } from '@/data/filters'
 import { ProductCard } from './product-card'
 import { BRAND } from '@/lib/boutique/brand'
@@ -20,6 +20,13 @@ export function ProductGrid({ filter, onOpenProduct, onNavigate }: ProductGridPr
   const filterRef = useRef<HTMLDivElement>(null)
 
   useEffect(() => { setLocalFilter(filter); setVisibleCount(22) }, [filter])
+  // Cada cambio de filtro queda en la URL (como una página propia): al volver desde un producto se regresa a los últimos filtros
+  useEffect(() => {
+    const p = filterToParams(localFilter).toString()
+    const cur = new URLSearchParams(window.location.search); cur.delete('ver')
+    if (window.location.pathname === '/' && cur.toString() === p && (p || window.location.search)) return
+    window.history.pushState({}, '', p ? `/?${p}` : '/?ver=todo')
+  }, [localFilter])
   useEffect(() => {
     const h = (e: MouseEvent) => { if (filterRef.current && !filterRef.current.contains(e.target as Node)) setFilterOpen(null) }
     if (filterOpen) { document.addEventListener('mousedown', h); return () => document.removeEventListener('mousedown', h) }

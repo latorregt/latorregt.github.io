@@ -29,6 +29,11 @@ export const tiposByCategoria: Record<string, string[]> = {
   ]
 }
 export const subtiposByTipo: Record<string, string[]> = {
+  "Pantalones": [
+    "Jeans",
+    "Jogger",
+    "Tela / Gabardina"
+  ],
   "Accesorios": [
     "Billeteras",
     "Cinturones",
@@ -38,11 +43,6 @@ export const subtiposByTipo: Record<string, string[]> = {
   "Camisas": [
     "Manga corta",
     "Manga larga"
-  ],
-  "Pantalones": [
-    "Jeans",
-    "Jogger",
-    "Tela / Gabardina"
   ],
   "Ropa Interior": [
     "Bóxer",
@@ -58,6 +58,7 @@ export const marcasByCategoria: Record<string, string[]> = {
     "Dougger",
     "Dutton",
     "Estivaneli",
+    "Greg Norman",
     "Hummer Jeans",
     "Johnny Cotton",
     "Jordache",
@@ -73,6 +74,7 @@ export const marcasByCategoria: Record<string, string[]> = {
     "Perrry Ellis",
     "Pierre Cardin",
     "Polo Club Long Beach",
+    "Regatta Sport",
     "Ted Lapidus",
     "Tommy Hilfiger",
     "Totto",
@@ -106,6 +108,32 @@ export const marcasByCategoria: Record<string, string[]> = {
 }
 export const coloresAll: string[] = ["Amarillo", "Azul / Celeste", "Beige / Khaki", "Blanco", "Café", "Morado", "Multicolor / Estampado", "Naranja", "Negro / Gris", "Rojo / Corinto", "Rosa", "Verde"]
 export const tallasByContext: Record<string, string[]> = {
+  "Hombre|Suéteres": [
+    "L",
+    "M",
+    "S",
+    "XL",
+    "XS"
+  ],
+  "Hombre|Chumpas": [
+    "L",
+    "M",
+    "S",
+    "XL",
+    "XS"
+  ],
+  "Hombre|Pantalones": [
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "36",
+    "38"
+  ],
   "Hombre|Accesorios": [
     "30",
     "31",
@@ -130,37 +158,12 @@ export const tallasByContext: Record<string, string[]> = {
     "XL",
     "XS"
   ],
-  "Hombre|Pantalones": [
-    "27",
-    "28",
-    "29",
-    "30",
-    "31",
-    "32",
-    "33",
-    "34",
-    "36",
-    "38"
-  ],
-  "Hombre|Suéteres": [
-    "L",
-    "M",
-    "S",
-    "XL",
-    "XS"
-  ],
   "Hombre|Polos": [
     "L",
     "M",
     "S",
     "XL",
     "XS"
-  ],
-  "Hombre|Chumpas": [
-    "L",
-    "M",
-    "S",
-    "XL"
   ],
   "Juvenil|Polos / Camisas / Playeras": [
     "8",

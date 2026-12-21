@@ -1,6 +1,6 @@
 'use client'
 
-import { useState, useEffect, useCallback } from 'react'
+import { useState, useEffect, useCallback, type ReactNode } from 'react'
 import { useRouter } from 'next/navigation'
 import Link from 'next/link'
 import type { Product } from '@/data/products'
@@ -107,7 +107,7 @@ export function ProductDetailClient({ product, related }: ProductDetailClientPro
                   priority
                   draggable={false}
                   style={zoomed ? { transform: 'scale(2)', transformOrigin: `${mousePos.x}% ${mousePos.y}%` } : {}}
-                  className={`max-w-full max-h-[800px] object-contain transition-transform duration-200 ${zoomed ? 'cursor-zoom-out' : 'cursor-zoom-in'}`}
+                  className={`w-full h-auto max-h-[800px] object-contain transition-transform duration-200 ${zoomed ? 'cursor-zoom-out' : 'cursor-zoom-in'}`}
                 />
                 <div className="absolute bottom-2 right-2 bg-midnight/70 text-cream p-1.5 rounded">
                   <ZoomIn className="w-4 h-4" />
@@ -188,7 +188,7 @@ export function ProductDetailClient({ product, related }: ProductDetailClientPro
             {product.descripcion && (
               <div className="mb-6">
                 <p className="text-xs uppercase tracking-wider text-muted-foreground mb-2">DESCRIPCIÓN</p>
-                <p className="text-sm text-foreground/80 leading-relaxed">{product.descripcion}</p>
+                <ProductDescription text={product.descripcion} />
               </div>
             )}
 
@@ -249,4 +249,43 @@ export function ProductDetailClient({ product, related }: ProductDetailClientPro
       <CartDrawer isOpen={isCartOpen} onClose={closeCart} />
     </div>
   )
+}
+
+
+/* Descripción con formato: párrafos, viñetas (•) con etiqueta en negrita y línea de composición */
+function ProductDescription({ text }: { text: string }) {
+  const lines = text
+    .replace(/\r/g, '')
+    .replace(/([^\n])\s*(Composici[oó]n\s*:)/g, '$1\n$2')
+    .replace(/([^\n])\s+(•)/g, '$1\n$2')
+    .split('\n')
+    .map((l) => l.trim())
+    .filter(Boolean)
+  const label = (t: string) => {
+    const m = t.match(/^([^:.]{2,40}):\s*(.*)$/)
+    return m ? (<><strong className="font-medium text-foreground">{m[1]}:</strong> {m[2]}</>) : t
+  }
+  const blocks: ReactNode[] = []
+  let bullets: string[] = []
+  const flush = () => {
+    if (!bullets.length) return
+    blocks.push(
+      <ul key={'u' + blocks.length} className="space-y-2">
+        {bullets.map((b, i) => (
+          <li key={i} className="flex gap-2.5">
+            <span aria-hidden className="mt-[0.6em] h-1 w-1 shrink-0 rounded-full bg-gold" />
+            <span>{label(b)}</span>
+          </li>
+        ))}
+      </ul>
+    )
+    bullets = []
+  }
+  for (const l of lines) {
+    if (/^[•·\-–]\s*/.test(l)) { bullets.push(l.replace(/^[•·\-–]\s*/, '')); continue }
+    flush()
+    blocks.push(<p key={'p' + blocks.length}>{/^Composici[oó]n\s*:/i.test(l) ? label(l) : l}</p>)
+  }
+  flush()
+  return <div className="text-sm text-foreground/80 leading-relaxed space-y-3">{blocks}</div>
 }

@@ -7,6 +7,512 @@ export interface Product {
 }
 export const products: Product[] = [
   {
+    "id": 366,
+    "slug": "sueter-cuello-alto-coal-greg-norman-lt-366",
+    "notionId": "LT-366",
+    "nombre": "Suéter Cuello Alto Coal",
+    "categoria": "Hombre",
+    "tipo": "Suéteres",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Greg Norman",
+    "color": "Negro / Gris",
+    "colorHex": "#2C2C2C",
+    "tallas": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "imagenes": [
+      "/images/productos/Suter_gris_de_Cuello_Alto_con_Cremallera.png",
+      "/images/productos/Jersey_gris_de_cuello_alto_y_cremallera.png",
+      "/images/productos/Jersey_gris_con_logo_de_tiburn.png",
+      "/images/productos/Polo_gris_con_logo_de_tiburn.png"
+    ],
+    "precio": 650.0,
+    "tarjeta": 699.0,
+    "descripcion": "Suéter Greg Norman Collection para caballero en tono gris carbón jaspeado de textura suave y diseño atemporal, perfecto para el uso diario o salidas informales. Incorpora corte regular de manga larga, cuello alto con cremallera frontal de medio cierre y tirador metálico plateado con el logotipo grabado, puños y pretina acanalados, forro interior negro liso en el panel posterior y etiqueta interior en el cuello.",
+    "fecha": "2026-12-17",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 370,
+    "slug": "sueter-tejido-texturizado-estivaneli-lt-370",
+    "notionId": "LT-370",
+    "nombre": "Suéter Tejido Texturizado",
+    "categoria": "Hombre",
+    "tipo": "Suéteres",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Estivaneli",
+    "color": "Verde",
+    "colorHex": "#3D5C3A",
+    "tallas": [
+      "S",
+      "M",
+      "L"
+    ],
+    "imagenes": [
+      "/images/productos/Jersey_verde_oliva_con_cremallera.png",
+      "/images/productos/Primer_plano_de_puos_de_jerseys_verde_oliva.png"
+    ],
+    "precio": 350.0,
+    "tarjeta": 377.0,
+    "descripcion": "Suéter Estivaneli para caballero en tono verde oliva oscuro, ideal para looks casuales o smart casual en climas frescos. Confeccionado en tejido de punto con textura granulada en el torso, mangas lisas de caída recta, cuello alto acanalado con cierre metálico plateado al frente, líneas decorativas sobre la pretina y puños y cintura de canalé elástico que mantienen una silueta limpia y cómoda.",
+    "fecha": "2026-12-12",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 372,
+    "slug": "chumpa-acolchada-valencia-negra-totto-lt-372",
+    "notionId": "LT-372",
+    "nombre": "Chumpa Acolchada Valencia Negra",
+    "categoria": "Hombre",
+    "tipo": "Chumpas",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Totto",
+    "color": "Negro / Gris",
+    "colorHex": "#2C2C2C",
+    "tallas": [
+      "XS",
+      "S",
+      "M"
+    ],
+    "imagenes": [
+      "/images/productos/RA41778-2620-N01_3.webp",
+      "/images/productos/RA41778-2620-N01_5.webp",
+      "/images/productos/RA41778-2620-N01_6.webp",
+      "/images/productos/RA41778-2620-N01_7.webp",
+      "/images/productos/RA41778-2620-N01_1.webp"
+    ],
+    "precio": 725.0,
+    "tarjeta": 780.0,
+    "descripcion": "¡Descubre una chumpa ligera diseñada para acompañarte con comodidad y versatilidad! La chumpa Valencia combina diferentes materiales para crear una prenda funcional y moderna. Su parte frontal cuenta con acolchado sellado al calor y relleno RPET, elaborado a partir de botellas plásticas recicladas, mientras que las mangas y la espalda incorporan tela bondeada con polar fleece. Su diseño incluye cierre frontal con cremallera, cuello alto, puños y pretina en rib, además de bolsillos laterales con cremallera para guardar tus pertenencias de forma práctica. ¡Lleva la chumpa Valencia y disfruta de un estilo casual en tus actividades diarias!",
+    "fecha": "2026-12-04",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 376,
+    "slug": "chaqueta-bomber-blue-kenneth-cole-lt-376",
+    "notionId": "LT-376",
+    "nombre": "Chaqueta Bomber BLUE",
+    "categoria": "Hombre",
+    "tipo": "Chumpas",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Kenneth Cole",
+    "color": "Azul / Celeste",
+    "colorHex": "#1B3A6B",
+    "tallas": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "imagenes": [
+      "/images/productos/FK37DR17_NAVY_2.avif",
+      "/images/productos/FK37DR17_NAVY_1.avif",
+      "/images/productos/FK37DR17_NAVY_3.avif",
+      "/images/productos/FK37DR17_NAVY_4.avif",
+      "/images/productos/Chaqueta_azul_marino_con_forro_de_malla.png"
+    ],
+    "precio": 725.0,
+    "tarjeta": 772.0,
+    "descripcion": "Chaqueta para hombre de ajuste moderno, manga larga y cuello redondo, ideal de lo casual a lo formal. Su tejido plano ofrece ligereza, transpirabilidad y una silueta sofisticada sin esfuerzo. Composición: 90% poliéster y 10% spandex para mayor elasticidad y durabilidad. (270 caracteres)",
+    "fecha": "2026-12-02",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 373,
+    "slug": "chumpa-acolchada-valencia-beige-totto-lt-373",
+    "notionId": "LT-373",
+    "nombre": "Chumpa Acolchada Valencia Beige",
+    "categoria": "Hombre",
+    "tipo": "Chumpas",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Totto",
+    "color": "Beige / Khaki",
+    "colorHex": "#B89B6E",
+    "tallas": [
+      "XS",
+      "S",
+      "M"
+    ],
+    "imagenes": [
+      "/images/productos/RA41778-2620-B72_3.webp",
+      "/images/productos/RA41778-2620-B72_5.webp",
+      "/images/productos/RA41778-2620-B72_1.webp",
+      "/images/productos/RA41778-2620-B72_7.webp",
+      "/images/productos/RA41778-2620-B72_6.webp"
+    ],
+    "precio": 725.0,
+    "tarjeta": 780.0,
+    "descripcion": "¡Descubre una chumpa ligera diseñada para acompañarte con comodidad y versatilidad! La chumpa Valencia combina diferentes materiales para crear una prenda funcional y moderna. Su parte frontal cuenta con acolchado sellado al calor y relleno RPET, elaborado a partir de botellas plásticas recicladas, mientras que las mangas y la espalda incorporan tela bondeada con polar fleece. Su diseño incluye cierre frontal con cremallera, cuello alto, puños y pretina en rib, además de bolsillos laterales con cremallera para guardar tus pertenencias de forma práctica. ¡Lleva la chumpa Valencia y disfruta de un estilo casual en tus actividades diarias!",
+    "fecha": "2026-11-29",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 374,
+    "slug": "chumpa-acolchada-degrees-totto-lt-374",
+    "notionId": "LT-374",
+    "nombre": "Chumpa Acolchada Degrees",
+    "categoria": "Hombre",
+    "tipo": "Chumpas",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Totto",
+    "color": "Negro / Gris",
+    "colorHex": "#2C2C2C",
+    "tallas": [
+      "S",
+      "M",
+      "L"
+    ],
+    "imagenes": [
+      "/images/productos/RA41776-2620-N01_3.webp",
+      "/images/productos/RA41776-2620-N01_1.webp",
+      "/images/productos/RA41776-2620-N01_5.webp",
+      "/images/productos/RA41776-2620-N01_6.webp",
+      "/images/productos/RA41776-2620-N01_7.webp"
+    ],
+    "precio": 825.0,
+    "tarjeta": 888.0,
+    "descripcion": "¡Abrigo y moda en una sola prenda! La chumpa acolchada Degrees destaca por su acolchado sellado al calor, un acabado que crea una superficie limpia mientras aporta el abrigo necesario. Su tejido plano repele líquidos y el cuello alto amplía la cobertura en días fríos. Los puños elásticos ayudan a conservar el ajuste, mientras los bolsillos laterales con cremallera más el compartimento interno permiten guardar objetos personales. El relleno RPET completa su confección. ¡Llévala en tu compra!",
+    "fecha": "2026-11-27",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 369,
+    "slug": "sueter-de-lana-quarter-zip-black-original-penguin-lt-369",
+    "notionId": "LT-369",
+    "nombre": "Suéter de lana Quarter zip Black",
+    "categoria": "Hombre",
+    "tipo": "Suéteres",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Original Penguin",
+    "color": "Negro / Gris",
+    "colorHex": "#2C2C2C",
+    "tallas": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "imagenes": [
+      "/images/productos/OPG-F2514005.webp",
+      "/images/productos/OPG-F2514005_1.webp",
+      "/images/productos/OPG-F2514005_2.webp"
+    ],
+    "precio": 750.0,
+    "tarjeta": 798.0,
+    "descripcion": "Suéter de punto para hombre con cuello alto acanalado y media cremallera (quarter zip). Manga larga, puños y cintura acanalados, y logo bordado en el pecho.\nComposición: 100% lana de cordero.",
+    "fecha": "2026-11-25",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 380,
+    "slug": "chaqueta-con-cierre-oculto-carven-lt-380",
+    "notionId": "LT-380",
+    "nombre": "Chaqueta con Cierre Oculto",
+    "categoria": "Hombre",
+    "tipo": "Chumpas",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Carven",
+    "color": "Negro / Gris",
+    "colorHex": "#2C2C2C",
+    "tallas": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "imagenes": [
+      "/images/productos/Chaqueta_Carven_Paris_negra_suspendida.png",
+      "/images/productos/Chaqueta_negra_con_etiqueta_CAVEN.png",
+      "/images/productos/Imagen_de_ChatGPT_20_dic_2026_11_16_58.png"
+    ],
+    "precio": 750.0,
+    "tarjeta": 798.0,
+    "descripcion": "Chaqueta Carven Paris para caballero en tono negro mate de diseño limpio y versátil, ideal para conjuntos urbanos o semi-formales. Cuenta con cuello camisero clásico, cierre frontal de cremallera oculto tras tapeta con broches metálicos, bolsillos laterales con broche a presión, puños y pretina en punto acanalado elástico, y forro interior negro liso con ribete blanco en contraste y bolsillo interno con cremallera.",
+    "fecha": "2026-11-25",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 367,
+    "slug": "sueter-cuello-alto-sand-greg-norman-lt-367",
+    "notionId": "LT-367",
+    "nombre": "Suéter Cuello Alto Sand",
+    "categoria": "Hombre",
+    "tipo": "Suéteres",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Greg Norman",
+    "color": "Beige / Khaki",
+    "colorHex": "#B89B6E",
+    "tallas": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "imagenes": [
+      "/images/productos/Suter_beige_de_medio_cierre.png",
+      "/images/productos/Jersey_beige_de_cuello_alto_con_cremallera.png",
+      "/images/productos/Sudadera_beige_con_logo_azul_dorsal.png",
+      "/images/productos/Sudadera_beige_con_logo_de_tiburn.png"
+    ],
+    "precio": 650.0,
+    "tarjeta": 699.0,
+    "descripcion": "Suéter Greg Norman Collection para caballero en tono beige arena de acabado ligeramente jaspeado, ideal para conjuntos casuales y smart casual en climas frescos. Cuenta con corte regular de manga larga, cuello alto con cremallera frontal de medio cierre y tirador metálico negro grabado, puños y pretina acanalados, forro interior liso en la espalda y etiqueta distintiva de la marca en el cuello.",
+    "fecha": "2026-11-23",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 381,
+    "slug": "chaqueta-casual-de-cuello-contraste-azul-regatta-sport-lt-381",
+    "notionId": "LT-381",
+    "nombre": "Chaqueta Casual de Cuello Contraste azul",
+    "categoria": "Hombre",
+    "tipo": "Chumpas",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Regatta Sport",
+    "color": "Azul / Celeste",
+    "colorHex": "#1B3A6B",
+    "tallas": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "imagenes": [
+      "/images/productos/Chaqueta_azul_marino_Regatta_en_estudio.png",
+      "/images/productos/Imagen_de_ChatGPT_20_dic_2026_11_17_35.png",
+      "/images/productos/Imagen_de_ChatGPT_20_dic_2026_11_18_43.png",
+      "/images/productos/Detalle_de_forro_nutico_en_chaqueta_navy.png"
+    ],
+    "precio": 550.0,
+    "tarjeta": 592.0,
+    "descripcion": "Chaqueta Regatta Sport para caballero en tono azul marino de acabado mate, pensada para uso diario y salidas de fin de semana. Incorpora cuello camisero con reverso marrón, cierre frontal metálico con tirador al tono, velero bordado en el pecho, puños con doble botón, cordón ajustable en la cintura y forro interior estampado con bolsillo de botón.",
+    "fecha": "2026-11-23",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 368,
+    "slug": "sueter-de-lana-quarter-zip-green-original-penguin-lt-368",
+    "notionId": "LT-368",
+    "nombre": "Suéter de lana Quarter zip Green",
+    "categoria": "Hombre",
+    "tipo": "Suéteres",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Original Penguin",
+    "color": "Verde",
+    "colorHex": "#3D5C3A",
+    "tallas": [
+      "S",
+      "M",
+      "L"
+    ],
+    "imagenes": [
+      "/images/productos/Suter_verde_oliva_con_cierre_y_logo_de_pingino-1.png",
+      "/images/productos/Jersey_verde_oliva_con_cuello_y_cremallera.png"
+    ],
+    "precio": 750.0,
+    "tarjeta": 798.0,
+    "descripcion": "Suéter de punto para hombre con cuello alto acanalado y media cremallera (quarter zip). Manga larga, puños y cintura acanalados, y logo bordado en el pecho.\nComposición: 100% lana de cordero.",
+    "fecha": "2026-11-21",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 382,
+    "slug": "chaqueta-casual-de-cuello-contraste-beige-regatta-sport-lt-382",
+    "notionId": "LT-382",
+    "nombre": "Chaqueta Casual de Cuello Contraste beige",
+    "categoria": "Hombre",
+    "tipo": "Chumpas",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Regatta Sport",
+    "color": "Beige / Khaki",
+    "colorHex": "#B89B6E",
+    "tallas": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "imagenes": [
+      "/images/productos/Chaqueta_beige_Regatta_con_cuello_estampado.png",
+      "/images/productos/Imagen_de_ChatGPT_20_dic_2026_11_21_23.png",
+      "/images/productos/Imagen_de_ChatGPT_20_dic_2026_11_22_02.png",
+      "/images/productos/Imagen_de_ChatGPT_20_dic_2026_11_22_59.png"
+    ],
+    "precio": 550.0,
+    "tarjeta": 592.0,
+    "descripcion": "Chaqueta Regatta Sport para caballero en tono beige arena con pespuntes claros visibles, ideal para looks casuales o náuticos. Cuenta con cuello camisero con reverso marrón, cierre frontal con tirador en piel, bordado de velero en el pecho, puños abotonados con contraste, ajustadores en el ruedo y forro interior estampado de veleros con bolsillo de botón.",
+    "fecha": "2026-11-21",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 365,
+    "slug": "sueter-con-textura-acanalada-greg-norman-lt-365",
+    "notionId": "LT-365",
+    "nombre": "Suéter con Textura Acanalada",
+    "categoria": "Hombre",
+    "tipo": "Suéteres",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Greg Norman",
+    "color": "Azul / Celeste",
+    "colorHex": "#1B3A6B",
+    "tallas": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "imagenes": [
+      "/images/productos/Sudadera_azul_jaspeada_de_coleccin.png",
+      "/images/productos/Primer_plano_del_cuello_azul_de_sudadera.png",
+      "/images/productos/Texturas_de_sudadera_gris_y_azul_marino.png"
+    ],
+    "precio": 450.0,
+    "tarjeta": 484.0,
+    "descripcion": "Suéter Greg Norman Collection para caballero en tono azul jaspeado con textura acanalada horizontal e interior en polar microfibra azul marino que brinda abrigo suave y cómodo. Presenta corte regular de manga larga, cuello redondo, puños y pretina acanalados, costuras reforzadas en hombros, etiqueta interior de la marca y un pequeño parche metálico oscuro con el logotipo del tiburón en la parte inferior izquierda.",
+    "fecha": "2026-11-19",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 371,
+    "slug": "jean-levi-s-511-slim-fit-lt-371",
+    "notionId": "LT-371",
+    "nombre": "Jean Levi's® 511™ Slim Fit",
+    "categoria": "Hombre",
+    "tipo": "Pantalones",
+    "subtipo": "Jeans",
+    "estilo": "511",
+    "marca": "Levi's",
+    "color": "Azul / Celeste",
+    "colorHex": "#1B3A6B",
+    "tallas": [
+      "28",
+      "29",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34"
+    ],
+    "imagenes": [
+      "/images/productos/511-6533(4).jpg",
+      "/images/productos/511-6533(3).jpg",
+      "/images/productos/511-6533(1).jpg",
+      "/images/productos/511-6533(2).jpg",
+      "/images/productos/511-6533(6).webp"
+    ],
+    "precio": 735.0,
+    "tarjeta": 779.0,
+    "descripcion": "Imagina este moderno corte ajustado como unos vaqueros pitillo, pero no tan ajustados. (Si buscas el estilo, pero no la sensación, esta es una excelente alternativa). Con un corte estilizado que se estrecha en la cadera y el muslo, nuestro 511™ Slim está perfectamente diseñado para lucir bien con todo, sin parecer que te esfuerzas demasiado. Color: Inked Dusk (6533)",
+    "fecha": "2026-11-19",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 379,
+    "slug": "chaqueta-acolchada-de-cuello-alto-regatta-sport-lt-379",
+    "notionId": "LT-379",
+    "nombre": "Chaqueta Acolchada de Cuello Alto",
+    "categoria": "Hombre",
+    "tipo": "Chumpas",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Regatta Sport",
+    "color": "Azul / Celeste",
+    "colorHex": "#1B3A6B",
+    "tallas": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "imagenes": [
+      "/images/productos/Chaqueta_acolchada_azul_marino_Regatta.png",
+      "/images/productos/Chaqueta_acolchada_azul_marino_con_insignia_marina.png",
+      "/images/productos/Forro_nutico_de_chaqueta_azul_marino.png"
+    ],
+    "precio": 550.0,
+    "tarjeta": 592.0,
+    "descripcion": "Chaqueta acolchada Regatta Sport para caballero en tono azul marino con pespuntes verticales en el canesú y horizontales en cuerpo y mangas. Incorpora cuello alto, cierre frontal con dientes en contraste rojo y tirador metálico grabado, dos bolsillos laterales, puños elásticos, insignia circular con velero en el pecho y un llamativo forro interior estampado con motivo náutico de veleros y bolsillo interno.",
+    "fecha": "2026-11-19",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 375,
+    "slug": "chumpa-acolchada-termolight-2-0-cafe-totto-lt-375",
+    "notionId": "LT-375",
+    "nombre": "Chumpa Acolchada Termolight 2.0 Café",
+    "categoria": "Hombre",
+    "tipo": "Chumpas",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Totto",
+    "color": "Café",
+    "colorHex": "#5C3317",
+    "tallas": [
+      "S",
+      "M"
+    ],
+    "imagenes": [
+      "/images/productos/RA41743-2620-T5A_1.webp",
+      "/images/productos/RA41743-2620-T5A_5.webp",
+      "/images/productos/RA41743-2620-T5A_6.webp",
+      "/images/productos/RA41743-2620-T5A_8.webp",
+      "/images/productos/RA41743-2620-T5A_7.webp"
+    ],
+    "precio": 750.0,
+    "tarjeta": 798.0,
+    "descripcion": "Chamarra acolchada Termolight 2.0 ultraliviana con relleno RPET y print interno metalizado que retiene el calor. Bolsillos ocultos con cremallera, puños internos ajustables que bloquean el viento y se pliega en su bolsa. Bolsillo secreto, regular fit. Material: exterior poliamida 100%; forro poliéster 100%; relleno poliéster 100%. Tono café.",
+    "fecha": "2026-11-16",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
     "id": 351,
     "slug": "perfume-afnan-9pm-100ml-lt-351",
     "notionId": "LT-351",
@@ -51,6 +557,66 @@ export const products: Product[] = [
     "precio": 650.0,
     "tarjeta": 699.0,
     "descripcion": "Parfum Intense masculino de 100 ml, versión más concentrada de 9 PM con matices especiados, ambarados y de cuero.\nNotas de salida: cardamomo, nuez moscada y elemí. Corazón: lavanda, pimiento y cuero. Fondo: vainilla, ládano, pachulí y madera de gaiac.\nFrasco de vidrio con frente cobrizo; incluye caja rígida.",
+    "fecha": "2026-11-15",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 356,
+    "slug": "sueter-de-lana-cuello-redondo-original-penguin-lt-356",
+    "notionId": "LT-356",
+    "nombre": "Suéter de lana cuello redondo",
+    "categoria": "Hombre",
+    "tipo": "Suéteres",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Original Penguin",
+    "color": "Azul / Celeste",
+    "colorHex": "#1B3A6B",
+    "tallas": [
+      "S",
+      "M"
+    ],
+    "imagenes": [
+      "/images/productos/OPG-F2500485.webp",
+      "/images/productos/OPG-F2500485_2.webp",
+      "/images/productos/OPG-F2500485_3.webp"
+    ],
+    "precio": 750.0,
+    "tarjeta": 798.0,
+    "descripcion": "Suéter de punto para hombre, de cuello redondo y manga larga, con acabados acanalados en cuello, puños y cintura. Logo bordado en el pecho.\nComposición: 100% lana de cordero.",
+    "fecha": "2026-11-15",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 357,
+    "slug": "sueter-de-lana-quarter-zip-beige-original-penguin-lt-357",
+    "notionId": "LT-357",
+    "nombre": "Suéter de lana Quarter zip Beige",
+    "categoria": "Hombre",
+    "tipo": "Suéteres",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Original Penguin",
+    "color": "Beige / Khaki",
+    "colorHex": "#B89B6E",
+    "tallas": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "imagenes": [
+      "/images/productos/GG-F2514252.webp",
+      "/images/productos/GG-F2514252_1.webp",
+      "/images/productos/GG-F2514252_2.webp"
+    ],
+    "precio": 750.0,
+    "tarjeta": 798.0,
+    "descripcion": "Suéter de punto para hombre con cuello alto acanalado y media cremallera (quarter zip). Manga larga, puños y cintura acanalados, y logo bordado en el pecho.\nComposición: 100% lana de cordero.",
     "fecha": "2026-11-15",
     "sale": false,
     "prontoVolvera": false,
@@ -175,6 +741,34 @@ export const products: Product[] = [
     "descuento": null
   },
   {
+    "id": 377,
+    "slug": "chumpa-acolchada-luck-totto-lt-377",
+    "notionId": "LT-377",
+    "nombre": "Chumpa Acolchada Luck",
+    "categoria": "Hombre",
+    "tipo": "Chumpas",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Totto",
+    "color": "Azul / Celeste",
+    "colorHex": "#1B3A6B",
+    "tallas": [
+      "S",
+      "M"
+    ],
+    "imagenes": [
+      "/images/productos/Chaqueta_acolchada_azul_marino.png",
+      "/images/productos/Cuello_acolchado_azul_marino_con_cremallera.png"
+    ],
+    "precio": 825.0,
+    "tarjeta": 878.0,
+    "descripcion": "¡Prepárate para el frío! La chumpa acolchada para hombre Luck construye una silueta abrigada con acolchado sellado al calor, una técnica que define el diseño sin costuras visibles entre paneles. El cuello alto y el relleno RPET aporta calidez a la prenda. Sus bolsillos exteriores con cremallera permiten guardar objetos personales de forma segura y el bolsillo interno añade espacio discreto. Una pieza funcional que va bien con denim, pantalones cargo o tejidos de punto. ¡Inclúyela en tu compra!",
+    "fecha": "2026-11-14",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
     "id": 355,
     "slug": "jean-pepe-829-baggy-fit-lt-355",
     "notionId": "LT-355",
@@ -206,61 +800,29 @@ export const products: Product[] = [
     "descuento": null
   },
   {
-    "id": 356,
-    "slug": "sueter-de-lana-cuello-redondo-original-penguin-lt-356",
-    "notionId": "LT-356",
-    "nombre": "Suéter de lana cuello redondo",
+    "id": 378,
+    "slug": "chaqueta-bomber-texturizada-con-ribetes-regatta-sport-lt-378",
+    "notionId": "LT-378",
+    "nombre": "Chaqueta Bomber Texturizada con Ribetes",
     "categoria": "Hombre",
-    "tipo": "Suéteres",
+    "tipo": "Chumpas",
     "subtipo": "",
     "estilo": "",
-    "marca": "Original Penguin",
+    "marca": "Regatta Sport",
     "color": "Azul / Celeste",
     "colorHex": "#1B3A6B",
     "tallas": [
-      "XS",
-      "S",
-      "M"
-    ],
-    "imagenes": [
-      "/images/productos/OPG-F2500485.webp",
-      "/images/productos/OPG-F2500485_2.webp",
-      "/images/productos/OPG-F2500485_3.webp"
-    ],
-    "precio": 750.0,
-    "tarjeta": 798.0,
-    "descripcion": "Suéter de punto para hombre, de cuello redondo y manga larga, con acabados acanalados en cuello, puños y cintura. Logo bordado en el pecho.\nComposición: 100% lana de cordero.",
-    "fecha": "2026-11-13",
-    "sale": false,
-    "prontoVolvera": false,
-    "descuento": null
-  },
-  {
-    "id": 357,
-    "slug": "sueter-de-lana-quarter-zip-original-penguin-lt-357",
-    "notionId": "LT-357",
-    "nombre": "Suéter de lana Quarter zip",
-    "categoria": "Hombre",
-    "tipo": "Suéteres",
-    "subtipo": "",
-    "estilo": "",
-    "marca": "Original Penguin",
-    "color": "Beige / Khaki",
-    "colorHex": "#B89B6E",
-    "tallas": [
-      "XS",
       "S",
       "M",
-      "L"
+      "L",
+      "XL"
     ],
     "imagenes": [
-      "/images/productos/GG-F2514252.webp",
-      "/images/productos/GG-F2514252_1.webp",
-      "/images/productos/GG-F2514252_2.webp"
+      "/images/productos/Chaqueta_bomber_verde_azulado_en_estudio.png"
     ],
-    "precio": 750.0,
-    "tarjeta": 798.0,
-    "descripcion": "Suéter de punto para hombre con cuello alto acanalado y media cremallera (quarter zip). Manga larga, puños y cintura acanalados, y logo bordado en el pecho.\nComposición: 100% lana de cordero.",
+    "precio": 550.0,
+    "tarjeta": 592.0,
+    "descripcion": "Chaqueta bomber Regatta Sport para caballero en tono azul petróleo con microtextura en el tejido, ideal para un estilo urbano moderno. Presenta cuello alto, puños y pretina acanalados en negro con franjas al tono, cremallera frontal negra con tirador grabado y dos bolsillos laterales inclinados con broche metálico oscuro.",
     "fecha": "2026-11-13",
     "sale": false,
     "prontoVolvera": false,
@@ -320,34 +882,6 @@ export const products: Product[] = [
     "precio": 300.0,
     "tarjeta": 323.0,
     "descripcion": "Camisa de Van Heusen en tejido tipo chambray o mezclilla ligera, de confección estructurada, con pespuntes en contraste claro. Corte clásico de manga larga, cuello inglés abotonado (button-down), tapeta de botones perlados en contraste y ruedo redondeado. Bolsillo de parche en el pecho izquierdo con bordado en contraste rojo y costuras visibles en hilo claro. Puños con doble botón y abertura reforzada. Tono índigo oscuro.",
-    "fecha": "2026-11-12",
-    "sale": false,
-    "prontoVolvera": false,
-    "descuento": null
-  },
-  {
-    "id": 94,
-    "slug": "sueter-tejido-de-punto-lt-94",
-    "notionId": "LT-94",
-    "nombre": "Suéter tejido de punto",
-    "categoria": "Hombre",
-    "tipo": "Suéteres",
-    "subtipo": "",
-    "estilo": "",
-    "marca": "Otras",
-    "color": "Beige / Khaki",
-    "colorHex": "#B89B6E",
-    "tallas": [
-      "M",
-      "S"
-    ],
-    "imagenes": [
-      "/images/productos/ChatGPT_Image_22_ago_2026_17_42_57.png",
-      "/images/productos/ChatGPT_Image_22_ago_2026_17_43_22.png"
-    ],
-    "precio": 400.0,
-    "tarjeta": 431.0,
-    "descripcion": "Suéter de confección nacional en tejido de punto grueso, tono topo jaspeado. Corte clásico de manga larga con cuello alto acanalado y medio cierre metálico frontal regulable. Textura de punto con relieve fino y acabado jaspeado. Puños y pretina de tejido elástico acanalado (rib) que mantienen la forma.",
     "fecha": "2026-11-12",
     "sale": false,
     "prontoVolvera": false,
@@ -1430,9 +1964,8 @@ export const products: Product[] = [
     "color": "Negro / Gris",
     "colorHex": "#2C2C2C",
     "tallas": [
-      "L",
       "M",
-      "S"
+      "L"
     ],
     "imagenes": [
       "/images/productos/Crdigan_negro_de_punto_con_cremallera.png"
@@ -1943,8 +2476,7 @@ export const products: Product[] = [
     "color": "Café",
     "colorHex": "#5C3317",
     "tallas": [
-      "M",
-      "S"
+      "M"
     ],
     "imagenes": [
       "/images/productos/ChatGPT_Image_1_sept_2026_13_11_15.png"
@@ -2390,32 +2922,6 @@ export const products: Product[] = [
     "descuento": null
   },
   {
-    "id": 106,
-    "slug": "sueter-tejido-acanalado-lt-106",
-    "notionId": "LT-106",
-    "nombre": "Suéter tejido acanalado",
-    "categoria": "Hombre",
-    "tipo": "Suéteres",
-    "subtipo": "",
-    "estilo": "",
-    "marca": "Otras",
-    "color": "Negro / Gris",
-    "colorHex": "#2C2C2C",
-    "tallas": [
-      "S"
-    ],
-    "imagenes": [
-      "/images/productos/ChatGPT_Image_1_sept_2026_15_47_18.png"
-    ],
-    "precio": 400.0,
-    "tarjeta": 431.0,
-    "descripcion": "Suéter tipo cárdigan en tejido de punto acanalado vertical, de apariencia pulcra. Corte clásico de manga larga con cuello alto acanalado y cierre frontal completo de cremallera metálica hasta el borde superior. Relieve vertical fino con ribete interior a rayas en la zona del cuello. Dos bolsillos laterales verticales integrados en las costuras. Puños y pretina de tejido elástico acanalado (rib).",
-    "fecha": "2026-11-01",
-    "sale": false,
-    "prontoVolvera": false,
-    "descuento": null
-  },
-  {
     "id": 271,
     "slug": "3pack-boxers-con-pretina-satinada-oscar-de-la-renta-lt-271",
     "notionId": "LT-271",
@@ -2503,9 +3009,9 @@ export const products: Product[] = [
   },
   {
     "id": 130,
-    "slug": "chaqueta-bomber-kenneth-cole-lt-130",
+    "slug": "chaqueta-bomber-black-kenneth-cole-lt-130",
     "notionId": "LT-130",
-    "nombre": "Chaqueta Bomber",
+    "nombre": "Chaqueta Bomber bLACK",
     "categoria": "Hombre",
     "tipo": "Chumpas",
     "subtipo": "",
@@ -2812,6 +3318,35 @@ export const products: Product[] = [
     "precio": 495.0,
     "tarjeta": 533.0,
     "descripcion": "Chumpa con capucha Totto para dama en tejido afelpado, de corte regular ligeramente entallado, manga larga, capucha forrada con cordones ajustables, cierre frontal completo y pretina acanalada, en rosa pastel empolvado. Bolsillos frontales tipo canguro con cremallera central. Puños y cintura en acanalado (rib) y parche circular en la manga izquierda. Composición: 60% algodón, 40% poliéster.",
+    "fecha": "2026-10-30",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 383,
+    "slug": "chaqueta-bomber-ligera-oscar-de-la-renta-lt-383",
+    "notionId": "LT-383",
+    "nombre": "Chaqueta Bomber Ligera",
+    "categoria": "Hombre",
+    "tipo": "Chumpas",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Oscar de la Renta",
+    "color": "Beige / Khaki",
+    "colorHex": "#B89B6E",
+    "tallas": [
+      "M",
+      "L",
+      "XL"
+    ],
+    "imagenes": [
+      "/images/productos/Chaqueta_bomber_beige_flotante.png",
+      "/images/productos/Imagen_de_ChatGPT_20_dic_2026_11_23_39.png"
+    ],
+    "precio": 695.0,
+    "tarjeta": 748.0,
+    "descripcion": "Chaqueta estilo bomber Oscar de la Renta para caballero en tono beige claro, ideal para looks casuales o smart casual en días frescos. Presenta cuello alto con cierre de doble broche metálico, cremallera frontal al tono, dos bolsillos laterales de ojal, logotipo bordado en el pecho, puños y pretina elastizados fruncidos, y un forro interior liso en azul rey con banda en contraste y etiqueta distintiva.",
     "fecha": "2026-10-30",
     "sale": false,
     "prontoVolvera": false,
@@ -3482,6 +4017,38 @@ export const products: Product[] = [
     "precio": 300.0,
     "tarjeta": 323.0,
     "descripcion": "Aporta un aire fresco, relajado y lleno de estilo urbano para jóvenes de 10 a 18 años con este jeans modelo de corte loose fit Jordache juvenil, perfecto para el día a día, reuniones casuales o actividades escolares. Su mezclilla suave y resistente ofrece una amplitud cómoda en cadera y piernas, brindando libertad de movimiento y una caída holgada que luce genial sobre el calzado.   \nBolsillos y detalles frontales: Diseño tradicional de cinco bolsillos con remaches metálicos cobrizos en las esquinas, bolsillo monedero delantero y pespuntes dobles en hilo tono tabaco.   Acabados: Bolsillos traseros de parche con costuras reforzadas en contraste, etiqueta textil roja de la marca en el bolsillo derecho y parche posterior negro tipo piel en la cintura (1317).",
+    "fecha": "2026-10-25",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 358,
+    "slug": "jean-hummer-slim-fit-hummer-jeans-lt-358",
+    "notionId": "LT-358",
+    "nombre": "Jean Hummer Slim Fit",
+    "categoria": "Hombre",
+    "tipo": "Pantalones",
+    "subtipo": "Jeans",
+    "estilo": "Slim",
+    "marca": "Hummer Jeans",
+    "color": "Café",
+    "colorHex": "#5C3317",
+    "tallas": [
+      "28",
+      "30",
+      "32",
+      "34"
+    ],
+    "imagenes": [
+      "/images/productos/HUMMER-Slim-Caf().png",
+      "/images/productos/HUMMER-Slim-Caf(1).png",
+      "/images/productos/HUMMER-Slim-Caf(2).png",
+      "/images/productos/HUMMER-Slim-Caf(3).png"
+    ],
+    "precio": 300.0,
+    "tarjeta": 323.0,
+    "descripcion": "Pantalón de mezclilla Hummer para caballero en café chocolate con lavado vintage, ideal para uso diario; aunque en etiqueta figura como Regular, en realidad talla como Slim Fit. Cuenta con tiro medio, pretina con presillas, cierre con botón metálico envejecido, cinco bolsillos con remaches, aplique en rombo en relojero, pespuntes al tono, etiqueta lateral trasera y parche caramelo tipo piel.",
     "fecha": "2026-10-25",
     "sale": false,
     "prontoVolvera": false,
@@ -4457,6 +5024,37 @@ export const products: Product[] = [
     "descuento": null
   },
   {
+    "id": 363,
+    "slug": "jean-nautica-jeans-co-lt-363",
+    "notionId": "LT-363",
+    "nombre": "Jean Nautica Jeans CO",
+    "categoria": "Hombre",
+    "tipo": "Pantalones",
+    "subtipo": "Jeans",
+    "estilo": "Straight",
+    "marca": "Nautica Jeans",
+    "color": "Azul / Celeste",
+    "colorHex": "#1B3A6B",
+    "tallas": [
+      "30",
+      "32",
+      "34",
+      "36"
+    ],
+    "imagenes": [
+      "/images/productos/NAUTICA-9Y5.png",
+      "/images/productos/NAUTICA-9Y5_(2).png",
+      "/images/productos/NAUTICA-9Y5_(3).png"
+    ],
+    "precio": 650.0,
+    "tarjeta": 699.0,
+    "descripcion": "Pantalón de mezclilla Nautica Jeans Co. (código 9Y5) para caballero en tono azul medio con lavado uniforme y sutil textura vintage, ideal para el uso cotidiano; aunque su etiqueta indica Slim Stretch, mantiene un perfil cómodo con aire de corte recto. Incorpora tiro medio, pretina con presillas, botón metálico plateado, cinco bolsillos con remaches, pespunte horizontal trasero y parche posterior café tipo piel.",
+    "fecha": "2026-10-17",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
     "id": 81,
     "slug": "camisa-principe-de-gales-manga-corta-van-heusen-lt-81",
     "notionId": "LT-81",
@@ -4510,6 +5108,37 @@ export const products: Product[] = [
     "precio": 105.0,
     "tarjeta": null,
     "descripcion": "Luminosos y con un marcado contraste gráfico en la cintura, este paquete de tres bóxers de U.S. Polo Assn. ofrece suavidad al tacto y soporte ergonómico para todo el día. Su confección flexible mantiene la forma lavado tras lavado sin perder comodidad.",
+    "fecha": "2026-10-16",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 362,
+    "slug": "jean-nautica-jeans-co-lt-362",
+    "notionId": "LT-362",
+    "nombre": "Jean Nautica Jeans CO",
+    "categoria": "Hombre",
+    "tipo": "Pantalones",
+    "subtipo": "Jeans",
+    "estilo": "Straight",
+    "marca": "Nautica Jeans",
+    "color": "Azul / Celeste",
+    "colorHex": "#1B3A6B",
+    "tallas": [
+      "30",
+      "32",
+      "34",
+      "36"
+    ],
+    "imagenes": [
+      "/images/productos/NAUTICA-97E.png",
+      "/images/productos/NAUTICA-97E_(2).png",
+      "/images/productos/NAUTICA-97E_(3).png"
+    ],
+    "precio": 650.0,
+    "tarjeta": 699.0,
+    "descripcion": "Pantalón de mezclilla Nautica Jeans Co. (código 97E) para caballero en tono azul índigo medio con efecto deslavado en muslos y ligeros bigotes frontales, ideal para conjuntos urbanos diarios; etiquetado como Slim Stretch, brinda un calce elástico con un aire de corte recto. Cuenta con tiro medio, pretina con presillas, botón metálico plateado, cinco bolsillos con remaches, línea trasera y parche café tipo piel.",
     "fecha": "2026-10-16",
     "sale": false,
     "prontoVolvera": false,
@@ -4659,9 +5288,9 @@ export const products: Product[] = [
   },
   {
     "id": 227,
-    "slug": "jean-hummer-celeste-palido-hummer-jeans-lt-227",
+    "slug": "jean-hummer-slim-fit-hummer-jeans-lt-227",
     "notionId": "LT-227",
-    "nombre": "Jean Hummer Celeste Palido",
+    "nombre": "Jean Hummer Slim Fit",
     "categoria": "Hombre",
     "tipo": "Pantalones",
     "subtipo": "Jeans",
@@ -6307,6 +6936,37 @@ export const products: Product[] = [
     "descuento": null
   },
   {
+    "id": 359,
+    "slug": "jean-pepe-814-slim-fit-lt-359",
+    "notionId": "LT-359",
+    "nombre": "Jean Pepe 814 Slim Fit",
+    "categoria": "Hombre",
+    "tipo": "Pantalones",
+    "subtipo": "Jeans",
+    "estilo": "Slim",
+    "marca": "Pepe",
+    "color": "Café",
+    "colorHex": "#5C3317",
+    "tallas": [
+      "29",
+      "30",
+      "31",
+      "32",
+      "34"
+    ],
+    "imagenes": [
+      "/images/productos/PP814-0113-CAF.png",
+      "/images/productos/PP814-0113-CAF_(2).png"
+    ],
+    "precio": 300.0,
+    "tarjeta": 323.0,
+    "descripcion": "Pantalón casual Pepe modelo 814 (código 0113) para caballero en tono café oliva oscuro de acabado mate ligeramente lavado, ideal para looks casuales o smart casual. Confeccionado en mezclilla teñida de tacto suave y corte recto clásico, cuenta con tiro medio, pretina con presillas, botón metálico envejecido, cinco bolsillos con remaches oscuros, etiqueta trasera y parche café tipo piel grabado en cintura.",
+    "fecha": "2026-09-26",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
     "id": 72,
     "slug": "camisa-casual-de-cuadros-grandes-polo-club-long-beach-lt-72",
     "notionId": "LT-72",
@@ -6383,6 +7043,36 @@ export const products: Product[] = [
     "precio": 250.0,
     "tarjeta": 272.0,
     "descripcion": "Playera de U.S. Polo Assn. para joven (10-18 años) en tejido suave y resistente, de estética deportiva universitaria. Corte clásico de manga corta con la manga derecha en contraste oscuro, cuello redondo acanalado y cinta interior tricolor en la nuca. Franja bicolor horizontal con el nombre y emblema de la firma en el pecho y número 3 estampado en la manga derecha. Tono rojo carmesí con manga azul marino y detalles blancos. Composición: 100% algodón.",
+    "fecha": "2026-09-25",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 364,
+    "slug": "jean-nautica-jeans-co-lt-364",
+    "notionId": "LT-364",
+    "nombre": "Jean Nautica Jeans CO",
+    "categoria": "Hombre",
+    "tipo": "Pantalones",
+    "subtipo": "Jeans",
+    "estilo": "Straight",
+    "marca": "Nautica Jeans",
+    "color": "Azul / Celeste",
+    "colorHex": "#1B3A6B",
+    "tallas": [
+      "30",
+      "32",
+      "34",
+      "36"
+    ],
+    "imagenes": [
+      "/images/productos/NAUTICA-9BT.png",
+      "/images/productos/NAUTICA-9BT_(2).png"
+    ],
+    "precio": 650.0,
+    "tarjeta": 699.0,
+    "descripcion": "Pantalón de mezclilla Nautica Jeans Co. (código 9BT) para caballero en tono azul índigo oscuro profundo de acabado uniforme, ideal para looks casuales o semi-formales; etiquetado como Slim Stretch, ofrece un ajuste cómodo con un aire de corte recto. Presenta tiro medio, pretina con presillas, botón metálico plateado, cinco bolsillos con remaches, costuras horizontales en bolsillos traseros y parche café tipo piel.",
     "fecha": "2026-09-25",
     "sale": false,
     "prontoVolvera": false,
@@ -7155,6 +7845,65 @@ export const products: Product[] = [
     "descuento": null
   },
   {
+    "id": 360,
+    "slug": "jean-hummer-straight-fit-hummer-jeans-lt-360",
+    "notionId": "LT-360",
+    "nombre": "Jean Hummer Straight Fit",
+    "categoria": "Hombre",
+    "tipo": "Pantalones",
+    "subtipo": "Jeans",
+    "estilo": "Straight",
+    "marca": "Hummer Jeans",
+    "color": "Negro / Gris",
+    "colorHex": "#2C2C2C",
+    "tallas": [
+      "30",
+      "32"
+    ],
+    "imagenes": [
+      "/images/productos/HUMMER-Recto-Negro().png",
+      "/images/productos/HUMMER-Recto-Negro.png",
+      "/images/productos/HUMMER-Recto-Negro(1).png",
+      "/images/productos/HUMMER-Recto-Negro(2).png"
+    ],
+    "precio": 300.0,
+    "tarjeta": 323.0,
+    "descripcion": "Pantalón de mezclilla Hummer para caballero en tono negro lavado mate uniforme, ideal para un look limpio y versátil; de etiqueta Straight Relaxed presenta un tiro recto, pretina estructurada con presillas, cierre con botón metálico oscuro, cinco bolsillos con remaches plateados, aplique en rombo en el relojero, etiqueta lateral trasera y parche color miel tipo piel.",
+    "fecha": "2026-09-08",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 361,
+    "slug": "jean-hummer-straight-fit-hummer-jeans-lt-361",
+    "notionId": "LT-361",
+    "nombre": "Jean Hummer Straight Fit",
+    "categoria": "Hombre",
+    "tipo": "Pantalones",
+    "subtipo": "Jeans",
+    "estilo": "Straight",
+    "marca": "Hummer Jeans",
+    "color": "Azul / Celeste",
+    "colorHex": "#1B3A6B",
+    "tallas": [
+      "30",
+      "32"
+    ],
+    "imagenes": [
+      "/images/productos/HUMMER-Recto-Azul().png",
+      "/images/productos/HUMMER-Recto-Azul.png",
+      "/images/productos/HUMMER-Recto-Azul(1).png"
+    ],
+    "precio": 300.0,
+    "tarjeta": 323.0,
+    "descripcion": "Pantalón de mezclilla Hummer para caballero en tono azul índigo oscuro con sutil lavado uniforme, ideal para conjuntos casuales; de etiqueta Straight Relaxed presenta un tiro recto. Cuenta con pretina con presillas, cierre con botón metálico oscuro, cinco bolsillos con remaches plateados, aplique en rombo en el relojero, etiqueta lateral trasera y parche caramelo tipo piel.",
+    "fecha": "2026-09-08",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
     "id": 24,
     "slug": "polo-de-algodon-organico-interlock-daddy-azul-marino-original-penguin-lt-24",
     "notionId": "LT-24",
@@ -7722,9 +8471,9 @@ export const products: Product[] = [
   },
   {
     "id": 222,
-    "slug": "jean-hummer-azul-indigo-oscuro-hummer-jeans-lt-222",
+    "slug": "jean-hummer-slim-fit-hummer-jeans-lt-222",
     "notionId": "LT-222",
-    "nombre": "Jean Hummer Azul Indigo Oscuro",
+    "nombre": "Jean Hummer Slim Fit",
     "categoria": "Hombre",
     "tipo": "Pantalones",
     "subtipo": "Jeans",
@@ -8732,9 +9481,9 @@ export const products: Product[] = [
   },
   {
     "id": 223,
-    "slug": "jean-hummer-azul-hummer-jeans-lt-223",
+    "slug": "jean-hummer-slim-fit-hummer-jeans-lt-223",
     "notionId": "LT-223",
-    "nombre": "Jean Hummer Azul",
+    "nombre": "Jean Hummer Slim Fit",
     "categoria": "Hombre",
     "tipo": "Pantalones",
     "subtipo": "Jeans",
@@ -8763,9 +9512,9 @@ export const products: Product[] = [
   },
   {
     "id": 228,
-    "slug": "jean-hummer-negro-hummer-jeans-lt-228",
+    "slug": "jean-hummer-slim-fit-hummer-jeans-lt-228",
     "notionId": "LT-228",
-    "nombre": "Jean Hummer Negro",
+    "nombre": "Jean Hummer Slim Fit",
     "categoria": "Hombre",
     "tipo": "Pantalones",
     "subtipo": "Jeans",
@@ -9009,35 +9758,6 @@ export const products: Product[] = [
     "descuento": 24
   },
   {
-    "id": 122,
-    "slug": "playera-casual-jaspeada-levi-s-lt-122",
-    "notionId": "LT-122",
-    "nombre": "Playera casual jaspeada",
-    "categoria": "Hombre",
-    "tipo": "Playeras",
-    "subtipo": "",
-    "estilo": "",
-    "marca": "Levi's",
-    "color": "Rojo / Corinto",
-    "colorHex": "#7B1E2C",
-    "tallas": [
-      "L",
-      "M",
-      "S",
-      "XL"
-    ],
-    "imagenes": [
-      "/images/productos/images 1.jpg"
-    ],
-    "precio": 150.0,
-    "tarjeta": 323.0,
-    "descripcion": "Playera Levi's de corte clásico y manga corta, en tejido ligero jaspeado vino tinto. Cuello redondo acanalado y costuras reforzadas en hombros y ruedo. Logotipo icónico estampado en el centro del pecho y la clásica etiqueta roja en el borde lateral izquierdo. Composición: 60% algodón, 40% poliéster.",
-    "fecha": "2026-09-20",
-    "sale": true,
-    "prontoVolvera": false,
-    "descuento": 54
-  },
-  {
     "id": 123,
     "slug": "playera-clasica-estampada-levi-s-lt-123",
     "notionId": "LT-123",
@@ -9068,9 +9788,9 @@ export const products: Product[] = [
   },
   {
     "id": 219,
-    "slug": "jean-hummer-celeste-lavado-hummer-jeans-lt-219",
+    "slug": "jean-hummer-slim-fit-hummer-jeans-lt-219",
     "notionId": "LT-219",
-    "nombre": "Jean Hummer Celeste Lavado",
+    "nombre": "Jean Hummer Slim Fit",
     "categoria": "Hombre",
     "tipo": "Pantalones",
     "subtipo": "Jeans",
@@ -9094,5 +9814,83 @@ export const products: Product[] = [
     "sale": true,
     "prontoVolvera": false,
     "descuento": 23
+  },
+  {
+    "id": 94,
+    "slug": "sueter-tejido-de-punto-lt-94",
+    "notionId": "LT-94",
+    "nombre": "Suéter tejido de punto",
+    "categoria": "Hombre",
+    "tipo": "Suéteres",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Otras",
+    "color": "Beige / Khaki",
+    "colorHex": "#B89B6E",
+    "tallas": [],
+    "imagenes": [
+      "/images/productos/ChatGPT_Image_22_ago_2026_17_42_57.png",
+      "/images/productos/ChatGPT_Image_22_ago_2026_17_43_22.png"
+    ],
+    "precio": 400.0,
+    "tarjeta": 431.0,
+    "descripcion": "Suéter de confección nacional en tejido de punto grueso, tono topo jaspeado. Corte clásico de manga larga con cuello alto acanalado y medio cierre metálico frontal regulable. Textura de punto con relieve fino y acabado jaspeado. Puños y pretina de tejido elástico acanalado (rib) que mantienen la forma.",
+    "fecha": "2026-11-12",
+    "sale": false,
+    "prontoVolvera": true,
+    "descuento": null
+  },
+  {
+    "id": 106,
+    "slug": "sueter-tejido-acanalado-lt-106",
+    "notionId": "LT-106",
+    "nombre": "Suéter tejido acanalado",
+    "categoria": "Hombre",
+    "tipo": "Suéteres",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Otras",
+    "color": "Negro / Gris",
+    "colorHex": "#2C2C2C",
+    "tallas": [],
+    "imagenes": [
+      "/images/productos/ChatGPT_Image_1_sept_2026_15_47_18.png"
+    ],
+    "precio": 400.0,
+    "tarjeta": 431.0,
+    "descripcion": "Suéter tipo cárdigan en tejido de punto acanalado vertical, de apariencia pulcra. Corte clásico de manga larga con cuello alto acanalado y cierre frontal completo de cremallera metálica hasta el borde superior. Relieve vertical fino con ribete interior a rayas en la zona del cuello. Dos bolsillos laterales verticales integrados en las costuras. Puños y pretina de tejido elástico acanalado (rib).",
+    "fecha": "2026-11-01",
+    "sale": false,
+    "prontoVolvera": true,
+    "descuento": null
+  },
+  {
+    "id": 122,
+    "slug": "playera-casual-jaspeada-levi-s-lt-122",
+    "notionId": "LT-122",
+    "nombre": "Playera casual jaspeada",
+    "categoria": "Hombre",
+    "tipo": "Playeras",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Levi's",
+    "color": "Rojo / Corinto",
+    "colorHex": "#7B1E2C",
+    "tallas": [
+      "L",
+      "M",
+      "S",
+      "XL"
+    ],
+    "imagenes": [
+      "/images/productos/images 1.jpg"
+    ],
+    "precio": 150.0,
+    "tarjeta": 323.0,
+    "descripcion": "Playera Levi's de corte clásico y manga corta, en tejido ligero jaspeado vino tinto. Cuello redondo acanalado y costuras reforzadas en hombros y ruedo. Logotipo icónico estampado en el centro del pecho y la clásica etiqueta roja en el borde lateral izquierdo. Composición: 60% algodón, 40% poliéster.",
+    "fecha": "2026-09-20",
+    "sale": false,
+    "prontoVolvera": true,
+    "descuento": null
   }
 ]
