@@ -68,6 +68,97 @@ export const products: Product[] = [
     "descuento": null
   },
   {
+    "id": 398,
+    "slug": "polo-de-bolsillo-en-el-pecho-beverly-hills-polo-club-lt-398",
+    "notionId": "LT-398",
+    "nombre": "Polo de Bolsillo en el Pecho",
+    "categoria": "Hombre",
+    "tipo": "Polos",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Beverly Hills Polo Club",
+    "color": "Negro / Gris",
+    "colorHex": "#2C2C2C",
+    "tallas": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "imagenes": [
+      "/images/productos/Polo_gris_Beverly_Hills_Polo_Club.png",
+      "/images/productos/Polo_gris_Beverly_Hills_con_detalles_estampados.png",
+      "/images/productos/Manga_de_polo_gris_en_fondo_blanco.png"
+    ],
+    "precio": 325.0,
+    "tarjeta": 350.0,
+    "descripcion": "Polo Beverly Hills Polo Club para caballero en tono gris jaspeado de tejido piqué, ideal para looks casuales con un toque clásico. Presenta cuello y bordes de manga en tejido texturizado blanco y negro con vivo oscuro, aletilla frontal de tres botones, bolsillo de ojal simulado en el pecho con botón, logotipo bordado en negro en la parte inferior izquierda y confección cómoda de corte regular.",
+    "fecha": "2026-12-09",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 392,
+    "slug": "polo-de-pique-con-detalle-a-hombro-kenneth-cole-lt-392",
+    "notionId": "LT-392",
+    "nombre": "Polo de Piqué con Detalle a Hombro",
+    "categoria": "Hombre",
+    "tipo": "Polos",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Kenneth Cole",
+    "color": "Negro / Gris",
+    "colorHex": "#2C2C2C",
+    "tallas": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "imagenes": [
+      "/images/productos/Polo_Kenneth_Cole_negro_de_catlogo.png",
+      "/images/productos/Detalle_de_cuello_polo_negro_y_marca_sutil.png"
+    ],
+    "precio": 495.0,
+    "tarjeta": 527.0,
+    "descripcion": "Polo Kenneth Cole New York para caballero en tono negro mate de tejido piqué, versátil para uso diario o smart casual. Destaca por el nombre de la marca estampado en tono gris sobre las costuras de los hombros, cuello y puños acanalados, aletilla de tres botones al tono, manga corta y etiqueta negra cosida en el costado inferior izquierdo.",
+    "fecha": "2026-12-07",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 390,
+    "slug": "polo-con-medio-cierre-tipografico-kenneth-cole-lt-390",
+    "notionId": "LT-390",
+    "nombre": "Polo con Medio Cierre tipográfico",
+    "categoria": "Hombre",
+    "tipo": "Polos",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Kenneth Cole",
+    "color": "Blanco",
+    "colorHex": "#FFFFFF",
+    "tallas": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "imagenes": [
+      "/images/productos/Polo_Kenneth_Cole_color_crema_suspendida.png",
+      "/images/productos/Polo_crema_Kenneth_Cole_con_detalles_negros.png"
+    ],
+    "precio": 495.0,
+    "tarjeta": 527.0,
+    "descripcion": "Polo Kenneth Cole New York para caballero en tono crema de tejido piqué, ideal para un estilo moderno y limpio. Incorpora cuello clásico con doble línea de contraste en gris y negro, aletilla frontal con cremallera y tipografía de la marca estampada en relieve al tono, iniciales KC bordadas en el pecho, manga corta con puño liso y pequeña etiqueta negra cosida en el costado inferior izquierdo.",
+    "fecha": "2026-12-05",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
     "id": 372,
     "slug": "chumpa-acolchada-valencia-negra-totto-lt-372",
     "notionId": "LT-372",
@@ -95,6 +186,37 @@ export const products: Product[] = [
     "tarjeta": 780.0,
     "descripcion": "¡Descubre una chumpa ligera diseñada para acompañarte con comodidad y versatilidad! La chumpa Valencia combina diferentes materiales para crear una prenda funcional y moderna. Su parte frontal cuenta con acolchado sellado al calor y relleno RPET, elaborado a partir de botellas plásticas recicladas, mientras que las mangas y la espalda incorporan tela bondeada con polar fleece. Su diseño incluye cierre frontal con cremallera, cuello alto, puños y pretina en rib, además de bolsillos laterales con cremallera para guardar tus pertenencias de forma práctica. ¡Lleva la chumpa Valencia y disfruta de un estilo casual en tus actividades diarias!",
     "fecha": "2026-12-04",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 391,
+    "slug": "polo-con-textura-geometrica-carven-lt-391",
+    "notionId": "LT-391",
+    "nombre": "Polo con Textura Geométrica",
+    "categoria": "Hombre",
+    "tipo": "Polos",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Carven",
+    "color": "Café",
+    "colorHex": "#5C3317",
+    "tallas": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "imagenes": [
+      "/images/productos/Polo_beige_con_textura_geomtrica.png",
+      "/images/productos/Manta_taupe_geomtrica_con_etiqueta_Carven.png",
+      "/images/productos/Polo_taupe_texturizado_en_vista_trasera.png"
+    ],
+    "precio": 375.0,
+    "tarjeta": 399.0,
+    "descripcion": "Polo Carven Paris para caballero en tono taupe de acabado mate con patrón geométrico en relieve por toda la prenda, ideal para looks casuales o smart casual. Presenta corte regular de manga corta, cuello clásico y puños lisos en punto acanalado al tono, aletilla frontal de tres botones en contraste, etiqueta lateral negra tejida con el nombre de la marca y confección de tacto suave y estructurado.",
+    "fecha": "2026-12-03",
     "sale": false,
     "prontoVolvera": false,
     "descuento": null
@@ -133,6 +255,67 @@ export const products: Product[] = [
     "descuento": null
   },
   {
+    "id": 393,
+    "slug": "polo-texturizado-con-medio-cierre-a-color-carven-lt-393",
+    "notionId": "LT-393",
+    "nombre": "Polo Texturizado con medio cierre a color",
+    "categoria": "Hombre",
+    "tipo": "Polos",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Carven",
+    "color": "Azul / Celeste",
+    "colorHex": "#1B3A6B",
+    "tallas": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "imagenes": [
+      "/images/productos/Polo_Carven_azul_cielo_con_detalles_negros.png",
+      "/images/productos/Polo_azul_claro_Carven_con_cremallera.png"
+    ],
+    "precio": 375.0,
+    "tarjeta": 399.0,
+    "descripcion": "Polo Carven Paris para caballero en tono azul cielo de tejido texturizado, pensado para un estilo moderno y limpio. Incorpora cuello clásico con vivo negro, cierre frontal con cremallera y ribete negro en contraste, logotipo bordado en negro en el pecho, manga corta con bordes acanalados y etiqueta interior de la marca en el cuello.",
+    "fecha": "2026-12-01",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 409,
+    "slug": "playera-de-punto-seersucker-original-penguin-lt-409",
+    "notionId": "LT-409",
+    "nombre": "Playera de punto seersucker",
+    "categoria": "Hombre",
+    "tipo": "Playeras",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Original Penguin",
+    "color": "Azul / Celeste",
+    "colorHex": "#1B3A6B",
+    "tallas": [
+      "S",
+      "M",
+      "L"
+    ],
+    "imagenes": [
+      "/images/productos/Knit-Seersucker-Ringer-Tee-Sargasso-Sea-Original-Penguin.webp",
+      "/images/productos/Knit-Seersucker-Ringer-Tee-Original-Penguin-3.avif",
+      "/images/productos/Knit-Seersucker-Ringer-Tee-Original-Penguin-2.avif",
+      "/images/productos/Knit-Seersucker-Ringer-Tee-Original-Penguin-4.avif"
+    ],
+    "precio": 350.0,
+    "tarjeta": 377.0,
+    "descripcion": "Añade textura y un toque retro a tu estilo casual con la camiseta Knit Seersucker Ringer de Original Penguin. Confeccionada con un tejido jacquard de poliéster y algodón de alta calidad, esta camiseta de manga corta para hombre ofrece el encanto arrugado y transpirable del clásico seersucker con la elasticidad y suavidad de un tejido de punto. Su corte ajustado realza la figura, con un cuello redondo deportivo con ribetes de contraste. Completa con un bajo recto impecable y el icónico logo de Pete bordado en el bolsillo izquierdo del pecho, es la prenda perfecta para tardes soleadas, salidas informales o reuniones relajadas por la noche.",
+    "fecha": "2026-11-30",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
     "id": 373,
     "slug": "chumpa-acolchada-valencia-beige-totto-lt-373",
     "notionId": "LT-373",
@@ -165,6 +348,36 @@ export const products: Product[] = [
     "descuento": null
   },
   {
+    "id": 388,
+    "slug": "polo-con-tapeta-bicolor-perrry-ellis-lt-388",
+    "notionId": "LT-388",
+    "nombre": "Polo con Tapeta Bicolor",
+    "categoria": "Hombre",
+    "tipo": "Polos",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Perrry Ellis",
+    "color": "Blanco",
+    "colorHex": "#FFFFFF",
+    "tallas": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "imagenes": [
+      "/images/productos/Polo_Perry_Ellis_crema_con_detalles_verdes.png",
+      "/images/productos/Imagen_de_ChatGPT_20_dic_2026_11_28_38.png"
+    ],
+    "precio": 495.0,
+    "tarjeta": 527.0,
+    "descripcion": "Polo Perry Ellis para caballero en tono crema de tejido piqué, ideal para un look fresco y pulido. Destaca por su cuello y bordes de manga en tono taupe con vivo verde oscuro en contraste, aletilla frontal de tres botones en franjas bicolores taupe y verde, logotipo de la marca en relieve tonal sobre el pecho, corte regular de manga corta y etiqueta vertical blanca en el costado inferior.",
+    "fecha": "2026-11-29",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
     "id": 374,
     "slug": "chumpa-acolchada-degrees-totto-lt-374",
     "notionId": "LT-374",
@@ -191,6 +404,37 @@ export const products: Product[] = [
     "precio": 825.0,
     "tarjeta": 888.0,
     "descripcion": "¡Abrigo y moda en una sola prenda! La chumpa acolchada Degrees destaca por su acolchado sellado al calor, un acabado que crea una superficie limpia mientras aporta el abrigo necesario. Su tejido plano repele líquidos y el cuello alto amplía la cobertura en días fríos. Los puños elásticos ayudan a conservar el ajuste, mientras los bolsillos laterales con cremallera más el compartimento interno permiten guardar objetos personales. El relleno RPET completa su confección. ¡Llévala en tu compra!",
+    "fecha": "2026-11-27",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 395,
+    "slug": "polo-texturizada-con-ribete-tricolor-oscar-de-la-renta-lt-395",
+    "notionId": "LT-395",
+    "nombre": "Polo Texturizada con Ribete Tricolor",
+    "categoria": "Hombre",
+    "tipo": "Polos",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Oscar de la Renta",
+    "color": "Café",
+    "colorHex": "#5C3317",
+    "tallas": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "imagenes": [
+      "/images/productos/Polo_taupe_con_detalles_tricolor.png",
+      "/images/productos/Polo_taupe_con_cuello_texturizado.png",
+      "/images/productos/Detalle_de_manga_polo_beige_con_ribete_deportivo.png"
+    ],
+    "precio": 425.0,
+    "tarjeta": 453.0,
+    "descripcion": "Polo Oscar de la Renta para caballero en tono taupe de tejido piqué, perfecto para looks smart casual o de fin de semana. Cuenta con cuello y puños en tejido texturizado con vivos en blanco y al tono, cinta interior tricolor en el cuello a juego con las aberturas laterales del ruedo, aletilla frontal de dos botones, logotipo bordado al tono en el pecho y etiqueta interior de la marca.",
     "fecha": "2026-11-27",
     "sale": false,
     "prontoVolvera": false,
@@ -253,6 +497,36 @@ export const products: Product[] = [
     "precio": 750.0,
     "tarjeta": 798.0,
     "descripcion": "Chaqueta Carven Paris para caballero en tono negro mate de diseño limpio y versátil, ideal para conjuntos urbanos o semi-formales. Cuenta con cuello camisero clásico, cierre frontal de cremallera oculto tras tapeta con broches metálicos, bolsillos laterales con broche a presión, puños y pretina en punto acanalado elástico, y forro interior negro liso con ribete blanco en contraste y bolsillo interno con cremallera.",
+    "fecha": "2026-11-25",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 394,
+    "slug": "polo-texturizada-con-medio-cierre-oscar-de-la-renta-lt-394",
+    "notionId": "LT-394",
+    "nombre": "Polo texturizada con Medio Cierre",
+    "categoria": "Hombre",
+    "tipo": "Polos",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Oscar de la Renta",
+    "color": "Amarillo",
+    "colorHex": "#D4A017",
+    "tallas": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "imagenes": [
+      "/images/productos/Polo_beige_OSGAR_de_la_Renta.png",
+      "/images/productos/Chaqueta_de_punto_beige_con_cremallera.png"
+    ],
+    "precio": 425.0,
+    "tarjeta": 453.0,
+    "descripcion": "Polo Oscar de la Renta para caballero en tono arena cálido de tejido piqué, ideal para looks casuales o smart casual. Presenta cuello clásico estructurado, cierre frontal de cremallera metálica con tirador grabado, logotipo bordado al tono en el pecho, manga corta con ribete acanalado, aberturas laterales en el ruedo y etiqueta interior de la marca en el cuello.",
     "fecha": "2026-11-25",
     "sale": false,
     "prontoVolvera": false,
@@ -323,6 +597,36 @@ export const products: Product[] = [
     "descuento": null
   },
   {
+    "id": 389,
+    "slug": "polo-con-cuello-en-contraste-beverly-hills-polo-club-lt-389",
+    "notionId": "LT-389",
+    "nombre": "Polo con Cuello en Contraste",
+    "categoria": "Hombre",
+    "tipo": "Polos",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Beverly Hills Polo Club",
+    "color": "Azul / Celeste",
+    "colorHex": "#1B3A6B",
+    "tallas": [
+      "M",
+      "L",
+      "XL"
+    ],
+    "imagenes": [
+      "/images/productos/Polo_azul_marino_Beverly_Hills.png",
+      "/images/productos/Polo_azul_marino_Beverly_Hills_(1).png",
+      "/images/productos/Polo_azul_marino_Beverly_Hills_(2).png"
+    ],
+    "precio": 325.0,
+    "tarjeta": 350.0,
+    "descripcion": "Polo Beverly Hills Polo Club para caballero en corte Slim Fit de tono azul marino confeccionada en piqué, perfecta para conjuntos casuales. Cuenta con cuello acanalado en gris jaspeado, aletilla reforzada de dos botones con detalle interior en contraste crema y costura roja en zigzag, logotipo clásico bordado en blanco en el pecho, manga corta y pespuntes decorativos bajo la tapeta frontal.",
+    "fecha": "2026-11-23",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
     "id": 368,
     "slug": "sueter-de-lana-quarter-zip-green-original-penguin-lt-368",
     "notionId": "LT-368",
@@ -378,6 +682,37 @@ export const products: Product[] = [
     "precio": 550.0,
     "tarjeta": 592.0,
     "descripcion": "Chaqueta Regatta Sport para caballero en tono beige arena con pespuntes claros visibles, ideal para looks casuales o náuticos. Cuenta con cuello camisero con reverso marrón, cierre frontal con tirador en piel, bordado de velero en el pecho, puños abotonados con contraste, ajustadores en el ruedo y forro interior estampado de veleros con bolsillo de botón.",
+    "fecha": "2026-11-21",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 399,
+    "slug": "polo-clasico-de-pique-beverly-hills-polo-club-lt-399",
+    "notionId": "LT-399",
+    "nombre": "Polo Clásico de Piqué",
+    "categoria": "Hombre",
+    "tipo": "Polos",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Beverly Hills Polo Club",
+    "color": "Blanco",
+    "colorHex": "#FFFFFF",
+    "tallas": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "imagenes": [
+      "/images/productos/Polo_blanco_Beverly_Hills_sobre_fondo_neutro.png",
+      "/images/productos/Polo_blanco_Beverly_Hills_bordado.png",
+      "/images/productos/Logotipo_bordado_en_polo_blanco.png"
+    ],
+    "precio": 325.0,
+    "tarjeta": 350.0,
+    "descripcion": "Polo Beverly Hills Polo Club línea Basic para caballero en tono blanco confeccionada en tejido piqué, una prenda esencial y versátil para looks casuales o smart casual. Presenta corte regular de manga corta con bordes acanalados, cuello clásico estructurado, aletilla frontal de dos botones perlados y logotipo clásico bordado al tono en el pecho que aporta un acabado limpio y discreto.",
     "fecha": "2026-11-21",
     "sale": false,
     "prontoVolvera": false,
@@ -482,6 +817,126 @@ export const products: Product[] = [
     "descuento": null
   },
   {
+    "id": 400,
+    "slug": "polo-con-cuello-a-rayas-carven-lt-400",
+    "notionId": "LT-400",
+    "nombre": "Polo con Cuello a Rayas",
+    "categoria": "Hombre",
+    "tipo": "Polos",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Carven",
+    "color": "Azul / Celeste",
+    "colorHex": "#1B3A6B",
+    "tallas": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "imagenes": [
+      "/images/productos/Polo_azul_marino_con_cuello_a_rayas.png",
+      "/images/productos/Polo_azul_marino_Carven_Pars.png"
+    ],
+    "precio": 375.0,
+    "tarjeta": 399.0,
+    "descripcion": "Polo Carven Paris para caballero en tono azul marino de acabado mate, ideal para conjuntos diarios o semi-formales. Cuenta con cuello clásico con franjas en contraste crema y negro, aletilla de dos botones con detalle interior tricolor, manga corta con puño acanalado, etiqueta lateral negra tejida y confección de tacto suave y estructurado.",
+    "fecha": "2026-11-19",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 404,
+    "slug": "playera-con-logotipo-en-relieve-kenneth-cole-lt-404",
+    "notionId": "LT-404",
+    "nombre": "Playera con Logotipo en Relieve",
+    "categoria": "Hombre",
+    "tipo": "Playeras",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Kenneth Cole",
+    "color": "Negro / Gris",
+    "colorHex": "#2C2C2C",
+    "tallas": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "imagenes": [
+      "/images/productos/Camiseta_negra_Kenneth_Cole_en_relieve.png",
+      "/images/productos/Camiseta_Calvin_Klein_Jeans_KCNY.png"
+    ],
+    "precio": 350.0,
+    "tarjeta": 377.0,
+    "descripcion": "Playera Kenneth Cole New York para caballero en tono negro de corte regular, pensada para un estilo urbano minimalista. Presenta tejido de punto cómodo, cuello redondo acanalado con cinta interior negra estampada, letras grandes bordadas al tono en relieve sobre el pecho con placa central cuadrada de silicona, manga corta con costuras reforzadas y etiqueta negra en el costado inferior izquierdo.",
+    "fecha": "2026-11-19",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 397,
+    "slug": "polo-texturizada-polo-club-long-beach-lt-397",
+    "notionId": "LT-397",
+    "nombre": "Polo Texturizada",
+    "categoria": "Hombre",
+    "tipo": "Polos",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Polo Club Long Beach",
+    "color": "Azul / Celeste",
+    "colorHex": "#1B3A6B",
+    "tallas": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "imagenes": [
+      "/images/productos/Polo_azul_con_detalles_marino_y_etiqueta_Long_Beach.png",
+      "/images/productos/Polo_azul_texturizado_Long_Beach.png"
+    ],
+    "precio": 300.0,
+    "tarjeta": 323.0,
+    "descripcion": "Polo Long Beach Polo Club para caballero en tono azul con microtextura en toda la prenda, pensada para un estilo casual y fresco. Incorpora cuello y bordes de manga en azul marino con línea celeste en contraste, aletilla de dos botones blancos con vivo celeste, logotipo bordado en el pecho, aberturas laterales con cinta tricolor en el ruedo y corte regular de manga corta.",
+    "fecha": "2026-11-17",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 402,
+    "slug": "playera-con-bordado-en-hombro-sand-kenneth-cole-lt-402",
+    "notionId": "LT-402",
+    "nombre": "Playera con Bordado en Hombro sand",
+    "categoria": "Hombre",
+    "tipo": "Playeras",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Kenneth Cole",
+    "color": "Beige / Khaki",
+    "colorHex": "#B89B6E",
+    "tallas": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "imagenes": [
+      "/images/productos/Camiseta_Taupe_Kenneth_Cole_Suspendida.png",
+      "/images/productos/Etiqueta_cosida_de_Kenneth_Cole.png"
+    ],
+    "precio": 350.0,
+    "tarjeta": 377.0,
+    "descripcion": "Playera Kenneth Cole New York para caballero en tono taupe de corte regular, versátil para el uso diario y looks urbanos limpios. Presenta tejido de punto de tacto suave, cuello redondo acanalado con cinta interior negra estampada, logotipo bordado al tono en relieve sobre el hombro izquierdo, manga corta con costuras reforzadas y confección cómoda de caída recta.",
+    "fecha": "2026-11-17",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
     "id": 375,
     "slug": "chumpa-acolchada-termolight-2-0-cafe-totto-lt-375",
     "notionId": "LT-375",
@@ -507,6 +962,96 @@ export const products: Product[] = [
     "precio": 750.0,
     "tarjeta": 798.0,
     "descripcion": "Chamarra acolchada Termolight 2.0 ultraliviana con relleno RPET y print interno metalizado que retiene el calor. Bolsillos ocultos con cremallera, puños internos ajustables que bloquean el viento y se pliega en su bolsa. Bolsillo secreto, regular fit. Material: exterior poliamida 100%; forro poliéster 100%; relleno poliéster 100%. Tono café.",
+    "fecha": "2026-11-16",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 406,
+    "slug": "polo-colorblock-sweater-original-penguin-lt-406",
+    "notionId": "LT-406",
+    "nombre": "Polo Colorblock Sweater",
+    "categoria": "Hombre",
+    "tipo": "Polos",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Original Penguin",
+    "color": "Multicolor / Estampado",
+    "colorHex": "#888888",
+    "tallas": [
+      "S",
+      "M"
+    ],
+    "imagenes": [
+      "/images/productos/Colorblock-Sweater-Polo-Dark-Sapphire-Original-Penguin.webp",
+      "/images/productos/Colorblock-Sweater-Polo-Original-Penguin-3_30ce2a36.webp",
+      "/images/productos/Colorblock-Sweater-Polo-Original-Penguin-4_6a3f55bd.webp"
+    ],
+    "precio": 575.0,
+    "tarjeta": 619.0,
+    "descripcion": "Eleva tu estilo con este llamativo polo de punto para hombre de Original Penguin. Confeccionado en algodón de lujo con un tejido jersey de 14 micras, este polo de manga corta ofrece una comodidad y transpirabilidad excepcionales. Su dinámico diseño de bloques de color le da un toque moderno, mientras que su corte ajustado garantiza una silueta elegante y contemporánea. Perfecto para quienes se atreven a destacar, este polo de punto para hombre cuenta con un clásico cuello polo acanalado y un bajo recto, lo que lo convierte en una prenda ideal para cualquier ocasión informal, desde reuniones en azoteas hasta escapadas de fin de semana.",
+    "fecha": "2026-11-16",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 407,
+    "slug": "playera-con-tipografia-delineada-kenneth-cole-lt-407",
+    "notionId": "LT-407",
+    "nombre": "Playera con tipografía delineada",
+    "categoria": "Hombre",
+    "tipo": "Playeras",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Kenneth Cole",
+    "color": "Verde",
+    "colorHex": "#3D5C3A",
+    "tallas": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "imagenes": [
+      "/images/productos/KCD3936_ARMY_1.webp",
+      "/images/productos/KCD3936_ARMY_3.jpg"
+    ],
+    "precio": 350.0,
+    "tarjeta": 377.0,
+    "descripcion": "Camiseta para hombre de diseño elegante, moderno y versátil, ideal para el día a día o salidas informales. Su silueta estilizada se adapta al cuerpo con ligereza y acompaña un ritmo activo. Confeccionada en tejido plano duradero y de excelente caída, cuenta con manga corta que aporta frescura y cuello redondo clásico. Composición: 95% algodón para máxima suavidad y comodidad, y 5% spandex que brinda elasticidad y ajuste perfecto",
+    "fecha": "2026-11-16",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 408,
+    "slug": "sueter-de-punto-con-cuello-alto-kenneth-cole-lt-408",
+    "notionId": "LT-408",
+    "nombre": "Suéter de Punto con Cuello Alto",
+    "categoria": "Hombre",
+    "tipo": "Suéteres",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Kenneth Cole",
+    "color": "Azul / Celeste",
+    "colorHex": "#1B3A6B",
+    "tallas": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "imagenes": [
+      "/images/productos/KCE0938_NAVY_1.webp",
+      "/images/productos/KCE0938_NAVY_2.webp",
+      "/images/productos/KCE0938_NAVY_4.webp"
+    ],
+    "precio": 700.0,
+    "tarjeta": 745.0,
+    "descripcion": "Suéter fondo entero para hombre de manga larga y acabado limpio, ideal para brindar abrigo y estilo moderno en el uso diario o casual. Su cuello alto con cierre ofrece protección ajustable en climas frescos. Confeccionado en tejido de punto suave y flexible (95% algodón, 5% licra), aporta frescura, transpirabilidad y un ajuste muy confortable. Integra tecnología Easy Care, que facilita el lavado y reduce arrugas, más 4-Way Flex para mayor elasticidad y libertad de movimiento durante todo el día.",
     "fecha": "2026-11-16",
     "sale": false,
     "prontoVolvera": false,
@@ -617,6 +1162,65 @@ export const products: Product[] = [
     "precio": 750.0,
     "tarjeta": 798.0,
     "descripcion": "Suéter de punto para hombre con cuello alto acanalado y media cremallera (quarter zip). Manga larga, puños y cintura acanalados, y logo bordado en el pecho.\nComposición: 100% lana de cordero.",
+    "fecha": "2026-11-15",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 396,
+    "slug": "polo-manga-raglan-con-franja-en-hombros-polo-club-long-beach-lt-396",
+    "notionId": "LT-396",
+    "nombre": "Polo Manga Raglán con Franja en Hombros",
+    "categoria": "Hombre",
+    "tipo": "Polos",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Polo Club Long Beach",
+    "color": "Multicolor / Estampado",
+    "colorHex": "#888888",
+    "tallas": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "imagenes": [
+      "/images/productos/Polo_gris_con_detalles_verde_oliva.png",
+      "/images/productos/Polo_ragln_flotante_en_gris_y_verde_militar.png"
+    ],
+    "precio": 300.0,
+    "tarjeta": 323.0,
+    "descripcion": "Polo Long Beach Polo Club para caballero con diseño de mangas raglán en combinación de gris jaspeado en el cuerpo y verde oliva en las mangas, ideal para conjuntos casuales y relajados. Destaca por su cuello clásico en azul marino a juego con las franjas que recorren los hombros y mangas, aletilla frontal de dos botones blancos, logotipo bordado en el pecho y caída recta de corte regular.",
+    "fecha": "2026-11-15",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 403,
+    "slug": "playera-con-parche-frontal-kenneth-cole-lt-403",
+    "notionId": "LT-403",
+    "nombre": "Playera con Parche Frontal",
+    "categoria": "Hombre",
+    "tipo": "Playeras",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Kenneth Cole",
+    "color": "Negro / Gris",
+    "colorHex": "#2C2C2C",
+    "tallas": [
+      "M",
+      "L",
+      "XL"
+    ],
+    "imagenes": [
+      "/images/productos/Camiseta_negra_con_parche_KC.png",
+      "/images/productos/Parche_KC_en_camiseta_oscura.png"
+    ],
+    "precio": 350.0,
+    "tarjeta": 377.0,
+    "descripcion": "Playera Kenneth Cole New York para caballero en tono negro mate de corte regular, ideal para conjuntos casuales o urbanos modernos. Confeccionada en tejido de punto suave con cuello redondo acanalado, cinta interior negra estampada, parche cuadrado cosido en el centro del pecho con iniciales metálicas en relieve, manga corta y pequeña etiqueta negra tejida en el costado inferior izquierdo.",
     "fecha": "2026-11-15",
     "sale": false,
     "prontoVolvera": false,
@@ -763,6 +1367,36 @@ export const products: Product[] = [
     "precio": 825.0,
     "tarjeta": 878.0,
     "descripcion": "¡Prepárate para el frío! La chumpa acolchada para hombre Luck construye una silueta abrigada con acolchado sellado al calor, una técnica que define el diseño sin costuras visibles entre paneles. El cuello alto y el relleno RPET aporta calidez a la prenda. Sus bolsillos exteriores con cremallera permiten guardar objetos personales de forma segura y el bolsillo interno añade espacio discreto. Una pieza funcional que va bien con denim, pantalones cargo o tejidos de punto. ¡Inclúyela en tu compra!",
+    "fecha": "2026-11-14",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 401,
+    "slug": "playera-con-bordado-en-hombro-pink-kenneth-cole-lt-401",
+    "notionId": "LT-401",
+    "nombre": "Playera con Bordado en Hombro pink",
+    "categoria": "Hombre",
+    "tipo": "Playeras",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Kenneth Cole",
+    "color": "Rosa",
+    "colorHex": "#D98A95",
+    "tallas": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "imagenes": [
+      "/images/productos/Camiseta_rosa_Kenneth_Cole_flotante.png",
+      "/images/productos/Detalle_de_prenda_rosa_Kenneth_Cole.png"
+    ],
+    "precio": 350.0,
+    "tarjeta": 377.0,
+    "descripcion": "Playera Kenneth Cole New York para caballero en tono rosa empolvado de corte regular, ideal para conjuntos casuales y relajados. Confeccionada en tejido de punto suave con cuello redondo acanalado, cinta interior negra con tipografía de la marca, logotipo bordado al tono en relieve sobre el hombro izquierdo, manga corta y pequeña etiqueta negra cosida en el costado inferior izquierdo.",
     "fecha": "2026-11-14",
     "sale": false,
     "prontoVolvera": false,
@@ -5374,6 +6008,38 @@ export const products: Product[] = [
     "precio": 275.0,
     "tarjeta": 296.0,
     "descripcion": "Jean juvenil Jordache línea Basics (modelo 115), de corte entallado (slim fit) y tiro medio, con acabado monocromático uniforme en mezclilla flexible. Cierre de cremallera con botón metálico plateado grabado y cinco presillas. Estructura tradicional de cinco bolsillos. Pespuntes discretos al tono, parche trasero tipo piel oscuro y etiqueta textil roja en el bolsillo trasero derecho.",
+    "fecha": "2026-10-14",
+    "sale": false,
+    "prontoVolvera": false,
+    "descuento": null
+  },
+  {
+    "id": 405,
+    "slug": "playera-con-textura-geometrico-carven-lt-405",
+    "notionId": "LT-405",
+    "nombre": "Playera con Textura Geométrico",
+    "categoria": "Hombre",
+    "tipo": "Playeras",
+    "subtipo": "",
+    "estilo": "",
+    "marca": "Carven",
+    "color": "Azul / Celeste",
+    "colorHex": "#1B3A6B",
+    "tallas": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "imagenes": [
+      "/images/productos/Camiseta_Carven_azul_marino_texturizada.png",
+      "/images/productos/Detalle_de_manga_azul_marino_geschniegelt.png",
+      "/images/productos/Dobladillo_de_punto_azul_marino.png",
+      "/images/productos/Camiseta_azul_marino_texturizada_de_espalda.png"
+    ],
+    "precio": 350.0,
+    "tarjeta": 377.0,
+    "descripcion": "Playera Carven Paris para caballero en tono azul marino de acabado mate, ideal para elevar looks casuales o smart casual. Destaca por su patrón geométrico en relieve acanalado distribuido en frente, espalda y mangas, corte regular de manga corta, cuello redondo acanalado con cinta interior verde neón en contraste, etiqueta lateral negra tejida y confección de tacto suave y estructurado.",
     "fecha": "2026-10-14",
     "sale": false,
     "prontoVolvera": false,

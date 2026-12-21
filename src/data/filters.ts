@@ -115,7 +115,21 @@ export const tallasByContext: Record<string, string[]> = {
     "XL",
     "XS"
   ],
+  "Hombre|Polos": [
+    "L",
+    "M",
+    "S",
+    "XL",
+    "XS"
+  ],
   "Hombre|Chumpas": [
+    "L",
+    "M",
+    "S",
+    "XL",
+    "XS"
+  ],
+  "Hombre|Playeras": [
     "L",
     "M",
     "S",
@@ -144,21 +158,7 @@ export const tallasByContext: Record<string, string[]> = {
     "40",
     "42"
   ],
-  "Hombre|Playeras": [
-    "L",
-    "M",
-    "S",
-    "XL",
-    "XS"
-  ],
   "Hombre|Camisas": [
-    "L",
-    "M",
-    "S",
-    "XL",
-    "XS"
-  ],
-  "Hombre|Polos": [
     "L",
     "M",
     "S",
